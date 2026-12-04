@@ -7,10 +7,10 @@
 
 - 전체 데이터셋: https://raw.githubusercontent.com/galaga0128/font-repo/main/fonts.json
 
-## 구성 (fonts.json v0.2.0)
+## 구성 (fonts.json v0.2.1)
 
 - `fonts` — Google Fonts 한글 38종. 라이선스는 google/fonts 저장소의 OFL.txt(SHA256 근거 포함)로 검증됨.
-- `public_data_fonts` — 공공데이터포털 한국저작권위원회 무료폰트 목록(328행)에서 공식 배포처 라이선스를 검증한 266패밀리.
+- `public_data_fonts` — 공공데이터포털 한국저작권위원회 무료폰트 목록(328행)에서 공식 배포처 라이선스를 검증한 263패밀리. (김정철 서체 3종은 공유마당 OFL 표기와 배포처 공지의 수정 금지 조건이 충돌해 보류 제외)
   - `verdict`: verified_ofl / verified_kogl1(공공누리 제1유형) / verified_kogl3(제3유형, 변경 금지) / verified_custom_commercial(제작사 자체 라이선스)
   - `evidence_tier`: publisher_official(제작자 공식 페이지 직접 확인) / gongu_secondary(공유마당·공공누리 공식 목록 표기 확인) / google_fonts_dataset
   - `evidence_url`: 라이선스 근거 공식 페이지
@@ -18,6 +18,8 @@
 - `candidates` — Google API에 아직 없는 후보 9종 (42dot Sans, 바탕·돋움·굴림·궁서 계열). 공개 목록에 포함되지 않음.
 
 ## AI에서 사용하는 방법
+
+전용 클라이언트 스킬 [font-db-client](font-db-client/SKILL.md)를 쓰면, 데이터셋 조회 → 사용 전 공식 페이지 재확인 → 공식 배포처에서 파일 수신 → 적용까지 한 흐름으로 처리합니다. 스킬 없이 직접 요청할 수도 있습니다.
 
 Codex·Claude Code 등에서 아래처럼 요청하면 됩니다.
 

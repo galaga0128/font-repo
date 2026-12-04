@@ -1,7 +1,7 @@
 {
- "version": "0.2.0",
+ "version": "0.2.1",
  "generated_at": "2026-12-04",
- "note": "Google Fonts 한글 38 (OFL.txt SHA256 근거) + 공공데이터 검증분 (공식 페이지/공유마당/공공누리 목록 근거). 폰트 파일 저장 없음, 공식 링크만 제공.",
+ "note": "Google Fonts 한글 38 (OFL.txt SHA256 근거) + 공공데이터 검증분 (공식 페이지/공유마당/공공누리 목록 근거). 김정철 서체 3종은 라이선스 근거 충돌로 보류 제외. 폰트 파일 저장 없음, 공식 링크만 제공.",
  "fonts": [
   {
    "source_key": "google_fonts",
@@ -206,6 +206,12 @@
    "checked_at": "2026-12-04",
    "content_hash": "63a61d8d4c1e997ad718e4f8cbc6d019181c6419a6b2462aafd464124aefa055",
    "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288249",
+     "name_ko": "배달의 민족 도현체",
+     "license_label": "OFL"
+    },
     {
      "source_key": "public_data",
      "external_id": "13288249",
@@ -683,6 +689,12 @@
      "external_id": "13288252",
      "name_ko": "배달의 민족 주아체",
      "license_label": "OFL"
+    },
+    {
+     "source_key": "public_data",
+     "external_id": "13288252",
+     "name_ko": "배달의 민족 주아체",
+     "license_label": "OFL"
     }
    ]
   },
@@ -714,6 +726,12 @@
    "checked_at": "2026-12-04",
    "content_hash": "8e9865c3d30bbc6e45d66be6c79177f53f4d4c863eb4997ed34800baa60dc7d5",
    "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288262",
+     "name_ko": "배달의 민족 기랑해랑체",
+     "license_label": "OFL"
+    },
     {
      "source_key": "public_data",
      "external_id": "13288262",
@@ -784,6 +802,12 @@
      "external_id": "13288244",
      "name_ko": "나눔손글씨 붓체",
      "license_label": "OFL"
+    },
+    {
+     "source_key": "public_data",
+     "external_id": "13288244",
+     "name_ko": "나눔손글씨 붓체",
+     "license_label": "OFL"
     }
    ]
   },
@@ -817,6 +841,12 @@
    "checked_at": "2026-12-04",
    "content_hash": "e260b3c67bdbd34900a3d8ab33aba8a7defb2ab751011aa687864a4abec834fd",
    "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288238",
+     "name_ko": "나눔고딕",
+     "license_label": "OFL"
+    },
     {
      "source_key": "public_data",
      "external_id": "13288238",
@@ -889,6 +919,12 @@
      "external_id": "13288240",
      "name_ko": "나눔명조",
      "license_label": "OFL"
+    },
+    {
+     "source_key": "public_data",
+     "external_id": "13288240",
+     "name_ko": "나눔명조",
+     "license_label": "OFL"
     }
    ]
   },
@@ -920,6 +956,12 @@
    "checked_at": "2026-12-04",
    "content_hash": "f50eb400dc5d2586ec8009a982c7c17cef8f1e48ebe0c47e1eb0286b44d2a314",
    "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288245",
+     "name_ko": "나눔손글씨 펜체",
+     "license_label": "OFL"
+    },
     {
      "source_key": "public_data",
      "external_id": "13288245",
@@ -1209,6 +1251,12 @@
      "external_id": "13288250",
      "name_ko": "배달의 민족 연성체",
      "license_label": "OFL"
+    },
+    {
+     "source_key": "public_data",
+     "external_id": "13288250",
+     "name_ko": "배달의 민족 연성체",
+     "license_label": "OFL"
     }
    ]
   }
@@ -1302,60 +1350,6 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288247"
-   ]
-  },
-  {
-   "name_ko": "김정철_고딕체",
-   "author": "(주)정림건축종합건축사무소",
-   "rows": [
-    "김정철_고딕체"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "OFL (Open Font License)",
-   "verdict": "verified_ofl",
-   "evidence_tier": "gongu_secondary",
-   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13304541&menuNo=200023",
-   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인. 2차 인용은 자체 라이선스(개인·기업 무료·상업 포함, 서체 자체 및 2차 가공 서체 유료 판매 금지)로, 2차 가공 서체 판매 금지 조항은 OFL과 다름.",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13304541"
-   ]
-  },
-  {
-   "name_ko": "김정철_명조체",
-   "author": "(주)정림건축종합건축사무소",
-   "rows": [
-    "김정철_명조체"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "OFL (Open Font License)",
-   "verdict": "verified_ofl",
-   "evidence_tier": "gongu_secondary",
-   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13304542&menuNo=200023",
-   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인. 김정철_고딕체와 동일 메모.",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13304542"
-   ]
-  },
-  {
-   "name_ko": "김정철_손글씨체",
-   "author": "(주)정림건축종합건축사무소",
-   "rows": [
-    "김정철_손글씨체"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "OFL (Open Font License)",
-   "verdict": "verified_ofl",
-   "evidence_tier": "gongu_secondary",
-   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13328949&menuNo=200023",
-   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인. 김정철_고딕체와 동일 메모.",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13328949"
    ]
   },
   {

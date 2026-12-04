@@ -9,7 +9,7 @@
 ## 사용 방법
 
 1. 위 JSON을 가져옵니다.
-2. `fonts`(Google Fonts 한글 38종)와 `public_data_fonts`(공공데이터 검증 266패밀리)에서 용도에 맞는 폰트를 고릅니다.
+2. `fonts`(Google Fonts 한글 38종, `status=published` + `license=OFL-1.1`)와 `public_data_fonts`(공공데이터 검증 263패밀리, `status=published` + verdict가 verified_* 인 항목)에서 용도에 맞는 폰트를 고릅니다. 배열마다 필드가 다르니 조건을 나눠 적용하세요.
 3. 각 항목의 라이선스 정보를 확인합니다.
    - `verdict`: verified_ofl / verified_kogl1(공공누리 제1유형, 출처표시·상업 가능) / verified_kogl3(제3유형, 출처표시·변경 금지) / verified_custom_commercial(제작사 자체 라이선스)
    - `evidence_url`: 라이선스 근거 공식 페이지. 사용 전 최신 조건을 여기서 다시 확인하세요.
