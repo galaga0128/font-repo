@@ -22,7 +22,7 @@
 
 ## AI에서 사용하는 방법
 
-전용 스킬 [font-selection-to-implementation](font-selection-to-implementation/SKILL.md)(폰트 선택·적용, 구 font-db-client에서 이름 변경)를 쓰면, 데이터셋 조회 → 사용 전 공식 페이지 재확인 → 공식 배포처에서 파일 수신 → 적용·검증까지 한 흐름으로 처리합니다. 스킬 없이 직접 요청할 수도 있습니다.
+폰트 미리보기 페이지에서 고른 폰트의 "AI용 가이드"를 복사해 AI에게 주면, 데이터셋 조회 → 사용 전 공식 페이지 재확인 → 공식 배포처에서 파일 수신 → 적용까지 한 흐름으로 처리할 수 있습니다.
 
 Codex·Claude Code 등에서 아래처럼 요청하면 됩니다.
 
