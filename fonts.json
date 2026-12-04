@@ -1,7 +1,7 @@
 {
- "version": "0.2.3",
+ "version": "0.2.4",
  "generated_at": "2026-12-04",
- "note": "Google Fonts 한글 38 (OFL.txt SHA256 근거) + 공공데이터 검증분 (공식 페이지/공유마당/공공누리 목록 근거). 김정철 서체 3종·서울시 서체 19행은 라이선스 근거 충돌로 보류 제외. 폰트 파일 저장 없음, 공식 링크만 제공.",
+ "note": "Google Fonts 한글 38 (OFL.txt SHA256 근거) + 공공데이터 검증분 (공식 페이지/공유마당/공공누리 목록 근거). 김정철 서체 3종·서울시 서체 19행은 라이선스 근거 충돌로 보류 제외 (held_fonts에 사유 기록). 폰트 파일 저장 없음, 공식 링크만 제공.",
  "fonts": [
   {
    "source_key": "google_fonts",
@@ -212,24 +212,6 @@
    "checked_at": "2026-12-04",
    "content_hash": "63a61d8d4c1e997ad718e4f8cbc6d019181c6419a6b2462aafd464124aefa055",
    "sources": [
-    {
-     "source_key": "public_data",
-     "external_id": "13288249",
-     "name_ko": "배달의 민족 도현체",
-     "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288249",
-     "name_ko": "배달의 민족 도현체",
-     "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288249",
-     "name_ko": "배달의 민족 도현체",
-     "license_label": "OFL"
-    },
     {
      "source_key": "public_data",
      "external_id": "13288249",
@@ -722,24 +704,6 @@
      "external_id": "13288252",
      "name_ko": "배달의 민족 주아체",
      "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288252",
-     "name_ko": "배달의 민족 주아체",
-     "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288252",
-     "name_ko": "배달의 민족 주아체",
-     "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288252",
-     "name_ko": "배달의 민족 주아체",
-     "license_label": "OFL"
     }
    ],
    "font_id": "g-jua"
@@ -772,24 +736,6 @@
    "checked_at": "2026-12-04",
    "content_hash": "8e9865c3d30bbc6e45d66be6c79177f53f4d4c863eb4997ed34800baa60dc7d5",
    "sources": [
-    {
-     "source_key": "public_data",
-     "external_id": "13288262",
-     "name_ko": "배달의 민족 기랑해랑체",
-     "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288262",
-     "name_ko": "배달의 민족 기랑해랑체",
-     "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288262",
-     "name_ko": "배달의 민족 기랑해랑체",
-     "license_label": "OFL"
-    },
     {
      "source_key": "public_data",
      "external_id": "13288262",
@@ -862,24 +808,6 @@
      "external_id": "13288244",
      "name_ko": "나눔손글씨 붓체",
      "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288244",
-     "name_ko": "나눔손글씨 붓체",
-     "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288244",
-     "name_ko": "나눔손글씨 붓체",
-     "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288244",
-     "name_ko": "나눔손글씨 붓체",
-     "license_label": "OFL"
     }
    ],
    "font_id": "g-nanum-brush-script"
@@ -914,24 +842,6 @@
    "checked_at": "2026-12-04",
    "content_hash": "e260b3c67bdbd34900a3d8ab33aba8a7defb2ab751011aa687864a4abec834fd",
    "sources": [
-    {
-     "source_key": "public_data",
-     "external_id": "13288238",
-     "name_ko": "나눔고딕",
-     "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288238",
-     "name_ko": "나눔고딕",
-     "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288238",
-     "name_ko": "나눔고딕",
-     "license_label": "OFL"
-    },
     {
      "source_key": "public_data",
      "external_id": "13288238",
@@ -1006,24 +916,6 @@
      "external_id": "13288240",
      "name_ko": "나눔명조",
      "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288240",
-     "name_ko": "나눔명조",
-     "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288240",
-     "name_ko": "나눔명조",
-     "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288240",
-     "name_ko": "나눔명조",
-     "license_label": "OFL"
     }
    ],
    "font_id": "g-nanum-myeongjo"
@@ -1056,24 +948,6 @@
    "checked_at": "2026-12-04",
    "content_hash": "f50eb400dc5d2586ec8009a982c7c17cef8f1e48ebe0c47e1eb0286b44d2a314",
    "sources": [
-    {
-     "source_key": "public_data",
-     "external_id": "13288245",
-     "name_ko": "나눔손글씨 펜체",
-     "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288245",
-     "name_ko": "나눔손글씨 펜체",
-     "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288245",
-     "name_ko": "나눔손글씨 펜체",
-     "license_label": "OFL"
-    },
     {
      "source_key": "public_data",
      "external_id": "13288245",
@@ -1367,24 +1241,6 @@
    "checked_at": "2026-12-04",
    "content_hash": "dac85518b82f798ae3c564d51477383229a21f709e974cf021f710ee94d265a7",
    "sources": [
-    {
-     "source_key": "public_data",
-     "external_id": "13288250",
-     "name_ko": "배달의 민족 연성체",
-     "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288250",
-     "name_ko": "배달의 민족 연성체",
-     "license_label": "OFL"
-    },
-    {
-     "source_key": "public_data",
-     "external_id": "13288250",
-     "name_ko": "배달의 민족 연성체",
-     "license_label": "OFL"
-    },
     {
      "source_key": "public_data",
      "external_id": "13288250",
@@ -6111,6 +5967,316 @@
    "font_id": "pd-13302264"
   }
  ],
+ "held_fonts": [
+  {
+   "font_id": "pd-13304541",
+   "name_ko": "김정철_고딕체",
+   "author": "(주)정림건축종합건축사무소",
+   "status": "held",
+   "reason": "공유마당 상세정보는 OFL 표기이나, 배포처 대한건축사협회 공식 공지(2022-06-07, 정림건축 배포)는 유료 판매·복사/배포 대가 금지와 임의 수정·편집 금지를 명시해 상충. 공식 배포본 조건이 확정되기 전까지 보류 (2026-12-04 재확인).",
+   "evidence_urls": [
+    "https://www.kira.or.kr/jsp/main/01/01.jsp?ba_bbsId=BBS_00_NOTICE&ba_id=229814&mode=read"
+   ],
+   "legacy_external_ids": [
+    "13304541"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13304542",
+   "name_ko": "김정철_명조체",
+   "author": "(주)정림건축종합건축사무소",
+   "status": "held",
+   "reason": "공유마당 상세정보는 OFL 표기이나, 배포처 대한건축사협회 공식 공지(2022-06-07, 정림건축 배포)는 유료 판매·복사/배포 대가 금지와 임의 수정·편집 금지를 명시해 상충. 공식 배포본 조건이 확정되기 전까지 보류 (2026-12-04 재확인).",
+   "evidence_urls": [
+    "https://www.kira.or.kr/jsp/main/01/01.jsp?ba_bbsId=BBS_00_NOTICE&ba_id=229814&mode=read"
+   ],
+   "legacy_external_ids": [
+    "13304542"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13328949",
+   "name_ko": "김정철_손글씨체",
+   "author": "(주)정림건축종합건축사무소",
+   "status": "held",
+   "reason": "공유마당 상세정보는 OFL 표기이나, 배포처 대한건축사협회 공식 공지(2022-06-07, 정림건축 배포)는 유료 판매·복사/배포 대가 금지와 임의 수정·편집 금지를 명시해 상충. 공식 배포본 조건이 확정되기 전까지 보류 (2026-12-04 재확인).",
+   "evidence_urls": [
+    "https://www.kira.or.kr/jsp/main/01/01.jsp?ba_bbsId=BBS_00_NOTICE&ba_id=229814&mode=read"
+   ],
+   "legacy_external_ids": [
+    "13328949"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288448",
+   "name_ko": "서울남산세로쓰기체",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288448"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288445",
+   "name_ko": "서울남산장체B",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288445"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288447",
+   "name_ko": "서울남산장체Black",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288447"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288446",
+   "name_ko": "서울남산장체EB",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288446"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288443",
+   "name_ko": "서울남산장체L",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288443"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288444",
+   "name_ko": "서울남산장체M",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288444"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288441",
+   "name_ko": "서울남산체B",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288441"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288442",
+   "name_ko": "서울남산체EB",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288442"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288439",
+   "name_ko": "서울남산체L",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288439"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288440",
+   "name_ko": "서울남산체M",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288440"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288436",
+   "name_ko": "서울한강장체B",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288436"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288438",
+   "name_ko": "서울한강장체Black",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288438"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288437",
+   "name_ko": "서울한강장체EB",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288437"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288434",
+   "name_ko": "서울한강장체L",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288434"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288435",
+   "name_ko": "서울한강장체M",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288435"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288432",
+   "name_ko": "서울한강체B",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288432"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288433",
+   "name_ko": "서울한강체EB",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288433"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288430",
+   "name_ko": "서울한강체L",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288430"
+   ],
+   "checked_at": "2026-12-04"
+  },
+  {
+   "font_id": "pd-13288431",
+   "name_ko": "서울한강체M",
+   "author": "서울시",
+   "status": "held",
+   "reason": "서울시 공식 서울서체 페이지는 공공저작물 자유이용허락표시 제1유형으로 표기하나, 소개 글에 제4유형 표기가 있어 상충. 사용자 결정으로 공식 조건 확정 전까지 보류 (2026-12-04).",
+   "evidence_urls": [
+    "https://seoul.go.kr/seoul/font.do?tr_code=short"
+   ],
+   "legacy_external_ids": [
+    "13288431"
+   ],
+   "checked_at": "2026-12-04"
+  }
+ ],
  "candidates": [
   {
    "family": "42dot Sans",
@@ -6121,7 +6287,8 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/42dotsans/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-04"
+   "checked_at": "2026-12-04",
+   "font_id": "g-42dot-sans"
   },
   {
    "family": "Batang",
@@ -6132,7 +6299,8 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/batang/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-04"
+   "checked_at": "2026-12-04",
+   "font_id": "g-batang"
   },
   {
    "family": "BatangChe",
@@ -6143,7 +6311,8 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/batangche/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-04"
+   "checked_at": "2026-12-04",
+   "font_id": "g-batangche"
   },
   {
    "family": "Dotum",
@@ -6154,7 +6323,8 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/dotum/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-04"
+   "checked_at": "2026-12-04",
+   "font_id": "g-dotum"
   },
   {
    "family": "DotumChe",
@@ -6165,7 +6335,8 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/dotumche/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-04"
+   "checked_at": "2026-12-04",
+   "font_id": "g-dotumche"
   },
   {
    "family": "Gulim",
@@ -6176,7 +6347,8 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/gulim/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-04"
+   "checked_at": "2026-12-04",
+   "font_id": "g-gulim"
   },
   {
    "family": "GulimChe",
@@ -6187,7 +6359,8 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/gulimche/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-04"
+   "checked_at": "2026-12-04",
+   "font_id": "g-gulimche"
   },
   {
    "family": "Gungsuh",
@@ -6198,7 +6371,8 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/gungsuh/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-04"
+   "checked_at": "2026-12-04",
+   "font_id": "g-gungsuh"
   },
   {
    "family": "GungsuhChe",
@@ -6209,7 +6383,8 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/gungsuhche/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-04"
+   "checked_at": "2026-12-04",
+   "font_id": "g-gungsuhche"
   }
  ]
 }
