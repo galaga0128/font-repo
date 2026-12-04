@@ -1,0 +1,6185 @@
+{
+ "version": "0.2.0",
+ "generated_at": "2026-12-04",
+ "note": "Google Fonts 한글 38 (OFL.txt SHA256 근거) + 공공데이터 검증분 (공식 페이지/공유마당/공공누리 목록 근거). 폰트 파일 저장 없음, 공식 링크만 제공.",
+ "fonts": [
+  {
+   "source_key": "google_fonts",
+   "external_id": "Asta Sans",
+   "family": "Asta Sans",
+   "designer": "42dot",
+   "category": "sans-serif",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "300",
+    "regular",
+    "500",
+    "600",
+    "700",
+    "800"
+   ],
+   "version": "v3",
+   "last_modified": "2025-09-08",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/astasans",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/astasans/OFL.txt",
+    "license_file_sha256": "2448ea782a6364d571a4848c34db8a042311f44c78cf00265888db19ea10d5a4"
+   },
+   "official_page": "https://fonts.google.com/specimen/Asta+Sans",
+   "fontsource_id": "asta-sans",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "6fe56d5fded17284e3d11625eb51dd6e8d0cd0202bbc1cc273ca3a11027a1cbc"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Bagel Fat One",
+   "family": "Bagel Fat One",
+   "designer": "Kyungwon Kim, JAMO",
+   "category": "display",
+   "subsets": [
+    "korean",
+    "latin",
+    "latin-ext"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v2",
+   "last_modified": "2025-05-30",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/bagelfatone",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/bagelfatone/OFL.txt",
+    "license_file_sha256": "4f40ab196ccf674056fed8b0e6d4f918eea183a149be8a67bff1239413ebada9"
+   },
+   "official_page": "https://fonts.google.com/specimen/Bagel+Fat+One",
+   "fontsource_id": "bagel-fat-one",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "d51a0cd8c4616bf066eb35a667e43671aa3fb1defeab30d1f0ce32c75c7e4309"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Black And White Picture",
+   "family": "Black And White Picture",
+   "designer": "AsiaSoft Inc.",
+   "category": "display",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v30",
+   "last_modified": "2025-09-16",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/blackandwhitepicture",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/blackandwhitepicture/OFL.txt",
+    "license_file_sha256": "a9b3e7e1cf5735dc49d802b88b1858a2a50307ba2a877ddf3f0b27d8b1d0abc5"
+   },
+   "official_page": "https://fonts.google.com/specimen/Black+And+White+Picture",
+   "fontsource_id": "black-and-white-picture",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "95ab3db1c10264b1c4505d3b1ec20f15419a4330bd2c0b28268ea966752d002e"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Black Han Sans",
+   "family": "Black Han Sans",
+   "designer": "Zess Type",
+   "category": "sans-serif",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v24",
+   "last_modified": "2025-09-10",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/blackhansans",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/blackhansans/OFL.txt",
+    "license_file_sha256": "c324192c8b3a988bae45a9a7e4ac1258b684739003bda114e0523423440457c9"
+   },
+   "official_page": "https://fonts.google.com/specimen/Black+Han+Sans",
+   "fontsource_id": "black-han-sans",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "6210f06475290de2f9755eb2833775c73ebe866952f812d50a3bac55716b315c"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Cute Font",
+   "family": "Cute Font",
+   "designer": "TypoDesign Lab. Inc",
+   "category": "display",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v28",
+   "last_modified": "2025-09-05",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/cutefont",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/cutefont/OFL.txt",
+    "license_file_sha256": "1a2debd5ad8e656b26bb3b29213caa8f7e557a2f31454b11ebb6c3e3b59aa5d4"
+   },
+   "official_page": "https://fonts.google.com/specimen/Cute+Font",
+   "fontsource_id": "cute-font",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "c3d6cda9d77df92865d56966e1d82e74757fcf7111fc657be1b103a71fe44f7c"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Diphylleia",
+   "family": "Diphylleia",
+   "designer": "Minha Hyung, JAMO",
+   "category": "serif",
+   "subsets": [
+    "korean",
+    "latin",
+    "latin-ext"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v2",
+   "last_modified": "2025-05-30",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/diphylleia",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/diphylleia/OFL.txt",
+    "license_file_sha256": "9279f4143833810493f74b4520c8b8fce2526d9df2da9564ffe897e065e1d461"
+   },
+   "official_page": "https://fonts.google.com/specimen/Diphylleia",
+   "fontsource_id": "diphylleia",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "785a4fd7847ab98ce11dabc98885cce0eaa3e16e917f639b3e54e34bb4bc0c75"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Do Hyeon",
+   "family": "Do Hyeon",
+   "designer": "Woowahan Brothers",
+   "category": "sans-serif",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v21",
+   "last_modified": "2025-09-11",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/dohyeon",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/dohyeon/OFL.txt",
+    "license_file_sha256": "de5ff32211a4340b01477af39ee339d639438955e409f79b666d4b9207f3c92c"
+   },
+   "official_page": "https://fonts.google.com/specimen/Do+Hyeon",
+   "fontsource_id": "do-hyeon",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "63a61d8d4c1e997ad718e4f8cbc6d019181c6419a6b2462aafd464124aefa055",
+   "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288249",
+     "name_ko": "배달의 민족 도현체",
+     "license_label": "OFL"
+    }
+   ]
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Dokdo",
+   "family": "Dokdo",
+   "designer": "FONTRIX",
+   "category": "display",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v23",
+   "last_modified": "2025-09-16",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/dokdo",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/dokdo/OFL.txt",
+    "license_file_sha256": "dcc832bd71ea62cbf97f06327a1b5442905b49ea446801421d71f7d1362db215"
+   },
+   "official_page": "https://fonts.google.com/specimen/Dokdo",
+   "fontsource_id": "dokdo",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "55f2dd5148617fe1c4cbaeeca47d5ce87b49b8f744743c3ee4decd6f2284e128"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Dongle",
+   "family": "Dongle",
+   "designer": "Yanghee Ryu",
+   "category": "sans-serif",
+   "subsets": [
+    "korean",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "variants": [
+    "300",
+    "regular",
+    "700"
+   ],
+   "version": "v16",
+   "last_modified": "2025-09-16",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/dongle",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/dongle/OFL.txt",
+    "license_file_sha256": "f9e59049e824264bffd626d0901cfcaac9d5ba756988b904d3e3e0e233493607"
+   },
+   "official_page": "https://fonts.google.com/specimen/Dongle",
+   "fontsource_id": "dongle",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "91c53628628fed3cf6fb25c186b7435b66162e9840f4c16f0af6b9295a537448"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "East Sea Dokdo",
+   "family": "East Sea Dokdo",
+   "designer": "YoonDesign Inc",
+   "category": "handwriting",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v26",
+   "last_modified": "2025-09-16",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/eastseadokdo",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/eastseadokdo/OFL.txt",
+    "license_file_sha256": "39de3de5f1873f89bca4af37823ab22e28e88d0d8f7fe2f07e82e9e6e9bf7b70"
+   },
+   "official_page": "https://fonts.google.com/specimen/East+Sea+Dokdo",
+   "fontsource_id": "east-sea-dokdo",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "946644bff7b84b1c9063243be3f834e9dd135d1887244e29db4fc5c52e5c520c"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Gaegu",
+   "family": "Gaegu",
+   "designer": "JIKJI SOFT",
+   "category": "handwriting",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "300",
+    "regular",
+    "700"
+   ],
+   "version": "v23",
+   "last_modified": "2025-09-10",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/gaegu",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/gaegu/OFL.txt",
+    "license_file_sha256": "53a9ce47085d9fef613c7ecb3730dc80d25962510bbea231b89564f58240f251"
+   },
+   "official_page": "https://fonts.google.com/specimen/Gaegu",
+   "fontsource_id": "gaegu",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "19fbb44d05da372137d27eaab9cf40c6d83ce3557405240f2f903d17507769d3"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Gamja Flower",
+   "family": "Gamja Flower",
+   "designer": "YoonDesign Inc",
+   "category": "handwriting",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v26",
+   "last_modified": "2025-09-08",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/gamjaflower",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/gamjaflower/OFL.txt",
+    "license_file_sha256": "39de3de5f1873f89bca4af37823ab22e28e88d0d8f7fe2f07e82e9e6e9bf7b70"
+   },
+   "official_page": "https://fonts.google.com/specimen/Gamja+Flower",
+   "fontsource_id": "gamja-flower",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "b647fc578b74df93fb2a69bb75b9ecaf96609294f81518e0fd53a7e0518c3a79"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Gasoek One",
+   "family": "Gasoek One",
+   "designer": "Jiashuo Zhang, JAMO",
+   "category": "sans-serif",
+   "subsets": [
+    "korean",
+    "latin",
+    "latin-ext"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v4",
+   "last_modified": "2026-03-03",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/gasoekone",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/gasoekone/OFL.txt",
+    "license_file_sha256": "a13e353470a9abc44e015067bc353fd3ebc3ea010dea68a00d56f961ebe8f7a9"
+   },
+   "official_page": "https://fonts.google.com/specimen/Gasoek+One",
+   "fontsource_id": "gasoek-one",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "a1302be010be1fcf4f5e7b14b14f2bdcf2d36a4393c4e753e488fa51c972d950"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Gothic A1",
+   "family": "Gothic A1",
+   "designer": "HanYang I&C Co",
+   "category": "sans-serif",
+   "subsets": [
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "korean",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "variants": [
+    "100",
+    "200",
+    "300",
+    "regular",
+    "500",
+    "600",
+    "700",
+    "800",
+    "900"
+   ],
+   "version": "v18",
+   "last_modified": "2025-09-11",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/gothica1",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/gothica1/OFL.txt",
+    "license_file_sha256": "ed95c33f80ccca002e3a360b683c43368f9c5eb024e5b992abb51af3c10b59bc"
+   },
+   "official_page": "https://fonts.google.com/specimen/Gothic+A1",
+   "fontsource_id": "gothic-a1",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "5f142e4d9343e8a022936a8e929301c7333df0d6dfc9646eefac9914f6d20aca"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Gowun Batang",
+   "family": "Gowun Batang",
+   "designer": "Yanghee Ryu",
+   "category": "serif",
+   "subsets": [
+    "korean",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "variants": [
+    "regular",
+    "700"
+   ],
+   "version": "v12",
+   "last_modified": "2025-09-10",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/gowunbatang",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/gowunbatang/OFL.txt",
+    "license_file_sha256": "49a57cc769fa9affd6eefb9070a61e3d3f6b757c97cafb15848bc6d1c81acc78"
+   },
+   "official_page": "https://fonts.google.com/specimen/Gowun+Batang",
+   "fontsource_id": "gowun-batang",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "75f62c5ce3fe35387e84cfc173ddf868f148f8677553dfd72cf4eefefb0687ad"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Gowun Dodum",
+   "family": "Gowun Dodum",
+   "designer": "Yanghee Ryu",
+   "category": "sans-serif",
+   "subsets": [
+    "korean",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v12",
+   "last_modified": "2025-09-11",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/gowundodum",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/gowundodum/OFL.txt",
+    "license_file_sha256": "a7c73f9521cd646bbdfb6684c99a62311bbd7bce11898dc11ef0b3c69eda1aca"
+   },
+   "official_page": "https://fonts.google.com/specimen/Gowun+Dodum",
+   "fontsource_id": "gowun-dodum",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "c3ebc208dfd36326ad0397d9b50bf12b76d3dd20b813c542b76245bb9b66a598"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Grandiflora One",
+   "family": "Grandiflora One",
+   "designer": "Haesung Cho, JAMO",
+   "category": "serif",
+   "subsets": [
+    "korean",
+    "latin",
+    "latin-ext"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v4",
+   "last_modified": "2026-03-03",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/grandifloraone",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/grandifloraone/OFL.txt",
+    "license_file_sha256": "4d0bb797c98a0840faec0952153a4030442f263fcf08b906e38837ea8f401808"
+   },
+   "official_page": "https://fonts.google.com/specimen/Grandiflora+One",
+   "fontsource_id": "grandiflora-one",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "2f5e02c568e3f3f0361954093b2dde0d4631a327a9cf730304c8d5a024d7ba1b"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Gugi",
+   "family": "Gugi",
+   "designer": "TAE System & Typefaces Co.",
+   "category": "display",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v21",
+   "last_modified": "2025-09-16",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/gugi",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/gugi/OFL.txt",
+    "license_file_sha256": "391ac3126dacc95b92a8f3408467879edb3245344bc411530a30d5aada52df92"
+   },
+   "official_page": "https://fonts.google.com/specimen/Gugi",
+   "fontsource_id": "gugi",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "2e3ac60c207537a43c22b1df35b9cf0fac9f9bba63f5d208409f9959bdcbf4a8"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Hahmlet",
+   "family": "Hahmlet",
+   "designer": "Hypertype",
+   "category": "serif",
+   "subsets": [
+    "korean",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "variants": [
+    "100",
+    "200",
+    "300",
+    "regular",
+    "500",
+    "600",
+    "700",
+    "800",
+    "900"
+   ],
+   "version": "v21",
+   "last_modified": "2025-09-08",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/hahmlet",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/hahmlet/OFL.txt",
+    "license_file_sha256": "ddadb10d28a303e3ef3b1f7ec55d3027903b9ec566d2f87d3ee03f3c87c91711"
+   },
+   "official_page": "https://fonts.google.com/specimen/Hahmlet",
+   "fontsource_id": "hahmlet",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "4ea5f866ecb7882f64458b604062f9f6df05b0b87d85824170b6d6995d7dc04a"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Hi Melody",
+   "family": "Hi Melody",
+   "designer": "YoonDesign Inc",
+   "category": "handwriting",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v19",
+   "last_modified": "2025-09-05",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/himelody",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/himelody/OFL.txt",
+    "license_file_sha256": "39de3de5f1873f89bca4af37823ab22e28e88d0d8f7fe2f07e82e9e6e9bf7b70"
+   },
+   "official_page": "https://fonts.google.com/specimen/Hi+Melody",
+   "fontsource_id": "hi-melody",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "d66f544047a36fa77e71eb3f689b53427202c2eb0bacfaf3dfaded743d7e4bea"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "IBM Plex Sans KR",
+   "family": "IBM Plex Sans KR",
+   "designer": "Mike Abbink, Bold Monday",
+   "category": "sans-serif",
+   "subsets": [
+    "korean",
+    "latin",
+    "latin-ext"
+   ],
+   "variants": [
+    "100",
+    "200",
+    "300",
+    "regular",
+    "500",
+    "600",
+    "700"
+   ],
+   "version": "v11",
+   "last_modified": "2025-09-08",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/ibmplexsanskr",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/ibmplexsanskr/OFL.txt",
+    "license_file_sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+   },
+   "official_page": "https://fonts.google.com/specimen/IBM+Plex+Sans+KR",
+   "fontsource_id": "ibm-plex-sans-kr",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "9ce0e544bcb56a91bbbee5ec3c21249604bf77bdb152c60b9bc7902fd3a9e24d"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Jua",
+   "family": "Jua",
+   "designer": "Woowahan Brothers",
+   "category": "sans-serif",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v18",
+   "last_modified": "2025-09-05",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/jua",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/jua/OFL.txt",
+    "license_file_sha256": "44a7c6e4c5572392ae122d3b1d8c6ba6fd640a7797e675384585d947f2773e3c"
+   },
+   "official_page": "https://fonts.google.com/specimen/Jua",
+   "fontsource_id": "jua",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "fd38d25341e700c6fc08754ac446ed4f83dc20771d84055c3c4af34ed0d16275",
+   "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288252",
+     "name_ko": "배달의 민족 주아체",
+     "license_label": "OFL"
+    }
+   ]
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Kirang Haerang",
+   "family": "Kirang Haerang",
+   "designer": "Woowahan Brothers",
+   "category": "display",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v22",
+   "last_modified": "2025-09-10",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/kiranghaerang",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/kiranghaerang/OFL.txt",
+    "license_file_sha256": "7e896665d0863d2a17a671001dbe2528a5f9302f1dff9222af8b0834e9088d0c"
+   },
+   "official_page": "https://fonts.google.com/specimen/Kirang+Haerang",
+   "fontsource_id": "kirang-haerang",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "8e9865c3d30bbc6e45d66be6c79177f53f4d4c863eb4997ed34800baa60dc7d5",
+   "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288262",
+     "name_ko": "배달의 민족 기랑해랑체",
+     "license_label": "OFL"
+    }
+   ]
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Moirai One",
+   "family": "Moirai One",
+   "designer": "Jiyeon Park, JAMO",
+   "category": "display",
+   "subsets": [
+    "korean",
+    "latin",
+    "latin-ext"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v3",
+   "last_modified": "2026-03-03",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/moiraione",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/moiraione/OFL.txt",
+    "license_file_sha256": "0f2daa61cee069893d44ba24f3bdddbba18ac33b011fd8944e8682dbf347c61d"
+   },
+   "official_page": "https://fonts.google.com/specimen/Moirai+One",
+   "fontsource_id": "moirai-one",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "5faada137418122465b25f06d8b16f808c78f112d82cb0645e32afd5fbc13b4d"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Nanum Brush Script",
+   "family": "Nanum Brush Script",
+   "designer": "Sandoll Communication",
+   "category": "handwriting",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v26",
+   "last_modified": "2025-09-08",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/nanumbrushscript",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/nanumbrushscript/OFL.txt",
+    "license_file_sha256": "eeacf16032901d0ed0456876ec77b8f0fda6b3fecec7d972f8543eb602e6c30f"
+   },
+   "official_page": "https://fonts.google.com/specimen/Nanum+Brush+Script",
+   "fontsource_id": "nanum-brush-script",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "72be720683d55bbba4a57eb82b5184d764280d768b8f4abd32ab9781c6e27af4",
+   "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288244",
+     "name_ko": "나눔손글씨 붓체",
+     "license_label": "OFL"
+    }
+   ]
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Nanum Gothic",
+   "family": "Nanum Gothic",
+   "designer": "Sandoll Communication",
+   "category": "sans-serif",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular",
+    "700",
+    "800"
+   ],
+   "version": "v26",
+   "last_modified": "2025-05-30",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/nanumgothic",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/nanumgothic/OFL.txt",
+    "license_file_sha256": "eeacf16032901d0ed0456876ec77b8f0fda6b3fecec7d972f8543eb602e6c30f"
+   },
+   "official_page": "https://fonts.google.com/specimen/Nanum+Gothic",
+   "fontsource_id": "nanum-gothic",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "e260b3c67bdbd34900a3d8ab33aba8a7defb2ab751011aa687864a4abec834fd",
+   "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288238",
+     "name_ko": "나눔고딕",
+     "license_label": "OFL"
+    }
+   ]
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Nanum Gothic Coding",
+   "family": "Nanum Gothic Coding",
+   "designer": "Sandoll Communication",
+   "category": "handwriting",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular",
+    "700"
+   ],
+   "version": "v27",
+   "last_modified": "2025-09-10",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/nanumgothiccoding",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/nanumgothiccoding/OFL.txt",
+    "license_file_sha256": "eeacf16032901d0ed0456876ec77b8f0fda6b3fecec7d972f8543eb602e6c30f"
+   },
+   "official_page": "https://fonts.google.com/specimen/Nanum+Gothic+Coding",
+   "fontsource_id": "nanum-gothic-coding",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "041456a0a2450addf530dd724a174f827c81cbcb74b24ca9a79cf645d547ae5c"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Nanum Myeongjo",
+   "family": "Nanum Myeongjo",
+   "designer": "Sandoll Communication",
+   "category": "serif",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular",
+    "700",
+    "800"
+   ],
+   "version": "v31",
+   "last_modified": "2025-09-10",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/nanummyeongjo",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/nanummyeongjo/OFL.txt",
+    "license_file_sha256": "8eb1c1019fe7fe6d0b6e7d7bbbba1d9cbdd969d8c5f26455708f6cfb8a77284c"
+   },
+   "official_page": "https://fonts.google.com/specimen/Nanum+Myeongjo",
+   "fontsource_id": "nanum-myeongjo",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "1271cbc03cd1ae4a5fcd59d094c6aec3dbff29f75ad05027734ca2c7864d969c",
+   "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288240",
+     "name_ko": "나눔명조",
+     "license_label": "OFL"
+    }
+   ]
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Nanum Pen Script",
+   "family": "Nanum Pen Script",
+   "designer": "Sandoll Communication",
+   "category": "handwriting",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v25",
+   "last_modified": "2025-05-30",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/nanumpenscript",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/nanumpenscript/OFL.txt",
+    "license_file_sha256": "eeacf16032901d0ed0456876ec77b8f0fda6b3fecec7d972f8543eb602e6c30f"
+   },
+   "official_page": "https://fonts.google.com/specimen/Nanum+Pen+Script",
+   "fontsource_id": "nanum-pen-script",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "f50eb400dc5d2586ec8009a982c7c17cef8f1e48ebe0c47e1eb0286b44d2a314",
+   "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288245",
+     "name_ko": "나눔손글씨 펜체",
+     "license_label": "OFL"
+    }
+   ]
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Noto Sans KR",
+   "family": "Noto Sans KR",
+   "designer": "Google",
+   "category": "sans-serif",
+   "subsets": [
+    "cyrillic",
+    "korean",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "variants": [
+    "100",
+    "200",
+    "300",
+    "regular",
+    "500",
+    "600",
+    "700",
+    "800",
+    "900"
+   ],
+   "version": "v40",
+   "last_modified": "2026-10-01",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/notosanskr",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/notosanskr/OFL.txt",
+    "license_file_sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+   },
+   "official_page": "https://fonts.google.com/specimen/Noto+Sans+KR",
+   "fontsource_id": "noto-sans-kr",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "9b58834ffea6f3e4b79a215444460ed910b119c7d5ccbfa8596079cf9eefe337"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Noto Serif KR",
+   "family": "Noto Serif KR",
+   "designer": "Google",
+   "category": "serif",
+   "subsets": [
+    "cyrillic",
+    "korean",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "variants": [
+    "200",
+    "300",
+    "regular",
+    "500",
+    "600",
+    "700",
+    "800",
+    "900"
+   ],
+   "version": "v32",
+   "last_modified": "2026-10-01",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/notoserifkr",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/notoserifkr/OFL.txt",
+    "license_file_sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6"
+   },
+   "official_page": "https://fonts.google.com/specimen/Noto+Serif+KR",
+   "fontsource_id": "noto-serif-kr",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "b7949b5be43f9aad8306dc9ff32194ad1c0458cb972ea8c13d6af4799c4703b9"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Orbit",
+   "family": "Orbit",
+   "designer": "Sooun Cho, JAMO",
+   "category": "sans-serif",
+   "subsets": [
+    "korean",
+    "latin",
+    "latin-ext"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v3",
+   "last_modified": "2026-03-03",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/orbit",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/orbit/OFL.txt",
+    "license_file_sha256": "00f1783a4e7a52d945c0c4de689571b2db896493362651db2706b40c6fc1c330"
+   },
+   "official_page": "https://fonts.google.com/specimen/Orbit",
+   "fontsource_id": "orbit",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "549ed646ace4ba9c5c77d7941a8d110a02b0c88fb23d6c43879513ca0eea7a4f"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Poor Story",
+   "family": "Poor Story",
+   "designer": "Yoon Design",
+   "category": "display",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v24",
+   "last_modified": "2025-09-08",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/poorstory",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/poorstory/OFL.txt",
+    "license_file_sha256": "39de3de5f1873f89bca4af37823ab22e28e88d0d8f7fe2f07e82e9e6e9bf7b70"
+   },
+   "official_page": "https://fonts.google.com/specimen/Poor+Story",
+   "fontsource_id": "poor-story",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "f2aa860fc588bdaa365240cd74c7b1ed84254ddf8e48655334823f831bf23b02"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Single Day",
+   "family": "Single Day",
+   "designer": "DXKorea Inc",
+   "category": "display",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v20",
+   "last_modified": "2026-08-10",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/singleday",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/singleday/OFL.txt",
+    "license_file_sha256": "397e83b05703a4240be51e2c3a2be1d0d7693d7a2d8b1ff367c26a2b9afc013e"
+   },
+   "official_page": "https://fonts.google.com/specimen/Single+Day",
+   "fontsource_id": "single-day",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "93030e54750acbcb5e13bdc296277272c3a841c908f15347aadca9d372a1486c"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Song Myung",
+   "family": "Song Myung",
+   "designer": "JIKJI",
+   "category": "serif",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v23",
+   "last_modified": "2026-08-10",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/songmyung",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/songmyung/OFL.txt",
+    "license_file_sha256": "40bd3f35477284c021978816e9d3b8723ff2283fd7065fafaa5bb3004e41b237"
+   },
+   "official_page": "https://fonts.google.com/specimen/Song+Myung",
+   "fontsource_id": "song-myung",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "6d4fc1fed143e5dc374be5731fcdde1adbdf5f2e287c0ddbb118170b09d24971"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Stylish",
+   "family": "Stylish",
+   "designer": "AsiaSoft Inc",
+   "category": "sans-serif",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v26",
+   "last_modified": "2026-08-10",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/stylish",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/stylish/OFL.txt",
+    "license_file_sha256": "a9b3e7e1cf5735dc49d802b88b1858a2a50307ba2a877ddf3f0b27d8b1d0abc5"
+   },
+   "official_page": "https://fonts.google.com/specimen/Stylish",
+   "fontsource_id": "stylish",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "c051f019548f7e8a1ab076d4905c3976e3bf666fae979a8bd2685f93ac9358f3"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Sunflower",
+   "family": "Sunflower",
+   "designer": "JIKJISOFT",
+   "category": "sans-serif",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "300",
+    "500",
+    "700"
+   ],
+   "version": "v19",
+   "last_modified": "2026-08-10",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/sunflower",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/sunflower/OFL.txt",
+    "license_file_sha256": "a9b40759b5821a0c2ad07cbd2c2a61dca4b3e222e6370a7d5bfb6b373bf4fb10"
+   },
+   "official_page": "https://fonts.google.com/specimen/Sunflower",
+   "fontsource_id": "sunflower",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "779a2cdc178bea04a0cc7035c5e185427edc5f535bae2f50e5c2266bb4dfbe2c"
+  },
+  {
+   "source_key": "google_fonts",
+   "external_id": "Yeon Sung",
+   "family": "Yeon Sung",
+   "designer": "Woowahan brothers",
+   "category": "display",
+   "subsets": [
+    "korean",
+    "latin"
+   ],
+   "variants": [
+    "regular"
+   ],
+   "version": "v22",
+   "last_modified": "2025-09-05",
+   "license": "OFL-1.1",
+   "license_evidence": {
+    "repo_dir": "ofl/yeonsung",
+    "metadata_license_field": "OFL",
+    "license_file": "ofl/yeonsung/OFL.txt",
+    "license_file_sha256": "d7d8074c2dd46804990c184e25849947ab76c5ac7607fbf3966543455769bb73"
+   },
+   "official_page": "https://fonts.google.com/specimen/Yeon+Sung",
+   "fontsource_id": "yeon-sung",
+   "status": "published",
+   "checked_at": "2026-12-04",
+   "content_hash": "dac85518b82f798ae3c564d51477383229a21f709e974cf021f710ee94d265a7",
+   "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288250",
+     "name_ko": "배달의 민족 연성체",
+     "license_label": "OFL"
+    }
+   ]
+  }
+ ],
+ "public_data_fonts": [
+  {
+   "name_ko": "나눔고딕에코",
+   "author": "(재)네이버문화재단",
+   "rows": [
+    "나눔고딕에코"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "SIL OFL 1.1",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://help.naver.com/service/30016/contents/18088?osType=PC&lang=ko",
+   "terms_summary": "네이버 공식 라이선스안내: SIL OFL 1.1, 글꼴 자체 유료 판매 제외 상업 사용 가능, 번들·재배포·수정 가능 (2026-12-04 브라우저 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288239"
+   ]
+  },
+  {
+   "name_ko": "나눔명조 에코",
+   "author": "(재)네이버문화재단",
+   "rows": [
+    "나눔명조 에코"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "SIL OFL 1.1",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://help.naver.com/service/30016/contents/18088?osType=PC&lang=ko",
+   "terms_summary": "네이버 공식 라이선스안내: SIL OFL 1.1, 글꼴 자체 유료 판매 제외 상업 사용 가능, 번들·재배포·수정 가능 (2026-12-04 브라우저 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288241"
+   ]
+  },
+  {
+   "name_ko": "나눔바른고딕",
+   "author": "(재)네이버문화재단",
+   "rows": [
+    "나눔바른고딕"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "SIL OFL 1.1",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://help.naver.com/service/30016/contents/18088?osType=PC&lang=ko",
+   "terms_summary": "네이버 공식 라이선스안내: SIL OFL 1.1, 글꼴 자체 유료 판매 제외 상업 사용 가능, 번들·재배포·수정 가능 (2026-12-04 브라우저 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288242"
+   ]
+  },
+  {
+   "name_ko": "나눔바른펜",
+   "author": "(재)네이버문화재단",
+   "rows": [
+    "나눔바른펜"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "SIL OFL 1.1",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://help.naver.com/service/30016/contents/18088?osType=PC&lang=ko",
+   "terms_summary": "네이버 공식 라이선스안내: SIL OFL 1.1, 글꼴 자체 유료 판매 제외 상업 사용 가능, 번들·재배포·수정 가능 (2026-12-04 브라우저 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288243"
+   ]
+  },
+  {
+   "name_ko": "나눔스퀘어 라운드",
+   "author": "(재)네이버문화재단",
+   "rows": [
+    "나눔스퀘어 라운드"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "SIL OFL 1.1",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://help.naver.com/service/30016/contents/18088?osType=PC&lang=ko",
+   "terms_summary": "네이버 공식 라이선스안내: SIL OFL 1.1, 글꼴 자체 유료 판매 제외 상업 사용 가능, 번들·재배포·수정 가능 (2026-12-04 브라우저 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288247"
+   ]
+  },
+  {
+   "name_ko": "김정철_고딕체",
+   "author": "(주)정림건축종합건축사무소",
+   "rows": [
+    "김정철_고딕체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13304541&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인. 2차 인용은 자체 라이선스(개인·기업 무료·상업 포함, 서체 자체 및 2차 가공 서체 유료 판매 금지)로, 2차 가공 서체 판매 금지 조항은 OFL과 다름.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13304541"
+   ]
+  },
+  {
+   "name_ko": "김정철_명조체",
+   "author": "(주)정림건축종합건축사무소",
+   "rows": [
+    "김정철_명조체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13304542&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인. 김정철_고딕체와 동일 메모.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13304542"
+   ]
+  },
+  {
+   "name_ko": "김정철_손글씨체",
+   "author": "(주)정림건축종합건축사무소",
+   "rows": [
+    "김정철_손글씨체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13328949&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인. 김정철_고딕체와 동일 메모.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13328949"
+   ]
+  },
+  {
+   "name_ko": "중나좋체",
+   "author": "(주)중고나라",
+   "rows": [
+    "중나좋체 L",
+    "중나좋체 M"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13262134&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인. 충돌 메모: 2차 인용 라이선스(무료·수정·재배포 가능, 글꼴 자체 유료 판매 금지)는 OFL 명칭이 없어 1차에서 충돌로 지적됐으나 조건 자체는 OFL과 유사함.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13262134",
+    "13288269"
+   ]
+  },
+  {
+   "name_ko": "코트라 고딕체",
+   "author": "KOTRA",
+   "rows": [
+    "코트라 고딕체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13302256"
+   ]
+  },
+  {
+   "name_ko": "코트라 도약체",
+   "author": "KOTRA",
+   "rows": [
+    "코트라 도약체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13302257"
+   ]
+  },
+  {
+   "name_ko": "코트라 볼드체",
+   "author": "KOTRA",
+   "rows": [
+    "코트라 볼드체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13302258"
+   ]
+  },
+  {
+   "name_ko": "코트라 손글씨체",
+   "author": "KOTRA",
+   "rows": [
+    "코트라 손글씨체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13302260"
+   ]
+  },
+  {
+   "name_ko": "코트라 희망체",
+   "author": "KOTRA",
+   "rows": [
+    "코트라 희망체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13302259"
+   ]
+  },
+  {
+   "name_ko": "60‘S스트라이프체",
+   "author": "greenegg",
+   "rows": [
+    "60‘S스트라이프체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288263&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288263"
+   ]
+  },
+  {
+   "name_ko": "델타유니버스체",
+   "author": "greenegg",
+   "rows": [
+    "델타유니버스체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "SIL Open Font License",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://greenegg.co.kr/?portfolio=delta-universe-font",
+   "terms_summary": "제작자 공식 페이지에 OFL 허락 문구와 Reserved Font Name 표기. 개인·기업 포함 모든 사용자 무료, 자유롭게 수정·재배포 가능, 글꼴 자체 유료 판매 금지, 출처 표기 권장.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288248"
+   ]
+  },
+  {
+   "name_ko": "보케체",
+   "author": "greenegg",
+   "rows": [
+    "보케체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288253&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288253"
+   ]
+  },
+  {
+   "name_ko": "아이엠어플레이어체",
+   "author": "greenegg",
+   "rows": [
+    "아이엠어플레이어체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288255&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288255"
+   ]
+  },
+  {
+   "name_ko": "안경잡이체",
+   "author": "greenegg",
+   "rows": [
+    "안경잡이체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288256&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288256"
+   ]
+  },
+  {
+   "name_ko": "크룩트체",
+   "author": "greenegg",
+   "rows": [
+    "크룩트체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288258&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288258"
+   ]
+  },
+  {
+   "name_ko": "스포카 한 산스",
+   "author": "㈜스포카",
+   "rows": [
+    "스포카 한 산스"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "SIL Open Font License",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://github.com/spoqa/spoqa-han-sans/tree/2.1.1",
+   "terms_summary": "제작자 공식 GitHub에 SIL Open Font License로 배포한다고 명시. 웹폰트 적용 방법 안내 포함.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288254"
+   ]
+  },
+  {
+   "name_ko": "야놀자 야체",
+   "author": "㈜야놀자",
+   "rows": [
+    "야놀자 야체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288257&menuNo=200023",
+   "terms_summary": "공유마당 이용조건 OFL 표기. 제작자 공식 페이지 원문은 미확인.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288257"
+   ]
+  },
+  {
+   "name_ko": "배달의 민족 을지로체",
+   "author": "㈜우아한형제들",
+   "rows": [
+    "배달의 민족 을지로체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "SIL Open Font License, Version 1.1",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://www.woowahan.com/fonts/license",
+   "terms_summary": "공식 페이지에 을지로체 포함 명시, Reserved Font Name BMEULJIRO. 영리적·비영리적 목적 사용·수정 가능, 폰트 파일 자체 유상 판매 금지, 라이선스 전문 표시 시 번들·재배포 가능.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288251"
+   ]
+  },
+  {
+   "name_ko": "배달의 민족 한나는 열한살체",
+   "author": "㈜우아한형제들",
+   "rows": [
+    "배달의 민족 한나는 열한살체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "SIL Open Font License, Version 1.1",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://www.woowahan.com/fonts/license",
+   "terms_summary": "공식 페이지에 한나체 포함 명시, Reserved Font Name BM HANNA 11yrs old. 영리적·비영리적 목적 사용·수정 가능, 폰트 파일 자체 유상 판매 금지, 라이선스 전문 표시 시 번들·재배포 가능.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288261"
+   ]
+  },
+  {
+   "name_ko": "한나 Air",
+   "author": "㈜우아한형제들",
+   "rows": [
+    "한나 Air"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "SIL Open Font License, Version 1.1",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://www.woowahan.com/fonts/license",
+   "terms_summary": "공식 페이지에 한나체 Air 포함 명시, Reserved Font Name BMHANNAAir_otf/ttf. 영리적·비영리적 목적 사용·수정 가능, 폰트 파일 자체 유상 판매 금지, 라이선스 전문 표시 시 번들·재배포 가능.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288267"
+   ]
+  },
+  {
+   "name_ko": "한나 Pro",
+   "author": "㈜우아한형제들",
+   "rows": [
+    "한나 Pro"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "SIL Open Font License, Version 1.1",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://www.woowahan.com/fonts/license",
+   "terms_summary": "공식 페이지에 한나체 Pro 포함 명시, Reserved Font Name BMHANNAPro_otf/ttf. 영리적·비영리적 목적 사용·수정 가능, 폰트 파일 자체 유상 판매 금지, 라이선스 전문 표시 시 번들·재배포 가능.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288268"
+   ]
+  },
+  {
+   "name_ko": "유앤피플 고딕체",
+   "author": "㈜유앤피플",
+   "rows": [
+    "유앤피플 고딕체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13210384&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13210384"
+   ]
+  },
+  {
+   "name_ko": "가비아 납작블럭체",
+   "author": "가비아",
+   "rows": [
+    "가비아 납작블럭체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "가비아 글꼴 라이선스(자체)",
+   "verdict": "verified_custom_commercial",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://careers.gabia.com/gabiacrew/storygabiaFonts",
+   "terms_summary": "지적재산권은 ㈜가비아 소유. 개인·기업 포함 모든 사용자 무료, 자유롭게 수정·재배포 가능. 글꼴 자체 유료 판매 금지, 다른 소프트웨어와 번들·재배포·판매 시 출처 표기 필요. 사용한 인쇄물·광고물 이미지는 프로모션에 활용될 수 있음.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288264"
+   ]
+  },
+  {
+   "name_ko": "가비아 봄바람체",
+   "author": "가비아",
+   "rows": [
+    "가비아 봄바람체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "가비아 글꼴 라이선스(자체)",
+   "verdict": "verified_custom_commercial",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://careers.gabia.com/gabiacrew/storygabiaFonts",
+   "terms_summary": "지적재산권은 ㈜가비아 소유. 개인·기업 포함 모든 사용자 무료, 자유롭게 수정·재배포 가능. 글꼴 자체 유료 판매 금지, 다른 소프트웨어와 번들·재배포·판매 시 출처 표기 필요. 사용한 인쇄물·광고물 이미지는 프로모션에 활용될 수 있음.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288265"
+   ]
+  },
+  {
+   "name_ko": "가비아 솔미체",
+   "author": "가비아",
+   "rows": [
+    "가비아 솔미체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "가비아 글꼴 라이선스(자체)",
+   "verdict": "verified_custom_commercial",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://careers.gabia.com/gabiacrew/storygabiaFonts",
+   "terms_summary": "지적재산권은 ㈜가비아 소유. 개인·기업 포함 모든 사용자 무료, 자유롭게 수정·재배포 가능. 글꼴 자체 유료 판매 금지, 다른 소프트웨어와 번들·재배포·판매 시 출처 표기 필요. 사용한 인쇄물·광고물 이미지는 프로모션에 활용될 수 있음.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288266"
+   ]
+  },
+  {
+   "name_ko": "평창체",
+   "author": "강원도 평창군",
+   "rows": [
+    "평창체 B",
+    "평창체 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제3유형 (출처표시, 변경금지)",
+   "verdict": "verified_kogl3",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://pc.go.kr/portal/intro/intro-summary/pcFont/font01",
+   "terms_summary": "평창군청 공식 전용서체 페이지: 공공누리 '출처표시, 변경금지' 조건, 개인·기업 무료 제공·자유 배포 가능, 복사·배포 대가 요구 금지, 수정해서 배포·판매 불가·배포된 형태 그대로 사용 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333586",
+    "13333587"
+   ]
+  },
+  {
+   "name_ko": "평창평화체",
+   "author": "강원도 평창군",
+   "rows": [
+    "평창평화체 B",
+    "평창평화체 L"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제3유형 (출처표시, 변경금지)",
+   "verdict": "verified_kogl3",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://pc.go.kr/portal/intro/intro-summary/pcFont/font01",
+   "terms_summary": "평창군청 공식 전용서체 페이지: 공공누리 '출처표시, 변경금지' 조건, 개인·기업 무료 제공·자유 배포 가능, 복사·배포 대가 요구 금지, 수정해서 배포·판매 불가·배포된 형태 그대로 사용 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333588",
+    "13333589"
+   ]
+  },
+  {
+   "name_ko": "하이원 원추리 제목체",
+   "author": "강원랜드",
+   "rows": [
+    "하이원 원추리 제목체 B",
+    "하이원 원추리 제목체 L",
+    "하이원 원추리 제목체 M"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13373091",
+    "13373092",
+    "13373093"
+   ]
+  },
+  {
+   "name_ko": "하이원 원추리체",
+   "author": "강원랜드",
+   "rows": [
+    "하이원 원추리체 B",
+    "하이원 원추리체 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13373089",
+    "13373090"
+   ]
+  },
+  {
+   "name_ko": "강원특별자치도체",
+   "author": "강원특별자치도",
+   "rows": [
+    "강원특별자치도체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제3유형 (출처표시, 변경금지)",
+   "verdict": "verified_kogl3",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://state.gwd.go.kr/portal/introduce/symbol/font",
+   "terms_summary": "강원특별자치도청 공식 페이지: 공공누리 '출처표시+변경금지' 조건, 저작권은 강원특별자치도에 있음 (공식 페이지 본문 확인, 2026-12-04)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13381787"
+   ]
+  },
+  {
+   "name_ko": "금강누리체",
+   "author": "강원특별자치도 고성군",
+   "rows": [
+    "금강누리체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333593"
+   ]
+  },
+  {
+   "name_ko": "속초바다 돋움",
+   "author": "강원특별자치도 속초시",
+   "rows": [
+    "속초바다 돋움"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371557"
+   ]
+  },
+  {
+   "name_ko": "속초바다 바탕",
+   "author": "강원특별자치도 속초시",
+   "rows": [
+    "속초바다 바탕"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371558"
+   ]
+  },
+  {
+   "name_ko": "속초바다 손글씨",
+   "author": "강원특별자치도 속초시",
+   "rows": [
+    "속초바다 손글씨"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371559"
+   ]
+  },
+  {
+   "name_ko": "감탄로드 감탄체",
+   "author": "강원특별자치도 태백시",
+   "rows": [
+    "감탄로드 감탄체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371578"
+   ]
+  },
+  {
+   "name_ko": "감탄로드 돋움체",
+   "author": "강원특별자치도 태백시",
+   "rows": [
+    "감탄로드 돋움체 B",
+    "감탄로드 돋움체 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371579",
+    "13371580"
+   ]
+  },
+  {
+   "name_ko": "감탄로드 돋움체 T",
+   "author": "강원특별자치도 태백시",
+   "rows": [
+    "감탄로드 돋움체 T"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371581"
+   ]
+  },
+  {
+   "name_ko": "감탄로드 바탕체",
+   "author": "강원특별자치도 태백시",
+   "rows": [
+    "감탄로드 바탕체 B",
+    "감탄로드 바탕체 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371582",
+    "13371583"
+   ]
+  },
+  {
+   "name_ko": "감탄로드 바탕체 T",
+   "author": "강원특별자치도 태백시",
+   "rows": [
+    "감탄로드 바탕체 T"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371584"
+   ]
+  },
+  {
+   "name_ko": "감탄로드 탄탄체",
+   "author": "강원특별자치도 태백시",
+   "rows": [
+    "감탄로드 탄탄체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371585"
+   ]
+  },
+  {
+   "name_ko": "태백은하수체",
+   "author": "강원특별자치도 태백시",
+   "rows": [
+    "태백은하수체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13313376"
+   ]
+  },
+  {
+   "name_ko": "태백체",
+   "author": "강원특별자치도 태백시",
+   "rows": [
+    "태백체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333594"
+   ]
+  },
+  {
+   "name_ko": "경기천년바탕체B",
+   "author": "경기도",
+   "rows": [
+    "경기천년바탕체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288409&menuNo=200023",
+   "terms_summary": "출처표시, 상업·변형 가능 (공공누리 1유형, img_license01.png)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288409"
+   ]
+  },
+  {
+   "name_ko": "경기천년바탕체R",
+   "author": "경기도",
+   "rows": [
+    "경기천년바탕체R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288410&menuNo=200023",
+   "terms_summary": "출처표시, 상업·변형 가능 (공공누리 1유형, img_license01.png)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288410"
+   ]
+  },
+  {
+   "name_ko": "경기천년제목체B",
+   "author": "경기도",
+   "rows": [
+    "경기천년제목체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288411&menuNo=200023",
+   "terms_summary": "출처표시, 상업·변형 가능 (공공누리 1유형, img_license01.png)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288411"
+   ]
+  },
+  {
+   "name_ko": "경기천년제목체L",
+   "author": "경기도",
+   "rows": [
+    "경기천년제목체L"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288412&menuNo=200023",
+   "terms_summary": "출처표시, 상업·변형 가능 (공공누리 1유형, img_license01.png)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288412"
+   ]
+  },
+  {
+   "name_ko": "경기천년제목체M",
+   "author": "경기도",
+   "rows": [
+    "경기천년제목체M"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288413&menuNo=200023",
+   "terms_summary": "공공누리 1유형 출처표시 (이용조건 이미지 img_license01.png, 원문파일명에 KOGL 1유형 명시)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288413"
+   ]
+  },
+  {
+   "name_ko": "경기천년제목체VB",
+   "author": "경기도",
+   "rows": [
+    "경기천년제목체VB"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288414&menuNo=200023",
+   "terms_summary": "공공누리 1유형 출처표시 (이용조건 이미지 img_license01.png, 원문파일명에 KOGL 1유형 명시)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288414"
+   ]
+  },
+  {
+   "name_ko": "와구리체",
+   "author": "경기도 구리시",
+   "rows": [
+    "와구리체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13382157"
+   ]
+  },
+  {
+   "name_ko": "소요단풍체",
+   "author": "경기도 동두천시",
+   "rows": [
+    "소요단풍체 R",
+    "소요단풍체 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13372612",
+    "13372613"
+   ]
+  },
+  {
+   "name_ko": "양주별산체",
+   "author": "경기도 양주시",
+   "rows": [
+    "양주별산체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371587"
+   ]
+  },
+  {
+   "name_ko": "여주도자체",
+   "author": "경기도 여주시",
+   "rows": [
+    "여주도자체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371586"
+   ]
+  },
+  {
+   "name_ko": "여주도자체 딩벳",
+   "author": "경기도 여주시",
+   "rows": [
+    "여주도자체 딩벳"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371608"
+   ]
+  },
+  {
+   "name_ko": "하남다움체 본문체",
+   "author": "경기도 하남시",
+   "rows": [
+    "하남다움체 본문체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333563"
+   ]
+  },
+  {
+   "name_ko": "하남다움체 제목체",
+   "author": "경기도 하남시",
+   "rows": [
+    "하남다움체 제목체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333562"
+   ]
+  },
+  {
+   "name_ko": "사천우주체",
+   "author": "경상남도 사천시",
+   "rows": [
+    "사천우주체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13382169"
+   ]
+  },
+  {
+   "name_ko": "사천항공체",
+   "author": "경상남도 사천시",
+   "rows": [
+    "사천항공체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13382170"
+   ]
+  },
+  {
+   "name_ko": "영주선비체",
+   "author": "경상북도 영주시",
+   "rows": [
+    "영주선비체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371588"
+   ]
+  },
+  {
+   "name_ko": "영주풍기인삼체",
+   "author": "경상북도 영주시",
+   "rows": [
+    "영주풍기인삼체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333797"
+   ]
+  },
+  {
+   "name_ko": "고양덕양체B",
+   "author": "고양시",
+   "rows": [
+    "고양덕양체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288416&menuNo=200023",
+   "terms_summary": "공공누리 1유형 출처표시 (이용조건 이미지 img_license01.png, 원문파일명에 KOGL 1유형 명시)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288416"
+   ]
+  },
+  {
+   "name_ko": "고양덕양체EB",
+   "author": "고양시",
+   "rows": [
+    "고양덕양체EB"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288415&menuNo=200023",
+   "terms_summary": "공공누리 1유형 출처표시 (이용조건 이미지 img_license01.png, 원문파일명에 KOGL 1유형 명시)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288415"
+   ]
+  },
+  {
+   "name_ko": "고양일산체L",
+   "author": "고양시",
+   "rows": [
+    "고양일산체L"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288418&menuNo=200023",
+   "terms_summary": "공공누리 1유형 출처표시 (이용조건 이미지 img_license01.png, 원문파일명에 KOGL 1유형 명시)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288418"
+   ]
+  },
+  {
+   "name_ko": "고양일산체R",
+   "author": "고양시",
+   "rows": [
+    "고양일산체R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288417&menuNo=200023",
+   "terms_summary": "공공누리 1유형 출처표시 (이용조건 이미지 img_license01.png, 원문파일명에 KOGL 1유형 명시)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288417"
+   ]
+  },
+  {
+   "name_ko": "행복고흥체B",
+   "author": "고흥군",
+   "rows": [
+    "행복고흥체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형(출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288393&menuNo=200023",
+   "terms_summary": "이용조건 이미지 alt '공공누리 공공저작물 자유이용허락 1유형 출처표시' (img_license01.png); 출처표시, 상업 이용·변형 가능. 추가 조건 표기 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288393"
+   ]
+  },
+  {
+   "name_ko": "행복고흥체L",
+   "author": "고흥군",
+   "rows": [
+    "행복고흥체L"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형(출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288394&menuNo=200023",
+   "terms_summary": "이용조건 이미지 alt '공공누리 공공저작물 자유이용허락 1유형 출처표시' (img_license01.png); 출처표시, 상업 이용·변형 가능. 추가 조건 표기 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288394"
+   ]
+  },
+  {
+   "name_ko": "행복고흥체M",
+   "author": "고흥군",
+   "rows": [
+    "행복고흥체M"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형(출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288395&menuNo=200023",
+   "terms_summary": "이용조건 이미지 alt '공공누리 공공저작물 자유이용허락 1유형 출처표시' (img_license01.png); 출처표시, 상업 이용·변형 가능. 추가 조건 표기 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288395"
+   ]
+  },
+  {
+   "name_ko": "빛고을광주체B",
+   "author": "광주광역시",
+   "rows": [
+    "빛고을광주체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288419&menuNo=200023",
+   "terms_summary": "공공누리 1유형 출처표시 (이용조건 이미지 img_license01.png, 원문파일명에 KOGL 1유형 명시)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288419"
+   ]
+  },
+  {
+   "name_ko": "빛고을광주체L",
+   "author": "광주광역시",
+   "rows": [
+    "빛고을광주체L"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288420&menuNo=200023",
+   "terms_summary": "공공누리 1유형 출처표시 (이용조건 이미지 img_license01.png, 원문파일명에 KOGL 1유형 명시)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288420"
+   ]
+  },
+  {
+   "name_ko": "빛고을광주체M",
+   "author": "광주광역시",
+   "rows": [
+    "빛고을광주체M"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288421&menuNo=200023",
+   "terms_summary": "공공누리 1유형 출처표시 (이용조건 이미지 img_license01.png, 원문파일명에 KOGL 1유형 명시)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288421"
+   ]
+  },
+  {
+   "name_ko": "국립공원 꼬미",
+   "author": "국립공원공단",
+   "rows": [
+    "국립공원 꼬미"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288476"
+   ]
+  },
+  {
+   "name_ko": "국립공원 반달이",
+   "author": "국립공원공단",
+   "rows": [
+    "국립공원 반달이"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288477"
+   ]
+  },
+  {
+   "name_ko": "국립공원 반달이&꼬미 icon",
+   "author": "국립공원공단",
+   "rows": [
+    "국립공원 반달이&꼬미 icon"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288478"
+   ]
+  },
+  {
+   "name_ko": "국립박물관문화재단클래식체B",
+   "author": "국립박물관문화재단",
+   "rows": [
+    "국립박물관문화재단클래식체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288405&menuNo=200023",
+   "terms_summary": "출처표시, 상업·변형 가능 (공공누리 1유형, img_license01.png)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288405"
+   ]
+  },
+  {
+   "name_ko": "국립박물관문화재단클래식체L",
+   "author": "국립박물관문화재단",
+   "rows": [
+    "국립박물관문화재단클래식체L"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288406&menuNo=200023",
+   "terms_summary": "출처표시, 상업·변형 가능 (공공누리 1유형, img_license01.png)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288406"
+   ]
+  },
+  {
+   "name_ko": "국립박물관문화재단클래식체M",
+   "author": "국립박물관문화재단",
+   "rows": [
+    "국립박물관문화재단클래식체M"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288407&menuNo=200023",
+   "terms_summary": "출처표시, 상업·변형 가능 (공공누리 1유형, img_license01.png)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288407"
+   ]
+  },
+  {
+   "name_ko": "ACC어린이가을담은체",
+   "author": "국립아시아문화전당",
+   "rows": [
+    "ACC어린이가을담은체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13302261"
+   ]
+  },
+  {
+   "name_ko": "ACC어린이마음고운체",
+   "author": "국립아시아문화전당",
+   "rows": [
+    "ACC어린이마음고운체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13302262"
+   ]
+  },
+  {
+   "name_ko": "ACC어린이하늘맑은체",
+   "author": "국립아시아문화전당",
+   "rows": [
+    "ACC어린이하늘맑은체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13302263"
+   ]
+  },
+  {
+   "name_ko": "기상청달콤기후체",
+   "author": "기상청",
+   "rows": [
+    "기상청달콤기후체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333454"
+   ]
+  },
+  {
+   "name_ko": "한글재민체",
+   "author": "김민",
+   "rows": [
+    "한글재민체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13262491&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13262491"
+   ]
+  },
+  {
+   "name_ko": "한글재민체 2.0",
+   "author": "김민",
+   "rows": [
+    "한글재민체 2.0"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288473&menuNo=200023",
+   "terms_summary": "공유마당 이용조건 OFL 표기, 요약정보에 OFL 폰트로 누구나 자유롭게 이용 가능하다고 명시. 제작자 공식 원문은 미확인.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288473"
+   ]
+  },
+  {
+   "name_ko": "한글재민체3.0",
+   "author": "김민",
+   "rows": [
+    "한글재민체3.0"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13304319&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13304319"
+   ]
+  },
+  {
+   "name_ko": "김포평화고딕체B",
+   "author": "김포시",
+   "rows": [
+    "김포평화고딕체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288424&menuNo=200023",
+   "terms_summary": "공공누리 1유형 출처표시 (이용조건 이미지 img_license01.png, 원문파일명에 KOGL 1유형 명시)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288424"
+   ]
+  },
+  {
+   "name_ko": "김포평화고딕체R",
+   "author": "김포시",
+   "rows": [
+    "김포평화고딕체R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288425&menuNo=200023",
+   "terms_summary": "공공누리 1유형 출처표시 (이용조건 이미지 img_license01.png, 원문파일명에 KOGL 1유형 명시)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288425"
+   ]
+  },
+  {
+   "name_ko": "김포평화바탕체",
+   "author": "김포시",
+   "rows": [
+    "김포평화바탕체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288422&menuNo=200023",
+   "terms_summary": "공공누리 1유형 출처표시 (이용조건 이미지 img_license01.png, 원문파일명에 KOGL 1유형 명시)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288422"
+   ]
+  },
+  {
+   "name_ko": "김포평화제목체",
+   "author": "김포시",
+   "rows": [
+    "김포평화제목체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288423&menuNo=200023",
+   "terms_summary": "공공누리 1유형 출처표시 (이용조건 이미지 img_license01.png, 원문파일명에 KOGL 1유형 명시)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288423"
+   ]
+  },
+  {
+   "name_ko": "김해가야체B",
+   "author": "김해시",
+   "rows": [
+    "김해가야체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288370&menuNo=200023",
+   "terms_summary": "요약정보에 추가 조건 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288370"
+   ]
+  },
+  {
+   "name_ko": "김해가야체R",
+   "author": "김해시",
+   "rows": [
+    "김해가야체R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288371&menuNo=200023",
+   "terms_summary": "요약정보에 추가 조건 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288371"
+   ]
+  },
+  {
+   "name_ko": "달서달링체",
+   "author": "대구광역시 달서구",
+   "rows": [
+    "달서달링체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13304359"
+   ]
+  },
+  {
+   "name_ko": "달서힐링체B",
+   "author": "대구광역시 달서구",
+   "rows": [
+    "달서힐링체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13304360"
+   ]
+  },
+  {
+   "name_ko": "달서힐링체M",
+   "author": "대구광역시 달서구",
+   "rows": [
+    "달서힐링체M"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13304361"
+   ]
+  },
+  {
+   "name_ko": "수성돋움체",
+   "author": "대구광역시 수성구",
+   "rows": [
+    "수성돋움체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13304311"
+   ]
+  },
+  {
+   "name_ko": "수성바탕체",
+   "author": "대구광역시 수성구",
+   "rows": [
+    "수성바탕체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13304310"
+   ]
+  },
+  {
+   "name_ko": "수성혜정체",
+   "author": "대구광역시 수성구",
+   "rows": [
+    "수성혜정체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13304309"
+   ]
+  },
+  {
+   "name_ko": "도봉옛길체",
+   "author": "도봉문화원",
+   "rows": [
+    "도봉옛길체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333564"
+   ]
+  },
+  {
+   "name_ko": "가나초콜릿체",
+   "author": "롯데제과",
+   "rows": [
+    "가나초콜릿체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13262104&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인. 1차 검증의 2차 인용은 자체 라이선스(개인·기업 무료, 글꼴 자체 유료 양도·판매 금지)로 OFL 명칭과 다르나 조건은 OFL과 크게 충돌하지 않음.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13262104"
+   ]
+  },
+  {
+   "name_ko": "문화재돌봄체B",
+   "author": "문화재청",
+   "rows": [
+    "문화재돌봄체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288426"
+   ]
+  },
+  {
+   "name_ko": "문화재돌봄체R",
+   "author": "문화재청",
+   "rows": [
+    "문화재돌봄체R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288427"
+   ]
+  },
+  {
+   "name_ko": "Kopub World 돋움체",
+   "author": "문화체육관광부",
+   "rows": [
+    "Kopub World 돋움체 B",
+    "Kopub World 돋움체 L",
+    "Kopub World 돋움체 M"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=419038&menuNo=200023",
+   "terms_summary": "무료 제공; 저작권자 사전승인 없이 수정·변형·임대·재판매 금지; 유료 재판매 금지; KoPub서체 라이선스 약관 참고",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "419038",
+    "13287211",
+    "13287212"
+   ]
+  },
+  {
+   "name_ko": "Kopub World 바탕체",
+   "author": "문화체육관광부",
+   "rows": [
+    "Kopub World 바탕체 B",
+    "Kopub World 바탕체 L",
+    "Kopub World 바탕체 M"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13287213&menuNo=200023",
+   "terms_summary": "무료 제공; 저작권자 사전승인 없이 수정·변형·임대·재판매 금지; 유료 재판매 금지; KoPub서체 라이선스 약관 참고",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13287213",
+    "13287214",
+    "13287215"
+   ]
+  },
+  {
+   "name_ko": "Tlab신영복체",
+   "author": "박윤정앤타이포랩",
+   "rows": [
+    "Tlab신영복체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13111063&menuNo=200133",
+   "terms_summary": "공유마당 이용조건 OFL 표기(기증저작물). 단, 2차 인용본에 출처 표시·유료 판매 금지·수정 및 재배포 금지 문구가 있어 이용 가이드라인 PDF 원문 확인 필요.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13111063"
+   ]
+  },
+  {
+   "name_ko": "영도체B",
+   "author": "부산광역시 영도구",
+   "rows": [
+    "영도체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13382158"
+   ]
+  },
+  {
+   "name_ko": "영도체H",
+   "author": "부산광역시 영도구",
+   "rows": [
+    "영도체H"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13382159"
+   ]
+  },
+  {
+   "name_ko": "영도체R",
+   "author": "부산광역시 영도구",
+   "rows": [
+    "영도체R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13382160"
+   ]
+  },
+  {
+   "name_ko": "부산체",
+   "author": "부산시",
+   "rows": [
+    "부산체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288428"
+   ]
+  },
+  {
+   "name_ko": "상주경천섬체",
+   "author": "상주시",
+   "rows": [
+    "상주경천섬체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13289686"
+   ]
+  },
+  {
+   "name_ko": "상주곶감체",
+   "author": "상주시",
+   "rows": [
+    "상주곶감체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13289687"
+   ]
+  },
+  {
+   "name_ko": "상주다정다감체",
+   "author": "상주시",
+   "rows": [
+    "상주다정다감체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13289688"
+   ]
+  },
+  {
+   "name_ko": "상주해례본체",
+   "author": "상주시",
+   "rows": [
+    "상주해례본체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13289689"
+   ]
+  },
+  {
+   "name_ko": "62570체",
+   "author": "서울보훈청",
+   "rows": [
+    "62570체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288429"
+   ]
+  },
+  {
+   "name_ko": "서울남산세로쓰기체",
+   "author": "서울시",
+   "rows": [
+    "서울남산세로쓰기체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288448"
+   ]
+  },
+  {
+   "name_ko": "서울남산장체B",
+   "author": "서울시",
+   "rows": [
+    "서울남산장체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288445"
+   ]
+  },
+  {
+   "name_ko": "서울남산장체Black",
+   "author": "서울시",
+   "rows": [
+    "서울남산장체Black"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288447"
+   ]
+  },
+  {
+   "name_ko": "서울남산장체EB",
+   "author": "서울시",
+   "rows": [
+    "서울남산장체EB"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288446"
+   ]
+  },
+  {
+   "name_ko": "서울남산장체L",
+   "author": "서울시",
+   "rows": [
+    "서울남산장체L"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288443"
+   ]
+  },
+  {
+   "name_ko": "서울남산장체M",
+   "author": "서울시",
+   "rows": [
+    "서울남산장체M"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288444"
+   ]
+  },
+  {
+   "name_ko": "서울남산체B",
+   "author": "서울시",
+   "rows": [
+    "서울남산체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288441"
+   ]
+  },
+  {
+   "name_ko": "서울남산체EB",
+   "author": "서울시",
+   "rows": [
+    "서울남산체EB"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288442"
+   ]
+  },
+  {
+   "name_ko": "서울남산체L",
+   "author": "서울시",
+   "rows": [
+    "서울남산체L"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288439"
+   ]
+  },
+  {
+   "name_ko": "서울남산체M",
+   "author": "서울시",
+   "rows": [
+    "서울남산체M"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288440"
+   ]
+  },
+  {
+   "name_ko": "서울한강장체B",
+   "author": "서울시",
+   "rows": [
+    "서울한강장체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288436"
+   ]
+  },
+  {
+   "name_ko": "서울한강장체Black",
+   "author": "서울시",
+   "rows": [
+    "서울한강장체Black"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288438"
+   ]
+  },
+  {
+   "name_ko": "서울한강장체EB",
+   "author": "서울시",
+   "rows": [
+    "서울한강장체EB"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288437"
+   ]
+  },
+  {
+   "name_ko": "서울한강장체L",
+   "author": "서울시",
+   "rows": [
+    "서울한강장체L"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288434"
+   ]
+  },
+  {
+   "name_ko": "서울한강장체M",
+   "author": "서울시",
+   "rows": [
+    "서울한강장체M"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288435"
+   ]
+  },
+  {
+   "name_ko": "서울한강체B",
+   "author": "서울시",
+   "rows": [
+    "서울한강체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288432"
+   ]
+  },
+  {
+   "name_ko": "서울한강체EB",
+   "author": "서울시",
+   "rows": [
+    "서울한강체EB"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288433"
+   ]
+  },
+  {
+   "name_ko": "서울한강체L",
+   "author": "서울시",
+   "rows": [
+    "서울한강체L"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288430"
+   ]
+  },
+  {
+   "name_ko": "서울한강체M",
+   "author": "서울시",
+   "rows": [
+    "서울한강체M"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
+   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288431"
+   ]
+  },
+  {
+   "name_ko": "Mapo금빛나루",
+   "author": "서울시 마포구",
+   "rows": [
+    "Mapo금빛나루"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형(출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288397&menuNo=200023",
+   "terms_summary": "이용조건 이미지 alt '공공누리 공공저작물 자유이용허락 1유형 출처표시' (img_license01.png); 출처표시, 상업 이용·변형 가능. 추가 조건 표기 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288397"
+   ]
+  },
+  {
+   "name_ko": "Mapo꽃섬",
+   "author": "서울시 마포구",
+   "rows": [
+    "Mapo꽃섬"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형(출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288398&menuNo=200023",
+   "terms_summary": "이용조건 이미지 alt '공공누리 공공저작물 자유이용허락 1유형 출처표시' (img_license01.png); 출처표시, 상업 이용·변형 가능. 추가 조건 표기 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288398"
+   ]
+  },
+  {
+   "name_ko": "Mapo다카포",
+   "author": "서울시 마포구",
+   "rows": [
+    "Mapo다카포"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288400&menuNo=200023",
+   "terms_summary": "출처표시, 상업·변형 가능 (공공누리 1유형, img_license01.png)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288400"
+   ]
+  },
+  {
+   "name_ko": "Mapo당안리발전소",
+   "author": "서울시 마포구",
+   "rows": [
+    "Mapo당안리발전소"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형(출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288399&menuNo=200023",
+   "terms_summary": "이용조건 이미지 alt '공공누리 공공저작물 자유이용허락 1유형 출처표시' (img_license01.png); 출처표시, 상업 이용·변형 가능. 추가 조건 표기 없음 (원문 파일명은 '당인리발전소' 표기)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288399"
+   ]
+  },
+  {
+   "name_ko": "Mapo마포나루",
+   "author": "서울시 마포구",
+   "rows": [
+    "Mapo마포나루"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seogang.mapo.go.kr/site/main/content/mapo04010201",
+   "terms_summary": "출처표시, 상업적 목적 사용 가능, 단 유료로 판매 금지; 본 게시물은 공공누리 제1유형 (마포구 공식). 공유마당 상세(13288401) 직접 열람은 도구 429로 실패해 재시도하지 않음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288401"
+   ]
+  },
+  {
+   "name_ko": "Mapo배낭여행",
+   "author": "서울시 마포구",
+   "rows": [
+    "Mapo배낭여행"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seogang.mapo.go.kr/site/main/content/mapo04010201",
+   "terms_summary": "출처표시, 상업적 목적 사용 가능, 단 유료로 판매 금지; 본 게시물은 공공누리 제1유형 (마포구 공식). 공유마당 상세(13288402) 직접 열람은 도구 429로 실패해 재시도하지 않음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288402"
+   ]
+  },
+  {
+   "name_ko": "Mapo애민",
+   "author": "서울시 마포구",
+   "rows": [
+    "Mapo애민"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seogang.mapo.go.kr/site/main/content/mapo04010201",
+   "terms_summary": "출처표시, 상업적 목적 사용 가능, 단 유료로 판매 금지; 본 게시물은 공공누리 제1유형 (마포구 공식). 공유마당 상세(13288403) 직접 열람은 도구 429로 실패해 재시도하지 않음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288403"
+   ]
+  },
+  {
+   "name_ko": "Mapo한아름",
+   "author": "서울시 마포구",
+   "rows": [
+    "Mapo한아름"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://seogang.mapo.go.kr/site/main/content/mapo04010201",
+   "terms_summary": "출처표시, 상업적 목적 사용 가능, 단 유료로 판매 금지; 본 게시물은 공공누리 제1유형 (마포구 공식). 공유마당 상세(13288404) 직접 열람은 도구 429로 실패해 재시도하지 않음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288404"
+   ]
+  },
+  {
+   "name_ko": "Mapo홍대프리덤",
+   "author": "서울시 마포구",
+   "rows": [
+    "Mapo홍대프리덤"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288408&menuNo=200023",
+   "terms_summary": "출처표시, 상업·변형 가능 (공공누리 1유형, img_license01.png)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288408"
+   ]
+  },
+  {
+   "name_ko": "은평사가독서체",
+   "author": "서울특별시 은평구",
+   "rows": [
+    "은평사가독서체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13382162"
+   ]
+  },
+  {
+   "name_ko": "순천체B",
+   "author": "순천시",
+   "rows": [
+    "순천체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288373&menuNo=200023",
+   "terms_summary": "요약정보에 추가 조건 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288373"
+   ]
+  },
+  {
+   "name_ko": "순천체R",
+   "author": "순천시",
+   "rows": [
+    "순천체R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 제1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288374&menuNo=200023",
+   "terms_summary": "출처표시, 상업적 이용 가능, 변형 가능 (이용조건 이미지 img_license01.png, 대체텍스트 '공공누리 공공저작물 자유이용허락 1유형 출처표시')",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288374"
+   ]
+  },
+  {
+   "name_ko": "솔뫼 김대건체",
+   "author": "써밋디자인",
+   "rows": [
+    "솔뫼 김대건체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "솔뫼 김대건 글꼴 라이선스(당진시 공식 페이지)",
+   "verdict": "verified_custom_commercial",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://www.dangjin.go.kr/kor/sub04_01_09.do",
+   "terms_summary": "자유롭게 수정·변경하여 영리·비영리 목적으로 개인·기업 모두 사용 가능, 글꼴 폰트 파일(otf/ttf) 자체의 유상 판매 금지. 사용범위 표: 인쇄·웹사이트·영상·BI/CI·임베딩·포장지 모두 O, OFL 항목은 X로 표시.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288333"
+   ]
+  },
+  {
+   "name_ko": "아산이순신돋움체B",
+   "author": "아산시",
+   "rows": [
+    "아산이순신돋움체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288451"
+   ]
+  },
+  {
+   "name_ko": "아산이순신돋움체L",
+   "author": "아산시",
+   "rows": [
+    "아산이순신돋움체L"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288452"
+   ]
+  },
+  {
+   "name_ko": "아산이순신돋움체M",
+   "author": "아산시",
+   "rows": [
+    "아산이순신돋움체M"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288453"
+   ]
+  },
+  {
+   "name_ko": "아산이순신체B",
+   "author": "아산시",
+   "rows": [
+    "아산이순신체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288449"
+   ]
+  },
+  {
+   "name_ko": "아산이순신체R",
+   "author": "아산시",
+   "rows": [
+    "아산이순신체R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288450"
+   ]
+  },
+  {
+   "name_ko": "안동엄마까투리체",
+   "author": "안동시",
+   "rows": [
+    "안동엄마까투리체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 제1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288375&menuNo=200023",
+   "terms_summary": "출처표시, 상업적 이용 가능, 변형 가능 (이용조건 이미지 img_license01.png)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288375"
+   ]
+  },
+  {
+   "name_ko": "안동월영교체",
+   "author": "안동시",
+   "rows": [
+    "안동월영교체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 제1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288376&menuNo=200023",
+   "terms_summary": "출처표시, 상업적 이용 가능, 변형 가능 (이용조건 이미지 img_license01.png)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288376"
+   ]
+  },
+  {
+   "name_ko": "양평군체",
+   "author": "양평군",
+   "rows": [
+    "양평군체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 제1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288377&menuNo=200023",
+   "terms_summary": "출처표시, 상업적 이용 가능, 변형 가능 (이용조건 이미지 img_license01.png, 원문파일명 '59.양평군체(KOGL 1유형).zip')",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288377"
+   ]
+  },
+  {
+   "name_ko": "영양군음식디미방체",
+   "author": "영양군",
+   "rows": [
+    "영양군음식디미방체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288454"
+   ]
+  },
+  {
+   "name_ko": "예산추사사랑체",
+   "author": "예산시",
+   "rows": [
+    "예산추사사랑체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288474"
+   ]
+  },
+  {
+   "name_ko": "예산추사사랑체B",
+   "author": "예산시",
+   "rows": [
+    "예산추사사랑체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288475"
+   ]
+  },
+  {
+   "name_ko": "완도희망체R",
+   "author": "완도군",
+   "rows": [
+    "완도희망체R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288472"
+   ]
+  },
+  {
+   "name_ko": "온글잎 의청수 다경체",
+   "author": "의왕시청소련수련관",
+   "rows": [
+    "온글잎 의청수 다경체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13329086&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13329086"
+   ]
+  },
+  {
+   "name_ko": "온글잎 의청수 시우체",
+   "author": "의왕시청소련수련관",
+   "rows": [
+    "온글잎 의청수 시우체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13329087&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13329087"
+   ]
+  },
+  {
+   "name_ko": "온글잎 의청수 윤영체",
+   "author": "의왕시청소련수련관",
+   "rows": [
+    "온글잎 의청수 윤영체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13329088&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (2026-12-04 직접 확인). 제작자 공식 페이지 원문은 별도 미확인.",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13329088"
+   ]
+  },
+  {
+   "name_ko": "푸른전남체B",
+   "author": "전라남도",
+   "rows": [
+    "푸른전남체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형(출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288387&menuNo=200023",
+   "terms_summary": "이용조건 이미지 alt '공공누리 공공저작물 자유이용허락 1유형 출처표시' (img_license01.png); 출처표시, 상업 이용·변형 가능. 추가 조건 표기 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288387"
+   ]
+  },
+  {
+   "name_ko": "푸른전남체R",
+   "author": "전라남도",
+   "rows": [
+    "푸른전남체R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형(출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288389&menuNo=200023",
+   "terms_summary": "이용조건 이미지 alt '공공누리 공공저작물 자유이용허락 1유형 출처표시' (img_license01.png); 출처표시, 상업 이용·변형 가능. 추가 조건 표기 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288389"
+   ]
+  },
+  {
+   "name_ko": "광양감동체",
+   "author": "전라남도 광양시",
+   "rows": [
+    "광양감동체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333451"
+   ]
+  },
+  {
+   "name_ko": "광양햇살체B",
+   "author": "전라남도 광양시",
+   "rows": [
+    "광양햇살체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333453"
+   ]
+  },
+  {
+   "name_ko": "광양햇살체R",
+   "author": "전라남도 광양시",
+   "rows": [
+    "광양햇살체R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333452"
+   ]
+  },
+  {
+   "name_ko": "해남체",
+   "author": "전라남도 해남군",
+   "rows": [
+    "해남체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288455"
+   ]
+  },
+  {
+   "name_ko": "완주누리체",
+   "author": "전라북도 완주군",
+   "rows": [
+    "완주누리체 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333583"
+   ]
+  },
+  {
+   "name_ko": "완주대둔산체",
+   "author": "전라북도 완주군",
+   "rows": [
+    "완주대둔산체 B",
+    "완주대둔산체 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333584",
+    "13333585"
+   ]
+  },
+  {
+   "name_ko": "전주완판본체각B",
+   "author": "전주시",
+   "rows": [
+    "전주완판본체각B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288456"
+   ]
+  },
+  {
+   "name_ko": "전주완판본체각L",
+   "author": "전주시",
+   "rows": [
+    "전주완판본체각L"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288458"
+   ]
+  },
+  {
+   "name_ko": "전주완판본체각R",
+   "author": "전주시",
+   "rows": [
+    "전주완판본체각R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288457"
+   ]
+  },
+  {
+   "name_ko": "전주완판본체순B",
+   "author": "전주시",
+   "rows": [
+    "전주완판본체순B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288459"
+   ]
+  },
+  {
+   "name_ko": "전주완판본체순L",
+   "author": "전주시",
+   "rows": [
+    "전주완판본체순L"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288461"
+   ]
+  },
+  {
+   "name_ko": "전주완판본체순R",
+   "author": "전주시",
+   "rows": [
+    "전주완판본체순R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288460"
+   ]
+  },
+  {
+   "name_ko": "정선아리랑뿌리체",
+   "author": "정선군",
+   "rows": [
+    "정선아리랑뿌리체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 제1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288384&menuNo=200023",
+   "terms_summary": "출처표시, 상업적 이용 가능, 변형 가능 (이용조건 이미지 img_license01.png, 원문파일명 '72.정선아리랑 뿌리체(KOGL 1유형).zip')",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288384"
+   ]
+  },
+  {
+   "name_ko": "정선아리랑체",
+   "author": "정선군",
+   "rows": [
+    "정선아리랑체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 제1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288386&menuNo=200023",
+   "terms_summary": "출처표시, 상업적 이용 가능, 변형 가능 (이용조건 이미지 img_license01.png, 원문파일명 '74.정선아리랑체(KOGL 1유형).zip')",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288386"
+   ]
+  },
+  {
+   "name_ko": "정선아리랑혼체",
+   "author": "정선군",
+   "rows": [
+    "정선아리랑혼체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 제1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288385&menuNo=200023",
+   "terms_summary": "출처표시, 상업적 이용 가능, 변형 가능 (이용조건 이미지 img_license01.png, 원문파일명 '73.정선아리랑 혼체(KOGL 1유형).zip')",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288385"
+   ]
+  },
+  {
+   "name_ko": "제주고딕체",
+   "author": "제주특별자치도",
+   "rows": [
+    "제주고딕체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=419035&menuNo=200023",
+   "terms_summary": "누구나 무료 다운로드·자유 사용 가능(영상·인쇄·웹·모바일); 유료로 양도하거나 판매하는 등 상업적 행위 금지",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "419035"
+   ]
+  },
+  {
+   "name_ko": "제주명조체",
+   "author": "제주특별자치도",
+   "rows": [
+    "제주명조체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13287188&menuNo=200023",
+   "terms_summary": "누구나 무료 다운로드·자유 사용 가능(영상·인쇄·웹·모바일); 유료로 양도하거나 판매하는 등 상업적 행위 금지",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13287188"
+   ]
+  },
+  {
+   "name_ko": "제주한라산체",
+   "author": "제주특별자치도",
+   "rows": [
+    "제주한라산체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13287189&menuNo=200023",
+   "terms_summary": "누구나 무료 다운로드·자유 사용 가능(영상·인쇄·웹·모바일); 유료로 양도하거나 판매하는 등 상업적 행위 금지",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13287189"
+   ]
+  },
+  {
+   "name_ko": "창원단감아삭체",
+   "author": "창원시",
+   "rows": [
+    "창원단감아삭체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288462"
+   ]
+  },
+  {
+   "name_ko": "충북대70주년체B",
+   "author": "충북대학교",
+   "rows": [
+    "충북대70주년체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13302265"
+   ]
+  },
+  {
+   "name_ko": "충북대70주년체R",
+   "author": "충북대학교",
+   "rows": [
+    "충북대70주년체R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13302266"
+   ]
+  },
+  {
+   "name_ko": "충북대직지체",
+   "author": "충북대학교",
+   "rows": [
+    "충북대직지체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13302267"
+   ]
+  },
+  {
+   "name_ko": "생거진천체",
+   "author": "충청북도 진천군",
+   "rows": [
+    "생거진천체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13304548"
+   ]
+  },
+  {
+   "name_ko": "칠곡할매서체(권안자할머니)",
+   "author": "칠곡군",
+   "rows": [
+    "칠곡할매서체(권안자할머니)"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288463"
+   ]
+  },
+  {
+   "name_ko": "칠곡할매서체(김영분할머니)",
+   "author": "칠곡군",
+   "rows": [
+    "칠곡할매서체(김영분할머니)"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288464"
+   ]
+  },
+  {
+   "name_ko": "칠곡할매서체(이원순할머니)",
+   "author": "칠곡군",
+   "rows": [
+    "칠곡할매서체(이원순할머니)"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288465"
+   ]
+  },
+  {
+   "name_ko": "칠곡할매서체(이종희할머니)",
+   "author": "칠곡군",
+   "rows": [
+    "칠곡할매서체(이종희할머니)"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288466"
+   ]
+  },
+  {
+   "name_ko": "칠곡할매서체(추유물할머니)",
+   "author": "칠곡군",
+   "rows": [
+    "칠곡할매서체(추유물할머니)"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인 (공공누리 목록 표기는 칠곡할매서체(추유을)). 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288467"
+   ]
+  },
+  {
+   "name_ko": "포천막걸리체",
+   "author": "포천시",
+   "rows": [
+    "포천막걸리체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288372&menuNo=200023",
+   "terms_summary": "요약정보에 추가 조건 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288372"
+   ]
+  },
+  {
+   "name_ko": "학교안심 가을소풍",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 가을소풍 L",
+    "학교안심 가을소풍 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301120000000000007",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333603",
+    "13333604"
+   ]
+  },
+  {
+   "name_ko": "학교안심 곧은제목",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 곧은제목 M",
+    "학교안심 곧은제목 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301120000000000001",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333599",
+    "13333600"
+   ]
+  },
+  {
+   "name_ko": "학교안심 구름",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 구름 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000001",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366483"
+   ]
+  },
+  {
+   "name_ko": "학교안심 그림일기",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 그림일기 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000001",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13372620"
+   ]
+  },
+  {
+   "name_ko": "학교안심 꼬꼬마",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 꼬꼬마 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000004",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366484"
+   ]
+  },
+  {
+   "name_ko": "학교안심 꽈배기",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 꽈배기 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000007",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366485"
+   ]
+  },
+  {
+   "name_ko": "학교안심 꾸러기",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 꾸러기 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301120000000000004",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333613"
+   ]
+  },
+  {
+   "name_ko": "학교안심 나들이",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 나들이 L",
+    "학교안심 나들이 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000002",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13372621",
+    "13372622"
+   ]
+  },
+  {
+   "name_ko": "학교안심 나무",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 나무 L",
+    "학교안심 나무 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000013",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366486",
+    "13366487"
+   ]
+  },
+  {
+   "name_ko": "학교안심 돋보기",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 돋보기 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000011",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366488"
+   ]
+  },
+  {
+   "name_ko": "학교안심 돌담",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 돌담 L",
+    "학교안심 돌담 M",
+    "학교안심 돌담 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301090000000000003",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333617",
+    "13333618",
+    "13333619"
+   ]
+  },
+  {
+   "name_ko": "학교안심 둥근미소",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 둥근미소 R",
+    "학교안심 둥근미소 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000003",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13372623",
+    "13372624"
+   ]
+  },
+  {
+   "name_ko": "학교안심 뜀틀",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 뜀틀 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000012",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366489"
+   ]
+  },
+  {
+   "name_ko": "학교안심 리코더",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 리코더 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000002",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366490"
+   ]
+  },
+  {
+   "name_ko": "학교안심 마법사",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 마법사 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000003",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366491"
+   ]
+  },
+  {
+   "name_ko": "학교안심 맑은날",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 맑은날 M",
+    "학교안심 맑은날 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301110000000000002",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333601",
+    "13333602"
+   ]
+  },
+  {
+   "name_ko": "학교안심 모험가",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 모험가 B",
+    "학교안심 모험가 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000006",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366492",
+    "13366493"
+   ]
+  },
+  {
+   "name_ko": "학교안심 몽글몽글",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 몽글몽글 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000009",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366494"
+   ]
+  },
+  {
+   "name_ko": "학교안심 물결",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 물결 B",
+    "학교안심 물결 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000010",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366495",
+    "13366496"
+   ]
+  },
+  {
+   "name_ko": "학교안심 바른돋움",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 바른돋움 R",
+    "학교안심 바른돋움 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301110000000000001",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333607",
+    "13333608"
+   ]
+  },
+  {
+   "name_ko": "학교안심 바른바탕",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 바른바탕 R",
+    "학교안심 바른바탕 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301120000000000002",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333605",
+    "13333606"
+   ]
+  },
+  {
+   "name_ko": "학교안심 받아쓰기",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 받아쓰기 L",
+    "학교안심 받아쓰기 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000004",
+   "terms_summary": "KERIS 공식 상세 페이지: OFL 방식 도입, 상업 이용·문서/인쇄/출판/광고/영상/CI·BI/웹사이트/UI·UX/E-BOOK/임베딩 허용, 출처 표기 의무 없음, 폰트 파일 수정·재배포 허용 (2026-12-04 브라우저 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13372625",
+    "13372626"
+   ]
+  },
+  {
+   "name_ko": "학교안심 별빛하늘",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 별빛하늘 L",
+    "학교안심 별빛하늘 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000005",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13372627",
+    "13372628"
+   ]
+  },
+  {
+   "name_ko": "학교안심 별자리",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 별자리 L",
+    "학교안심 별자리 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000006",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13372629",
+    "13372630"
+   ]
+  },
+  {
+   "name_ko": "학교안심 봄방학",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 봄방학 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301120000000000005",
+   "terms_summary": "KERIS 공식 상세 페이지: OFL 방식 도입, 상업 이용·문서/인쇄/출판/광고/영상/CI·BI/웹사이트/UI·UX/E-BOOK/임베딩 허용, 출처 표기 의무 없음, 폰트 파일 수정·재배포 허용 (2026-12-04 브라우저 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333622"
+   ]
+  },
+  {
+   "name_ko": "학교안심 분필",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 분필 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301060000000000005",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333621"
+   ]
+  },
+  {
+   "name_ko": "학교안심 붓펜",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 붓펜 L",
+    "학교안심 붓펜 M",
+    "학교안심 붓펜 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301120000000000003",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333614",
+    "13333615",
+    "13333616"
+   ]
+  },
+  {
+   "name_ko": "학교안심 사물함",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 사물함 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000005",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366497"
+   ]
+  },
+  {
+   "name_ko": "학교안심 산뜻돋움",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 산뜻돋움 L",
+    "학교안심 산뜻돋움 M"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301090000000000001",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333611",
+    "13333612"
+   ]
+  },
+  {
+   "name_ko": "학교안심 산뜻바탕",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 산뜻바탕 L",
+    "학교안심 산뜻바탕 M"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301090000000000002",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333609",
+    "13333610"
+   ]
+  },
+  {
+   "name_ko": "학교안심 소나기",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 소나기 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000008",
+   "terms_summary": "KERIS 공식 상세 페이지: OFL 방식 도입, 상업 이용·문서/인쇄/출판/광고/영상/CI·BI/웹사이트/UI·UX/E-BOOK/임베딩 허용, 출처 표기 의무 없음, 폰트 파일 수정·재배포 허용 (2026-12-04 브라우저 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366498"
+   ]
+  },
+  {
+   "name_ko": "학교안심 알림장",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 알림장 R",
+    "학교안심 알림장 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000007",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13372631",
+    "13372632"
+   ]
+  },
+  {
+   "name_ko": "학교안심 여행",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 여행 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000020",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366499"
+   ]
+  },
+  {
+   "name_ko": "학교안심 우산",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 우산 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000018",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366500"
+   ]
+  },
+  {
+   "name_ko": "학교안심 우주",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 우주 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301120000000000006",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333620"
+   ]
+  },
+  {
+   "name_ko": "학교안심 운동장",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 운동장 L"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000016",
+   "terms_summary": "KERIS 공식 상세 페이지: OFL 방식 도입, 상업 이용·문서/인쇄/출판/광고/영상/CI·BI/웹사이트/UI·UX/E-BOOK/임베딩 허용, 출처 표기 의무 없음, 폰트 파일 수정·재배포 허용 (2026-12-04 브라우저 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366501"
+   ]
+  },
+  {
+   "name_ko": "학교안심 은하수",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 은하수 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000014",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366502"
+   ]
+  },
+  {
+   "name_ko": "학교안심 점심시간",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 점심시간 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000017",
+   "terms_summary": "KERIS 공식 상세 페이지: OFL 방식 도입, 상업 이용·문서/인쇄/출판/광고/영상/CI·BI/웹사이트/UI·UX/E-BOOK/임베딩 허용, 출처 표기 의무 없음, 폰트 파일 수정·재배포 허용 (2026-12-04 브라우저 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366503"
+   ]
+  },
+  {
+   "name_ko": "학교안심 지우개",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 지우개 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000019",
+   "terms_summary": "KERIS 공식 상세 페이지: OFL 방식 도입, 상업 이용·문서/인쇄/출판/광고/영상/CI·BI/웹사이트/UI·UX/E-BOOK/임베딩 허용, 출처 표기 의무 없음, 폰트 파일 수정·재배포 허용 (2026-12-04 브라우저 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366504"
+   ]
+  },
+  {
+   "name_ko": "학교안심 출석부",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 출석부 L",
+    "학교안심 출석부 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000008",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13372633",
+    "13372634"
+   ]
+  },
+  {
+   "name_ko": "학교안심 칠판지우개",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 칠판지우개 L",
+    "학교안심 칠판지우개 B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000009",
+   "terms_summary": "KERIS 공식 상세 페이지: OFL 방식 도입, 상업 이용·문서/인쇄/출판/광고/영상/CI·BI/웹사이트/UI·UX/E-BOOK/임베딩 허용, 출처 표기 의무 없음, 폰트 파일 수정·재배포 허용 (2026-12-04 브라우저 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13372635",
+    "13372636"
+   ]
+  },
+  {
+   "name_ko": "학교안심 콧수염",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 콧수염 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000021",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366505"
+   ]
+  },
+  {
+   "name_ko": "학교안심 투호",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 투호 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000015",
+   "terms_summary": "KERIS 공식 상세 페이지: OFL 방식 도입, 상업 이용·문서/인쇄/출판/광고/영상/CI·BI/웹사이트/UI·UX/E-BOOK/임베딩 허용, 출처 표기 의무 없음, 폰트 파일 수정·재배포 허용 (2026-12-04 브라우저 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366506"
+   ]
+  },
+  {
+   "name_ko": "학교안심 퍼즐",
+   "author": "한국교육학술정보원",
+   "rows": [
+    "학교안심 퍼즐 Black",
+    "학교안심 퍼즐 Outline"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (Open Font License)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000010",
+   "terms_summary": "공식 안내표: 문서·인쇄·출판·광고·영상·CI/BI·웹사이트·UI/UX·E-BOOK·임베딩 허용, 상업적 이용 허용, 폰트 파일 수정 및 재배포 허용, 출처 표기 의무 없음, 폰트 파일 자체의 유료 판매 없음, 수정·편집·복사·배포 대가 비용 청구·수령 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13372637",
+    "13372638"
+   ]
+  },
+  {
+   "name_ko": "한국기계연구원B",
+   "author": "한국기계연구원",
+   "rows": [
+    "한국기계연구원B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13304496"
+   ]
+  },
+  {
+   "name_ko": "한국기계연구원L",
+   "author": "한국기계연구원",
+   "rows": [
+    "한국기계연구원L"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13304495"
+   ]
+  },
+  {
+   "name_ko": "한돋음체B",
+   "author": "한국수력원자력",
+   "rows": [
+    "한돋음체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형(출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288390&menuNo=200023",
+   "terms_summary": "이용조건 이미지 alt '공공누리 공공저작물 자유이용허락 1유형 출처표시' (img_license01.png); 출처표시, 상업 이용·변형 가능. 추가 조건 표기 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288390"
+   ]
+  },
+  {
+   "name_ko": "한돋음체R",
+   "author": "한국수력원자력",
+   "rows": [
+    "한돋음체R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형(출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288391&menuNo=200023",
+   "terms_summary": "이용조건 이미지 alt '공공누리 공공저작물 자유이용허락 1유형 출처표시' (img_license01.png); 출처표시, 상업 이용·변형 가능. 추가 조건 표기 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288391"
+   ]
+  },
+  {
+   "name_ko": "한울림체",
+   "author": "한국수력원자력",
+   "rows": [
+    "한울림체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형(출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288392&menuNo=200023",
+   "terms_summary": "이용조건 이미지 alt '공공누리 공공저작물 자유이용허락 1유형 출처표시' (img_license01.png); 출처표시, 상업 이용·변형 가능. 추가 조건 표기 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288392"
+   ]
+  },
+  {
+   "name_ko": "KoddiUD 온고딕",
+   "author": "한국장애인개발원",
+   "rows": [
+    "KoddiUD 온고딕 B",
+    "KoddiUD 온고딕 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371554",
+    "13371556"
+   ]
+  },
+  {
+   "name_ko": "KoddiUD 온고딕 EB",
+   "author": "한국장애인개발원",
+   "rows": [
+    "KoddiUD 온고딕 EB"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371555"
+   ]
+  },
+  {
+   "name_ko": "KCC 안중근체",
+   "author": "한국저작권위원회",
+   "rows": [
+    "KCC 안중근체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (OPEN FONT LICENSE)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13214025&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (openfontlicense.org 링크)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13214025"
+   ]
+  },
+  {
+   "name_ko": "KCC간판체",
+   "author": "한국저작권위원회",
+   "rows": [
+    "KCC간판체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (OPEN FONT LICENSE)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13333397&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (openfontlicense.org 링크)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13333397"
+   ]
+  },
+  {
+   "name_ko": "KCC김환기체",
+   "author": "한국저작권위원회",
+   "rows": [
+    "KCC김환기체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (OPEN FONT LICENSE)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13300207&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (openfontlicense.org 링크)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13300207"
+   ]
+  },
+  {
+   "name_ko": "KCC김훈체",
+   "author": "한국저작권위원회",
+   "rows": [
+    "KCC김훈체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (OPEN FONT LICENSE)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13072021&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (openfontlicense.org 링크)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13072021"
+   ]
+  },
+  {
+   "name_ko": "KCC도담도담체",
+   "author": "한국저작권위원회",
+   "rows": [
+    "KCC도담도담체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (OPEN FONT LICENSE)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13209184&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (openfontlicense.org 링크)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13209184"
+   ]
+  },
+  {
+   "name_ko": "KCC무럭무럭체",
+   "author": "한국저작권위원회",
+   "rows": [
+    "KCC무럭무럭체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (OPEN FONT LICENSE)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13262151&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (openfontlicense.org 링크)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13262151"
+   ]
+  },
+  {
+   "name_ko": "KCC방정환체",
+   "author": "한국저작권위원회",
+   "rows": [
+    "KCC방정환체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (OPEN FONT LICENSE)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13372653&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (openfontlicense.org 링크)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13372653"
+   ]
+  },
+  {
+   "name_ko": "KCC손기정체",
+   "author": "한국저작권위원회",
+   "rows": [
+    "KCC손기정체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (OPEN FONT LICENSE)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13305046&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (openfontlicense.org 링크)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13305046"
+   ]
+  },
+  {
+   "name_ko": "KCC안창호체",
+   "author": "한국저작권위원회",
+   "rows": [
+    "KCC안창호체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (OPEN FONT LICENSE)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13366248&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (openfontlicense.org 링크)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13366248"
+   ]
+  },
+  {
+   "name_ko": "KCC은영체",
+   "author": "한국저작권위원회",
+   "rows": [
+    "KCC은영체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (OPEN FONT LICENSE)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13072022&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (openfontlicense.org 링크)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13072022"
+   ]
+  },
+  {
+   "name_ko": "KCC임권택체",
+   "author": "한국저작권위원회",
+   "rows": [
+    "KCC임권택체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (OPEN FONT LICENSE)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13285735&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (openfontlicense.org 링크)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13285735"
+   ]
+  },
+  {
+   "name_ko": "KCC정범체",
+   "author": "한국저작권위원회",
+   "rows": [
+    "KCC정범체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (OPEN FONT LICENSE)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13300206&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (openfontlicense.org 링크)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13300206"
+   ]
+  },
+  {
+   "name_ko": "KCC차쌤체",
+   "author": "한국저작권위원회",
+   "rows": [
+    "KCC차쌤체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (OPEN FONT LICENSE)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13285736&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (openfontlicense.org 링크)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13285736"
+   ]
+  },
+  {
+   "name_ko": "KCC한빛체",
+   "author": "한국저작권위원회",
+   "rows": [
+    "KCC한빛체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (OPEN FONT LICENSE)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13371550&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (openfontlicense.org 링크)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371550"
+   ]
+  },
+  {
+   "name_ko": "KCC혜림체",
+   "author": "한국저작권위원회",
+   "rows": [
+    "KCC혜림체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "OFL (OPEN FONT LICENSE)",
+   "verdict": "verified_ofl",
+   "evidence_tier": "publisher_official",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13372654&menuNo=200023",
+   "terms_summary": "공유마당 상세정보 이용조건에 OFL (OPEN FONT LICENSE) 표시 (openfontlicense.org 링크)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13372654"
+   ]
+  },
+  {
+   "name_ko": "전기안전체",
+   "author": "한국전기안전공사",
+   "rows": [
+    "전기안전체 B",
+    "전기안전체 R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 안심글꼴 목록(365종) '2. 공공누리 1유형' 섹션에 분류됨: 출처표시 시 상업·비상업 이용, 변형·2차적 저작물 작성 가능 (2026-12-04 직접 확인)",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13371591",
+    "13371592"
+   ]
+  },
+  {
+   "name_ko": "순바탕체",
+   "author": "한국출판문화산업진흥원",
+   "rows": [
+    "순바탕체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인 (공공누리 목록에는 순바탕체 B/L/M으로 등재, 패밀리 단위 확인). 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288468"
+   ]
+  },
+  {
+   "name_ko": "LH안단테체",
+   "author": "한국토지주택공사",
+   "rows": [
+    "LH안단테체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288469"
+   ]
+  },
+  {
+   "name_ko": "LH체",
+   "author": "한국토지주택공사",
+   "rows": [
+    "LH체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형(출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288396&menuNo=200023",
+   "terms_summary": "이용조건 이미지 alt '공공누리 공공저작물 자유이용허락 1유형 출처표시' (img_license01.png); 출처표시, 상업 이용·변형 가능. 추가 조건 표기 없음",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288396"
+   ]
+  },
+  {
+   "name_ko": "환경체B",
+   "author": "한국환경공단",
+   "rows": [
+    "환경체B"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288470"
+   ]
+  },
+  {
+   "name_ko": "환경체R",
+   "author": "한국환경공단",
+   "rows": [
+    "환경체R"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13288471"
+   ]
+  },
+  {
+   "name_ko": "횡성한우체",
+   "author": "횡성군",
+   "rows": [
+    "횡성한우체"
+   ],
+   "status": "published",
+   "source_key": "public_data",
+   "license_name": "공공누리 제1유형 (출처표시)",
+   "verdict": "verified_kogl1",
+   "evidence_tier": "gongu_secondary",
+   "evidence_url": "https://www.kogl.or.kr/freeFontFileDown.do?idx=457",
+   "terms_summary": "공공누리 공식 안심 글꼴파일 목록(365종)에서 공공누리 1유형 섹션에 등재 확인. 공유마당 상세 페이지는 텍스트 조회로 직접 열지 못해 공공누리 공식 목록으로 확인함",
+   "checked_at": "2026-12-04",
+   "external_ids": [
+    "13302264"
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "family": "42dot Sans",
+   "reason": "not_in_google_fonts_api",
+   "in_fontsource": true,
+   "fontsource_license": "OFL-1.1",
+   "repo_dir": "ofl/42dotsans",
+   "repo_license_field": "OFL",
+   "license_file": "ofl/42dotsans/OFL.txt",
+   "status": "candidate",
+   "checked_at": "2026-12-04"
+  },
+  {
+   "family": "Batang",
+   "reason": "not_in_google_fonts_api",
+   "in_fontsource": false,
+   "fontsource_license": null,
+   "repo_dir": "ofl/batang",
+   "repo_license_field": "OFL",
+   "license_file": "ofl/batang/OFL.txt",
+   "status": "candidate",
+   "checked_at": "2026-12-04"
+  },
+  {
+   "family": "BatangChe",
+   "reason": "not_in_google_fonts_api",
+   "in_fontsource": false,
+   "fontsource_license": null,
+   "repo_dir": "ofl/batangche",
+   "repo_license_field": "OFL",
+   "license_file": "ofl/batangche/OFL.txt",
+   "status": "candidate",
+   "checked_at": "2026-12-04"
+  },
+  {
+   "family": "Dotum",
+   "reason": "not_in_google_fonts_api",
+   "in_fontsource": false,
+   "fontsource_license": null,
+   "repo_dir": "ofl/dotum",
+   "repo_license_field": "OFL",
+   "license_file": "ofl/dotum/OFL.txt",
+   "status": "candidate",
+   "checked_at": "2026-12-04"
+  },
+  {
+   "family": "DotumChe",
+   "reason": "not_in_google_fonts_api",
+   "in_fontsource": false,
+   "fontsource_license": null,
+   "repo_dir": "ofl/dotumche",
+   "repo_license_field": "OFL",
+   "license_file": "ofl/dotumche/OFL.txt",
+   "status": "candidate",
+   "checked_at": "2026-12-04"
+  },
+  {
+   "family": "Gulim",
+   "reason": "not_in_google_fonts_api",
+   "in_fontsource": false,
+   "fontsource_license": null,
+   "repo_dir": "ofl/gulim",
+   "repo_license_field": "OFL",
+   "license_file": "ofl/gulim/OFL.txt",
+   "status": "candidate",
+   "checked_at": "2026-12-04"
+  },
+  {
+   "family": "GulimChe",
+   "reason": "not_in_google_fonts_api",
+   "in_fontsource": false,
+   "fontsource_license": null,
+   "repo_dir": "ofl/gulimche",
+   "repo_license_field": "OFL",
+   "license_file": "ofl/gulimche/OFL.txt",
+   "status": "candidate",
+   "checked_at": "2026-12-04"
+  },
+  {
+   "family": "Gungsuh",
+   "reason": "not_in_google_fonts_api",
+   "in_fontsource": false,
+   "fontsource_license": null,
+   "repo_dir": "ofl/gungsuh",
+   "repo_license_field": "OFL",
+   "license_file": "ofl/gungsuh/OFL.txt",
+   "status": "candidate",
+   "checked_at": "2026-12-04"
+  },
+  {
+   "family": "GungsuhChe",
+   "reason": "not_in_google_fonts_api",
+   "in_fontsource": false,
+   "fontsource_license": null,
+   "repo_dir": "ofl/gungsuhche",
+   "repo_license_field": "OFL",
+   "license_file": "ofl/gungsuhche/OFL.txt",
+   "status": "candidate",
+   "checked_at": "2026-12-04"
+  }
+ ]
+}

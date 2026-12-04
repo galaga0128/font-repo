@@ -1,0 +1,36 @@
+# font-repo — 상업용 무료 폰트 데이터셋 API
+
+상업 콘텐츠(영상·이미지·웹툰·웹)에 쓸 수 있는 무료 폰트의 메타데이터와 공식 링크를 JSON으로 제공합니다.
+폰트 파일 자체는 포함하지 않으며, 각 폰트의 공식 배포처 링크만 제공합니다.
+
+## API 주소
+
+- 전체 데이터셋: https://raw.githubusercontent.com/galaga0128/font-repo/main/fonts.json
+
+## 구성 (fonts.json v0.2.0)
+
+- `fonts` — Google Fonts 한글 38종. 라이선스는 google/fonts 저장소의 OFL.txt(SHA256 근거 포함)로 검증됨.
+- `public_data_fonts` — 공공데이터포털 한국저작권위원회 무료폰트 목록(328행)에서 공식 배포처 라이선스를 검증한 266패밀리.
+  - `verdict`: verified_ofl / verified_kogl1(공공누리 제1유형) / verified_kogl3(제3유형, 변경 금지) / verified_custom_commercial(제작사 자체 라이선스)
+  - `evidence_tier`: publisher_official(제작자 공식 페이지 직접 확인) / gongu_secondary(공유마당·공공누리 공식 목록 표기 확인) / google_fonts_dataset
+  - `evidence_url`: 라이선스 근거 공식 페이지
+  - `terms_summary`: 공식 페이지에 명시된 이용 조건 요약
+- `candidates` — Google API에 아직 없는 후보 9종 (42dot Sans, 바탕·돋움·굴림·궁서 계열). 공개 목록에 포함되지 않음.
+
+## AI에서 사용하는 방법
+
+Codex·Claude Code 등에서 아래처럼 요청하면 됩니다.
+
+```
+https://raw.githubusercontent.com/galaga0128/font-repo/main/fonts.json 에서
+상업 콘텐츠에 쓸 수 있는 한글 폰트 목록을 가져와서, 용도에 맞는 폰트를 골라줘.
+각 폰트의 라이선스(license_name, verdict)와 evidence_url의 공식 조건을 확인하고,
+폰트 파일은 공식 링크에서 받도록 안내해줘.
+```
+
+## 주의
+
+- 이 데이터셋은 라이선스 검증 기록이며, 실제 사용 전에는 각 폰트의 `evidence_url`에서 최신 조건을 다시 확인하세요.
+- 공공누리 제1·3유형은 출처표시가 필요합니다. 제3유형은 변경이 금지됩니다.
+- `verified_custom_commercial`은 OFL이 아닌 제작사 자체 라이선스입니다. `terms_summary`의 추가 조건(유료 판매 금지 등)을 확인하세요.
+- 폰트 파일의 재배포·미러링은 하지 않습니다.

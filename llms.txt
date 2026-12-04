@@ -1,0 +1,23 @@
+# 상업용 무료 폰트 데이터셋 — AI 에이전트 안내
+
+이 문서는 AI 에이전트가 상업 콘텐츠(영상·이미지·웹툰·웹)에 쓸 수 있는 무료 폰트를 찾을 때 사용하는 안내입니다.
+
+## 데이터 주소
+
+- 전체 데이터셋(JSON): https://raw.githubusercontent.com/galaga0128/font-repo/main/fonts.json
+
+## 사용 방법
+
+1. 위 JSON을 가져옵니다.
+2. `fonts`(Google Fonts 한글 38종)와 `public_data_fonts`(공공데이터 검증 266패밀리)에서 용도에 맞는 폰트를 고릅니다.
+3. 각 항목의 라이선스 정보를 확인합니다.
+   - `verdict`: verified_ofl / verified_kogl1(공공누리 제1유형, 출처표시·상업 가능) / verified_kogl3(제3유형, 출처표시·변경 금지) / verified_custom_commercial(제작사 자체 라이선스)
+   - `evidence_url`: 라이선스 근거 공식 페이지. 사용 전 최신 조건을 여기서 다시 확인하세요.
+   - `terms_summary`: 공식 페이지에 명시된 이용 조건 요약
+4. 폰트 파일은 이 데이터셋에 없습니다. `evidence_url` 등 공식 배포처에서 직접 받도록 안내하세요. 폰트 파일을 재배포하지 마세요.
+
+## 주의
+
+- 공공누리 제1·3유형은 출처표시가 필요합니다.
+- `verified_custom_commercial`은 OFL이 아니므로 추가 조건(유료 판매 금지 등)을 확인하세요.
+- `candidates`는 아직 공개 목록에 포함되지 않은 후보입니다. 추천에 사용하지 마세요.
