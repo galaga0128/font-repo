@@ -1,5 +1,5 @@
 {
- "version": "0.2.2",
+ "version": "0.2.3",
  "generated_at": "2026-12-04",
  "note": "Google Fonts 한글 38 (OFL.txt SHA256 근거) + 공공데이터 검증분 (공식 페이지/공유마당/공공누리 목록 근거). 김정철 서체 3종·서울시 서체 19행은 라이선스 근거 충돌로 보류 제외. 폰트 파일 저장 없음, 공식 링크만 제공.",
  "fonts": [
@@ -34,7 +34,8 @@
    "fontsource_id": "asta-sans",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "6fe56d5fded17284e3d11625eb51dd6e8d0cd0202bbc1cc273ca3a11027a1cbc"
+   "content_hash": "6fe56d5fded17284e3d11625eb51dd6e8d0cd0202bbc1cc273ca3a11027a1cbc",
+   "font_id": "g-asta-sans"
   },
   {
    "source_key": "google_fonts",
@@ -63,7 +64,8 @@
    "fontsource_id": "bagel-fat-one",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "d51a0cd8c4616bf066eb35a667e43671aa3fb1defeab30d1f0ce32c75c7e4309"
+   "content_hash": "d51a0cd8c4616bf066eb35a667e43671aa3fb1defeab30d1f0ce32c75c7e4309",
+   "font_id": "g-bagel-fat-one"
   },
   {
    "source_key": "google_fonts",
@@ -91,7 +93,8 @@
    "fontsource_id": "black-and-white-picture",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "95ab3db1c10264b1c4505d3b1ec20f15419a4330bd2c0b28268ea966752d002e"
+   "content_hash": "95ab3db1c10264b1c4505d3b1ec20f15419a4330bd2c0b28268ea966752d002e",
+   "font_id": "g-black-and-white-picture"
   },
   {
    "source_key": "google_fonts",
@@ -119,7 +122,8 @@
    "fontsource_id": "black-han-sans",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "6210f06475290de2f9755eb2833775c73ebe866952f812d50a3bac55716b315c"
+   "content_hash": "6210f06475290de2f9755eb2833775c73ebe866952f812d50a3bac55716b315c",
+   "font_id": "g-black-han-sans"
   },
   {
    "source_key": "google_fonts",
@@ -147,7 +151,8 @@
    "fontsource_id": "cute-font",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "c3d6cda9d77df92865d56966e1d82e74757fcf7111fc657be1b103a71fe44f7c"
+   "content_hash": "c3d6cda9d77df92865d56966e1d82e74757fcf7111fc657be1b103a71fe44f7c",
+   "font_id": "g-cute-font"
   },
   {
    "source_key": "google_fonts",
@@ -176,7 +181,8 @@
    "fontsource_id": "diphylleia",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "785a4fd7847ab98ce11dabc98885cce0eaa3e16e917f639b3e54e34bb4bc0c75"
+   "content_hash": "785a4fd7847ab98ce11dabc98885cce0eaa3e16e917f639b3e54e34bb4bc0c75",
+   "font_id": "g-diphylleia"
   },
   {
    "source_key": "google_fonts",
@@ -223,8 +229,15 @@
      "external_id": "13288249",
      "name_ko": "배달의 민족 도현체",
      "license_label": "OFL"
+    },
+    {
+     "source_key": "public_data",
+     "external_id": "13288249",
+     "name_ko": "배달의 민족 도현체",
+     "license_label": "OFL"
     }
-   ]
+   ],
+   "font_id": "g-do-hyeon"
   },
   {
    "source_key": "google_fonts",
@@ -252,7 +265,8 @@
    "fontsource_id": "dokdo",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "55f2dd5148617fe1c4cbaeeca47d5ce87b49b8f744743c3ee4decd6f2284e128"
+   "content_hash": "55f2dd5148617fe1c4cbaeeca47d5ce87b49b8f744743c3ee4decd6f2284e128",
+   "font_id": "g-dokdo"
   },
   {
    "source_key": "google_fonts",
@@ -284,7 +298,8 @@
    "fontsource_id": "dongle",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "91c53628628fed3cf6fb25c186b7435b66162e9840f4c16f0af6b9295a537448"
+   "content_hash": "91c53628628fed3cf6fb25c186b7435b66162e9840f4c16f0af6b9295a537448",
+   "font_id": "g-dongle"
   },
   {
    "source_key": "google_fonts",
@@ -312,7 +327,8 @@
    "fontsource_id": "east-sea-dokdo",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "946644bff7b84b1c9063243be3f834e9dd135d1887244e29db4fc5c52e5c520c"
+   "content_hash": "946644bff7b84b1c9063243be3f834e9dd135d1887244e29db4fc5c52e5c520c",
+   "font_id": "g-east-sea-dokdo"
   },
   {
    "source_key": "google_fonts",
@@ -342,7 +358,8 @@
    "fontsource_id": "gaegu",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "19fbb44d05da372137d27eaab9cf40c6d83ce3557405240f2f903d17507769d3"
+   "content_hash": "19fbb44d05da372137d27eaab9cf40c6d83ce3557405240f2f903d17507769d3",
+   "font_id": "g-gaegu"
   },
   {
    "source_key": "google_fonts",
@@ -370,7 +387,8 @@
    "fontsource_id": "gamja-flower",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "b647fc578b74df93fb2a69bb75b9ecaf96609294f81518e0fd53a7e0518c3a79"
+   "content_hash": "b647fc578b74df93fb2a69bb75b9ecaf96609294f81518e0fd53a7e0518c3a79",
+   "font_id": "g-gamja-flower"
   },
   {
    "source_key": "google_fonts",
@@ -399,7 +417,8 @@
    "fontsource_id": "gasoek-one",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "a1302be010be1fcf4f5e7b14b14f2bdcf2d36a4393c4e753e488fa51c972d950"
+   "content_hash": "a1302be010be1fcf4f5e7b14b14f2bdcf2d36a4393c4e753e488fa51c972d950",
+   "font_id": "g-gasoek-one"
   },
   {
    "source_key": "google_fonts",
@@ -441,7 +460,8 @@
    "fontsource_id": "gothic-a1",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "5f142e4d9343e8a022936a8e929301c7333df0d6dfc9646eefac9914f6d20aca"
+   "content_hash": "5f142e4d9343e8a022936a8e929301c7333df0d6dfc9646eefac9914f6d20aca",
+   "font_id": "g-gothic-a1"
   },
   {
    "source_key": "google_fonts",
@@ -472,7 +492,8 @@
    "fontsource_id": "gowun-batang",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "75f62c5ce3fe35387e84cfc173ddf868f148f8677553dfd72cf4eefefb0687ad"
+   "content_hash": "75f62c5ce3fe35387e84cfc173ddf868f148f8677553dfd72cf4eefefb0687ad",
+   "font_id": "g-gowun-batang"
   },
   {
    "source_key": "google_fonts",
@@ -502,7 +523,8 @@
    "fontsource_id": "gowun-dodum",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "c3ebc208dfd36326ad0397d9b50bf12b76d3dd20b813c542b76245bb9b66a598"
+   "content_hash": "c3ebc208dfd36326ad0397d9b50bf12b76d3dd20b813c542b76245bb9b66a598",
+   "font_id": "g-gowun-dodum"
   },
   {
    "source_key": "google_fonts",
@@ -531,7 +553,8 @@
    "fontsource_id": "grandiflora-one",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "2f5e02c568e3f3f0361954093b2dde0d4631a327a9cf730304c8d5a024d7ba1b"
+   "content_hash": "2f5e02c568e3f3f0361954093b2dde0d4631a327a9cf730304c8d5a024d7ba1b",
+   "font_id": "g-grandiflora-one"
   },
   {
    "source_key": "google_fonts",
@@ -559,7 +582,8 @@
    "fontsource_id": "gugi",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "2e3ac60c207537a43c22b1df35b9cf0fac9f9bba63f5d208409f9959bdcbf4a8"
+   "content_hash": "2e3ac60c207537a43c22b1df35b9cf0fac9f9bba63f5d208409f9959bdcbf4a8",
+   "font_id": "g-gugi"
   },
   {
    "source_key": "google_fonts",
@@ -597,7 +621,8 @@
    "fontsource_id": "hahmlet",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "4ea5f866ecb7882f64458b604062f9f6df05b0b87d85824170b6d6995d7dc04a"
+   "content_hash": "4ea5f866ecb7882f64458b604062f9f6df05b0b87d85824170b6d6995d7dc04a",
+   "font_id": "g-hahmlet"
   },
   {
    "source_key": "google_fonts",
@@ -625,7 +650,8 @@
    "fontsource_id": "hi-melody",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "d66f544047a36fa77e71eb3f689b53427202c2eb0bacfaf3dfaded743d7e4bea"
+   "content_hash": "d66f544047a36fa77e71eb3f689b53427202c2eb0bacfaf3dfaded743d7e4bea",
+   "font_id": "g-hi-melody"
   },
   {
    "source_key": "google_fonts",
@@ -660,7 +686,8 @@
    "fontsource_id": "ibm-plex-sans-kr",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "9ce0e544bcb56a91bbbee5ec3c21249604bf77bdb152c60b9bc7902fd3a9e24d"
+   "content_hash": "9ce0e544bcb56a91bbbee5ec3c21249604bf77bdb152c60b9bc7902fd3a9e24d",
+   "font_id": "g-ibm-plex-sans-kr"
   },
   {
    "source_key": "google_fonts",
@@ -707,8 +734,15 @@
      "external_id": "13288252",
      "name_ko": "배달의 민족 주아체",
      "license_label": "OFL"
+    },
+    {
+     "source_key": "public_data",
+     "external_id": "13288252",
+     "name_ko": "배달의 민족 주아체",
+     "license_label": "OFL"
     }
-   ]
+   ],
+   "font_id": "g-jua"
   },
   {
    "source_key": "google_fonts",
@@ -755,8 +789,15 @@
      "external_id": "13288262",
      "name_ko": "배달의 민족 기랑해랑체",
      "license_label": "OFL"
+    },
+    {
+     "source_key": "public_data",
+     "external_id": "13288262",
+     "name_ko": "배달의 민족 기랑해랑체",
+     "license_label": "OFL"
     }
-   ]
+   ],
+   "font_id": "g-kirang-haerang"
   },
   {
    "source_key": "google_fonts",
@@ -785,7 +826,8 @@
    "fontsource_id": "moirai-one",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "5faada137418122465b25f06d8b16f808c78f112d82cb0645e32afd5fbc13b4d"
+   "content_hash": "5faada137418122465b25f06d8b16f808c78f112d82cb0645e32afd5fbc13b4d",
+   "font_id": "g-moirai-one"
   },
   {
    "source_key": "google_fonts",
@@ -832,8 +874,15 @@
      "external_id": "13288244",
      "name_ko": "나눔손글씨 붓체",
      "license_label": "OFL"
+    },
+    {
+     "source_key": "public_data",
+     "external_id": "13288244",
+     "name_ko": "나눔손글씨 붓체",
+     "license_label": "OFL"
     }
-   ]
+   ],
+   "font_id": "g-nanum-brush-script"
   },
   {
    "source_key": "google_fonts",
@@ -882,8 +931,15 @@
      "external_id": "13288238",
      "name_ko": "나눔고딕",
      "license_label": "OFL"
+    },
+    {
+     "source_key": "public_data",
+     "external_id": "13288238",
+     "name_ko": "나눔고딕",
+     "license_label": "OFL"
     }
-   ]
+   ],
+   "font_id": "g-nanum-gothic"
   },
   {
    "source_key": "google_fonts",
@@ -912,7 +968,8 @@
    "fontsource_id": "nanum-gothic-coding",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "041456a0a2450addf530dd724a174f827c81cbcb74b24ca9a79cf645d547ae5c"
+   "content_hash": "041456a0a2450addf530dd724a174f827c81cbcb74b24ca9a79cf645d547ae5c",
+   "font_id": "g-nanum-gothic-coding"
   },
   {
    "source_key": "google_fonts",
@@ -961,8 +1018,15 @@
      "external_id": "13288240",
      "name_ko": "나눔명조",
      "license_label": "OFL"
+    },
+    {
+     "source_key": "public_data",
+     "external_id": "13288240",
+     "name_ko": "나눔명조",
+     "license_label": "OFL"
     }
-   ]
+   ],
+   "font_id": "g-nanum-myeongjo"
   },
   {
    "source_key": "google_fonts",
@@ -1009,8 +1073,15 @@
      "external_id": "13288245",
      "name_ko": "나눔손글씨 펜체",
      "license_label": "OFL"
+    },
+    {
+     "source_key": "public_data",
+     "external_id": "13288245",
+     "name_ko": "나눔손글씨 펜체",
+     "license_label": "OFL"
     }
-   ]
+   ],
+   "font_id": "g-nanum-pen-script"
   },
   {
    "source_key": "google_fonts",
@@ -1049,7 +1120,8 @@
    "fontsource_id": "noto-sans-kr",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "9b58834ffea6f3e4b79a215444460ed910b119c7d5ccbfa8596079cf9eefe337"
+   "content_hash": "9b58834ffea6f3e4b79a215444460ed910b119c7d5ccbfa8596079cf9eefe337",
+   "font_id": "g-noto-sans-kr"
   },
   {
    "source_key": "google_fonts",
@@ -1087,7 +1159,8 @@
    "fontsource_id": "noto-serif-kr",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "b7949b5be43f9aad8306dc9ff32194ad1c0458cb972ea8c13d6af4799c4703b9"
+   "content_hash": "b7949b5be43f9aad8306dc9ff32194ad1c0458cb972ea8c13d6af4799c4703b9",
+   "font_id": "g-noto-serif-kr"
   },
   {
    "source_key": "google_fonts",
@@ -1116,7 +1189,8 @@
    "fontsource_id": "orbit",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "549ed646ace4ba9c5c77d7941a8d110a02b0c88fb23d6c43879513ca0eea7a4f"
+   "content_hash": "549ed646ace4ba9c5c77d7941a8d110a02b0c88fb23d6c43879513ca0eea7a4f",
+   "font_id": "g-orbit"
   },
   {
    "source_key": "google_fonts",
@@ -1144,7 +1218,8 @@
    "fontsource_id": "poor-story",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "f2aa860fc588bdaa365240cd74c7b1ed84254ddf8e48655334823f831bf23b02"
+   "content_hash": "f2aa860fc588bdaa365240cd74c7b1ed84254ddf8e48655334823f831bf23b02",
+   "font_id": "g-poor-story"
   },
   {
    "source_key": "google_fonts",
@@ -1172,7 +1247,8 @@
    "fontsource_id": "single-day",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "93030e54750acbcb5e13bdc296277272c3a841c908f15347aadca9d372a1486c"
+   "content_hash": "93030e54750acbcb5e13bdc296277272c3a841c908f15347aadca9d372a1486c",
+   "font_id": "g-single-day"
   },
   {
    "source_key": "google_fonts",
@@ -1200,7 +1276,8 @@
    "fontsource_id": "song-myung",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "6d4fc1fed143e5dc374be5731fcdde1adbdf5f2e287c0ddbb118170b09d24971"
+   "content_hash": "6d4fc1fed143e5dc374be5731fcdde1adbdf5f2e287c0ddbb118170b09d24971",
+   "font_id": "g-song-myung"
   },
   {
    "source_key": "google_fonts",
@@ -1228,7 +1305,8 @@
    "fontsource_id": "stylish",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "c051f019548f7e8a1ab076d4905c3976e3bf666fae979a8bd2685f93ac9358f3"
+   "content_hash": "c051f019548f7e8a1ab076d4905c3976e3bf666fae979a8bd2685f93ac9358f3",
+   "font_id": "g-stylish"
   },
   {
    "source_key": "google_fonts",
@@ -1258,7 +1336,8 @@
    "fontsource_id": "sunflower",
    "status": "published",
    "checked_at": "2026-12-04",
-   "content_hash": "779a2cdc178bea04a0cc7035c5e185427edc5f535bae2f50e5c2266bb4dfbe2c"
+   "content_hash": "779a2cdc178bea04a0cc7035c5e185427edc5f535bae2f50e5c2266bb4dfbe2c",
+   "font_id": "g-sunflower"
   },
   {
    "source_key": "google_fonts",
@@ -1305,8 +1384,15 @@
      "external_id": "13288250",
      "name_ko": "배달의 민족 연성체",
      "license_label": "OFL"
+    },
+    {
+     "source_key": "public_data",
+     "external_id": "13288250",
+     "name_ko": "배달의 민족 연성체",
+     "license_label": "OFL"
     }
-   ]
+   ],
+   "font_id": "g-yeon-sung"
   }
  ],
  "public_data_fonts": [
@@ -1326,7 +1412,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288239"
-   ]
+   ],
+   "font_id": "pd-13288239"
   },
   {
    "name_ko": "나눔명조 에코",
@@ -1344,7 +1431,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288241"
-   ]
+   ],
+   "font_id": "pd-13288241"
   },
   {
    "name_ko": "나눔바른고딕",
@@ -1362,7 +1450,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288242"
-   ]
+   ],
+   "font_id": "pd-13288242"
   },
   {
    "name_ko": "나눔바른펜",
@@ -1380,7 +1469,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288243"
-   ]
+   ],
+   "font_id": "pd-13288243"
   },
   {
    "name_ko": "나눔스퀘어 라운드",
@@ -1398,7 +1488,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288247"
-   ]
+   ],
+   "font_id": "pd-13288247"
   },
   {
    "name_ko": "중나좋체",
@@ -1418,7 +1509,8 @@
    "external_ids": [
     "13262134",
     "13288269"
-   ]
+   ],
+   "font_id": "pd-13262134"
   },
   {
    "name_ko": "코트라 고딕체",
@@ -1436,7 +1528,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13302256"
-   ]
+   ],
+   "font_id": "pd-13302256"
   },
   {
    "name_ko": "코트라 도약체",
@@ -1454,7 +1547,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13302257"
-   ]
+   ],
+   "font_id": "pd-13302257"
   },
   {
    "name_ko": "코트라 볼드체",
@@ -1472,7 +1566,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13302258"
-   ]
+   ],
+   "font_id": "pd-13302258"
   },
   {
    "name_ko": "코트라 손글씨체",
@@ -1490,7 +1585,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13302260"
-   ]
+   ],
+   "font_id": "pd-13302260"
   },
   {
    "name_ko": "코트라 희망체",
@@ -1508,7 +1604,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13302259"
-   ]
+   ],
+   "font_id": "pd-13302259"
   },
   {
    "name_ko": "60‘S스트라이프체",
@@ -1526,7 +1623,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288263"
-   ]
+   ],
+   "font_id": "pd-13288263"
   },
   {
    "name_ko": "델타유니버스체",
@@ -1544,7 +1642,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288248"
-   ]
+   ],
+   "font_id": "pd-13288248"
   },
   {
    "name_ko": "보케체",
@@ -1562,7 +1661,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288253"
-   ]
+   ],
+   "font_id": "pd-13288253"
   },
   {
    "name_ko": "아이엠어플레이어체",
@@ -1580,7 +1680,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288255"
-   ]
+   ],
+   "font_id": "pd-13288255"
   },
   {
    "name_ko": "안경잡이체",
@@ -1598,7 +1699,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288256"
-   ]
+   ],
+   "font_id": "pd-13288256"
   },
   {
    "name_ko": "크룩트체",
@@ -1616,7 +1718,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288258"
-   ]
+   ],
+   "font_id": "pd-13288258"
   },
   {
    "name_ko": "스포카 한 산스",
@@ -1634,7 +1737,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288254"
-   ]
+   ],
+   "font_id": "pd-13288254"
   },
   {
    "name_ko": "야놀자 야체",
@@ -1652,7 +1756,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288257"
-   ]
+   ],
+   "font_id": "pd-13288257"
   },
   {
    "name_ko": "배달의 민족 을지로체",
@@ -1670,7 +1775,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288251"
-   ]
+   ],
+   "font_id": "pd-13288251"
   },
   {
    "name_ko": "배달의 민족 한나는 열한살체",
@@ -1688,7 +1794,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288261"
-   ]
+   ],
+   "font_id": "pd-13288261"
   },
   {
    "name_ko": "한나 Air",
@@ -1706,7 +1813,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288267"
-   ]
+   ],
+   "font_id": "pd-13288267"
   },
   {
    "name_ko": "한나 Pro",
@@ -1724,7 +1832,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288268"
-   ]
+   ],
+   "font_id": "pd-13288268"
   },
   {
    "name_ko": "유앤피플 고딕체",
@@ -1742,7 +1851,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13210384"
-   ]
+   ],
+   "font_id": "pd-13210384"
   },
   {
    "name_ko": "가비아 납작블럭체",
@@ -1760,7 +1870,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288264"
-   ]
+   ],
+   "font_id": "pd-13288264"
   },
   {
    "name_ko": "가비아 봄바람체",
@@ -1778,7 +1889,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288265"
-   ]
+   ],
+   "font_id": "pd-13288265"
   },
   {
    "name_ko": "가비아 솔미체",
@@ -1796,7 +1908,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288266"
-   ]
+   ],
+   "font_id": "pd-13288266"
   },
   {
    "name_ko": "평창체",
@@ -1816,7 +1929,8 @@
    "external_ids": [
     "13333586",
     "13333587"
-   ]
+   ],
+   "font_id": "pd-13333586"
   },
   {
    "name_ko": "평창평화체",
@@ -1836,7 +1950,8 @@
    "external_ids": [
     "13333588",
     "13333589"
-   ]
+   ],
+   "font_id": "pd-13333588"
   },
   {
    "name_ko": "하이원 원추리 제목체",
@@ -1858,7 +1973,8 @@
     "13373091",
     "13373092",
     "13373093"
-   ]
+   ],
+   "font_id": "pd-13373091"
   },
   {
    "name_ko": "하이원 원추리체",
@@ -1878,7 +1994,8 @@
    "external_ids": [
     "13373089",
     "13373090"
-   ]
+   ],
+   "font_id": "pd-13373089"
   },
   {
    "name_ko": "강원특별자치도체",
@@ -1896,7 +2013,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13381787"
-   ]
+   ],
+   "font_id": "pd-13381787"
   },
   {
    "name_ko": "금강누리체",
@@ -1914,7 +2032,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13333593"
-   ]
+   ],
+   "font_id": "pd-13333593"
   },
   {
    "name_ko": "속초바다 돋움",
@@ -1932,7 +2051,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13371557"
-   ]
+   ],
+   "font_id": "pd-13371557"
   },
   {
    "name_ko": "속초바다 바탕",
@@ -1950,7 +2070,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13371558"
-   ]
+   ],
+   "font_id": "pd-13371558"
   },
   {
    "name_ko": "속초바다 손글씨",
@@ -1968,7 +2089,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13371559"
-   ]
+   ],
+   "font_id": "pd-13371559"
   },
   {
    "name_ko": "감탄로드 감탄체",
@@ -1986,7 +2108,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13371578"
-   ]
+   ],
+   "font_id": "pd-13371578"
   },
   {
    "name_ko": "감탄로드 돋움체",
@@ -2006,7 +2129,8 @@
    "external_ids": [
     "13371579",
     "13371580"
-   ]
+   ],
+   "font_id": "pd-13371579"
   },
   {
    "name_ko": "감탄로드 돋움체 T",
@@ -2024,7 +2148,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13371581"
-   ]
+   ],
+   "font_id": "pd-13371581"
   },
   {
    "name_ko": "감탄로드 바탕체",
@@ -2044,7 +2169,8 @@
    "external_ids": [
     "13371582",
     "13371583"
-   ]
+   ],
+   "font_id": "pd-13371582"
   },
   {
    "name_ko": "감탄로드 바탕체 T",
@@ -2062,7 +2188,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13371584"
-   ]
+   ],
+   "font_id": "pd-13371584"
   },
   {
    "name_ko": "감탄로드 탄탄체",
@@ -2080,7 +2207,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13371585"
-   ]
+   ],
+   "font_id": "pd-13371585"
   },
   {
    "name_ko": "태백은하수체",
@@ -2098,7 +2226,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13313376"
-   ]
+   ],
+   "font_id": "pd-13313376"
   },
   {
    "name_ko": "태백체",
@@ -2116,7 +2245,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13333594"
-   ]
+   ],
+   "font_id": "pd-13333594"
   },
   {
    "name_ko": "경기천년바탕체B",
@@ -2134,7 +2264,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288409"
-   ]
+   ],
+   "font_id": "pd-13288409"
   },
   {
    "name_ko": "경기천년바탕체R",
@@ -2152,7 +2283,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288410"
-   ]
+   ],
+   "font_id": "pd-13288410"
   },
   {
    "name_ko": "경기천년제목체B",
@@ -2170,7 +2302,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288411"
-   ]
+   ],
+   "font_id": "pd-13288411"
   },
   {
    "name_ko": "경기천년제목체L",
@@ -2188,7 +2321,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288412"
-   ]
+   ],
+   "font_id": "pd-13288412"
   },
   {
    "name_ko": "경기천년제목체M",
@@ -2206,7 +2340,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288413"
-   ]
+   ],
+   "font_id": "pd-13288413"
   },
   {
    "name_ko": "경기천년제목체VB",
@@ -2224,7 +2359,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288414"
-   ]
+   ],
+   "font_id": "pd-13288414"
   },
   {
    "name_ko": "와구리체",
@@ -2242,7 +2378,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13382157"
-   ]
+   ],
+   "font_id": "pd-13382157"
   },
   {
    "name_ko": "소요단풍체",
@@ -2262,7 +2399,8 @@
    "external_ids": [
     "13372612",
     "13372613"
-   ]
+   ],
+   "font_id": "pd-13372612"
   },
   {
    "name_ko": "양주별산체",
@@ -2280,7 +2418,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13371587"
-   ]
+   ],
+   "font_id": "pd-13371587"
   },
   {
    "name_ko": "여주도자체",
@@ -2298,7 +2437,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13371586"
-   ]
+   ],
+   "font_id": "pd-13371586"
   },
   {
    "name_ko": "여주도자체 딩벳",
@@ -2316,7 +2456,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13371608"
-   ]
+   ],
+   "font_id": "pd-13371608"
   },
   {
    "name_ko": "하남다움체 본문체",
@@ -2334,7 +2475,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13333563"
-   ]
+   ],
+   "font_id": "pd-13333563"
   },
   {
    "name_ko": "하남다움체 제목체",
@@ -2352,7 +2494,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13333562"
-   ]
+   ],
+   "font_id": "pd-13333562"
   },
   {
    "name_ko": "사천우주체",
@@ -2370,7 +2513,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13382169"
-   ]
+   ],
+   "font_id": "pd-13382169"
   },
   {
    "name_ko": "사천항공체",
@@ -2388,7 +2532,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13382170"
-   ]
+   ],
+   "font_id": "pd-13382170"
   },
   {
    "name_ko": "영주선비체",
@@ -2406,7 +2551,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13371588"
-   ]
+   ],
+   "font_id": "pd-13371588"
   },
   {
    "name_ko": "영주풍기인삼체",
@@ -2424,7 +2570,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13333797"
-   ]
+   ],
+   "font_id": "pd-13333797"
   },
   {
    "name_ko": "고양덕양체B",
@@ -2442,7 +2589,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288416"
-   ]
+   ],
+   "font_id": "pd-13288416"
   },
   {
    "name_ko": "고양덕양체EB",
@@ -2460,7 +2608,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288415"
-   ]
+   ],
+   "font_id": "pd-13288415"
   },
   {
    "name_ko": "고양일산체L",
@@ -2478,7 +2627,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288418"
-   ]
+   ],
+   "font_id": "pd-13288418"
   },
   {
    "name_ko": "고양일산체R",
@@ -2496,7 +2646,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288417"
-   ]
+   ],
+   "font_id": "pd-13288417"
   },
   {
    "name_ko": "행복고흥체B",
@@ -2514,7 +2665,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288393"
-   ]
+   ],
+   "font_id": "pd-13288393"
   },
   {
    "name_ko": "행복고흥체L",
@@ -2532,7 +2684,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288394"
-   ]
+   ],
+   "font_id": "pd-13288394"
   },
   {
    "name_ko": "행복고흥체M",
@@ -2550,7 +2703,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288395"
-   ]
+   ],
+   "font_id": "pd-13288395"
   },
   {
    "name_ko": "빛고을광주체B",
@@ -2568,7 +2722,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288419"
-   ]
+   ],
+   "font_id": "pd-13288419"
   },
   {
    "name_ko": "빛고을광주체L",
@@ -2586,7 +2741,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288420"
-   ]
+   ],
+   "font_id": "pd-13288420"
   },
   {
    "name_ko": "빛고을광주체M",
@@ -2604,7 +2760,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288421"
-   ]
+   ],
+   "font_id": "pd-13288421"
   },
   {
    "name_ko": "국립공원 꼬미",
@@ -2622,7 +2779,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288476"
-   ]
+   ],
+   "font_id": "pd-13288476"
   },
   {
    "name_ko": "국립공원 반달이",
@@ -2640,7 +2798,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288477"
-   ]
+   ],
+   "font_id": "pd-13288477"
   },
   {
    "name_ko": "국립공원 반달이&꼬미 icon",
@@ -2658,7 +2817,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288478"
-   ]
+   ],
+   "font_id": "pd-13288478"
   },
   {
    "name_ko": "국립박물관문화재단클래식체B",
@@ -2676,7 +2836,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288405"
-   ]
+   ],
+   "font_id": "pd-13288405"
   },
   {
    "name_ko": "국립박물관문화재단클래식체L",
@@ -2694,7 +2855,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288406"
-   ]
+   ],
+   "font_id": "pd-13288406"
   },
   {
    "name_ko": "국립박물관문화재단클래식체M",
@@ -2712,7 +2874,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288407"
-   ]
+   ],
+   "font_id": "pd-13288407"
   },
   {
    "name_ko": "ACC어린이가을담은체",
@@ -2730,7 +2893,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13302261"
-   ]
+   ],
+   "font_id": "pd-13302261"
   },
   {
    "name_ko": "ACC어린이마음고운체",
@@ -2748,7 +2912,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13302262"
-   ]
+   ],
+   "font_id": "pd-13302262"
   },
   {
    "name_ko": "ACC어린이하늘맑은체",
@@ -2766,7 +2931,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13302263"
-   ]
+   ],
+   "font_id": "pd-13302263"
   },
   {
    "name_ko": "기상청달콤기후체",
@@ -2784,7 +2950,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13333454"
-   ]
+   ],
+   "font_id": "pd-13333454"
   },
   {
    "name_ko": "한글재민체",
@@ -2802,7 +2969,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13262491"
-   ]
+   ],
+   "font_id": "pd-13262491"
   },
   {
    "name_ko": "한글재민체 2.0",
@@ -2820,7 +2988,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288473"
-   ]
+   ],
+   "font_id": "pd-13288473"
   },
   {
    "name_ko": "한글재민체3.0",
@@ -2838,7 +3007,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13304319"
-   ]
+   ],
+   "font_id": "pd-13304319"
   },
   {
    "name_ko": "김포평화고딕체B",
@@ -2856,7 +3026,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288424"
-   ]
+   ],
+   "font_id": "pd-13288424"
   },
   {
    "name_ko": "김포평화고딕체R",
@@ -2874,7 +3045,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288425"
-   ]
+   ],
+   "font_id": "pd-13288425"
   },
   {
    "name_ko": "김포평화바탕체",
@@ -2892,7 +3064,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288422"
-   ]
+   ],
+   "font_id": "pd-13288422"
   },
   {
    "name_ko": "김포평화제목체",
@@ -2910,7 +3083,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288423"
-   ]
+   ],
+   "font_id": "pd-13288423"
   },
   {
    "name_ko": "김해가야체B",
@@ -2928,7 +3102,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288370"
-   ]
+   ],
+   "font_id": "pd-13288370"
   },
   {
    "name_ko": "김해가야체R",
@@ -2946,7 +3121,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288371"
-   ]
+   ],
+   "font_id": "pd-13288371"
   },
   {
    "name_ko": "달서달링체",
@@ -2964,7 +3140,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13304359"
-   ]
+   ],
+   "font_id": "pd-13304359"
   },
   {
    "name_ko": "달서힐링체B",
@@ -2982,7 +3159,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13304360"
-   ]
+   ],
+   "font_id": "pd-13304360"
   },
   {
    "name_ko": "달서힐링체M",
@@ -3000,7 +3178,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13304361"
-   ]
+   ],
+   "font_id": "pd-13304361"
   },
   {
    "name_ko": "수성돋움체",
@@ -3018,7 +3197,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13304311"
-   ]
+   ],
+   "font_id": "pd-13304311"
   },
   {
    "name_ko": "수성바탕체",
@@ -3036,7 +3216,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13304310"
-   ]
+   ],
+   "font_id": "pd-13304310"
   },
   {
    "name_ko": "수성혜정체",
@@ -3054,7 +3235,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13304309"
-   ]
+   ],
+   "font_id": "pd-13304309"
   },
   {
    "name_ko": "도봉옛길체",
@@ -3072,7 +3254,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13333564"
-   ]
+   ],
+   "font_id": "pd-13333564"
   },
   {
    "name_ko": "가나초콜릿체",
@@ -3090,7 +3273,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13262104"
-   ]
+   ],
+   "font_id": "pd-13262104"
   },
   {
    "name_ko": "문화재돌봄체B",
@@ -3108,7 +3292,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288426"
-   ]
+   ],
+   "font_id": "pd-13288426"
   },
   {
    "name_ko": "문화재돌봄체R",
@@ -3126,7 +3311,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288427"
-   ]
+   ],
+   "font_id": "pd-13288427"
   },
   {
    "name_ko": "Kopub World 돋움체",
@@ -3148,7 +3334,8 @@
     "419038",
     "13287211",
     "13287212"
-   ]
+   ],
+   "font_id": "pd-13287211"
   },
   {
    "name_ko": "Kopub World 바탕체",
@@ -3170,7 +3357,8 @@
     "13287213",
     "13287214",
     "13287215"
-   ]
+   ],
+   "font_id": "pd-13287213"
   },
   {
    "name_ko": "Tlab신영복체",
@@ -3188,7 +3376,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13111063"
-   ]
+   ],
+   "font_id": "pd-13111063"
   },
   {
    "name_ko": "영도체B",
@@ -3206,7 +3395,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13382158"
-   ]
+   ],
+   "font_id": "pd-13382158"
   },
   {
    "name_ko": "영도체H",
@@ -3224,7 +3414,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13382159"
-   ]
+   ],
+   "font_id": "pd-13382159"
   },
   {
    "name_ko": "영도체R",
@@ -3242,7 +3433,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13382160"
-   ]
+   ],
+   "font_id": "pd-13382160"
   },
   {
    "name_ko": "부산체",
@@ -3260,7 +3452,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288428"
-   ]
+   ],
+   "font_id": "pd-13288428"
   },
   {
    "name_ko": "상주경천섬체",
@@ -3278,7 +3471,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13289686"
-   ]
+   ],
+   "font_id": "pd-13289686"
   },
   {
    "name_ko": "상주곶감체",
@@ -3296,7 +3490,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13289687"
-   ]
+   ],
+   "font_id": "pd-13289687"
   },
   {
    "name_ko": "상주다정다감체",
@@ -3314,7 +3509,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13289688"
-   ]
+   ],
+   "font_id": "pd-13289688"
   },
   {
    "name_ko": "상주해례본체",
@@ -3332,7 +3528,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13289689"
-   ]
+   ],
+   "font_id": "pd-13289689"
   },
   {
    "name_ko": "62570체",
@@ -3350,7 +3547,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288429"
-   ]
+   ],
+   "font_id": "pd-13288429"
   },
   {
    "name_ko": "Mapo금빛나루",
@@ -3368,7 +3566,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288397"
-   ]
+   ],
+   "font_id": "pd-13288397"
   },
   {
    "name_ko": "Mapo꽃섬",
@@ -3386,7 +3585,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288398"
-   ]
+   ],
+   "font_id": "pd-13288398"
   },
   {
    "name_ko": "Mapo다카포",
@@ -3404,7 +3604,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288400"
-   ]
+   ],
+   "font_id": "pd-13288400"
   },
   {
    "name_ko": "Mapo당안리발전소",
@@ -3422,7 +3623,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288399"
-   ]
+   ],
+   "font_id": "pd-13288399"
   },
   {
    "name_ko": "Mapo마포나루",
@@ -3440,7 +3642,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288401"
-   ]
+   ],
+   "font_id": "pd-13288401"
   },
   {
    "name_ko": "Mapo배낭여행",
@@ -3458,7 +3661,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288402"
-   ]
+   ],
+   "font_id": "pd-13288402"
   },
   {
    "name_ko": "Mapo애민",
@@ -3476,7 +3680,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288403"
-   ]
+   ],
+   "font_id": "pd-13288403"
   },
   {
    "name_ko": "Mapo한아름",
@@ -3494,7 +3699,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288404"
-   ]
+   ],
+   "font_id": "pd-13288404"
   },
   {
    "name_ko": "Mapo홍대프리덤",
@@ -3512,7 +3718,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288408"
-   ]
+   ],
+   "font_id": "pd-13288408"
   },
   {
    "name_ko": "은평사가독서체",
@@ -3530,7 +3737,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13382162"
-   ]
+   ],
+   "font_id": "pd-13382162"
   },
   {
    "name_ko": "순천체B",
@@ -3548,7 +3756,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288373"
-   ]
+   ],
+   "font_id": "pd-13288373"
   },
   {
    "name_ko": "순천체R",
@@ -3566,7 +3775,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288374"
-   ]
+   ],
+   "font_id": "pd-13288374"
   },
   {
    "name_ko": "솔뫼 김대건체",
@@ -3584,7 +3794,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288333"
-   ]
+   ],
+   "font_id": "pd-13288333"
   },
   {
    "name_ko": "아산이순신돋움체B",
@@ -3602,7 +3813,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288451"
-   ]
+   ],
+   "font_id": "pd-13288451"
   },
   {
    "name_ko": "아산이순신돋움체L",
@@ -3620,7 +3832,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288452"
-   ]
+   ],
+   "font_id": "pd-13288452"
   },
   {
    "name_ko": "아산이순신돋움체M",
@@ -3638,7 +3851,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288453"
-   ]
+   ],
+   "font_id": "pd-13288453"
   },
   {
    "name_ko": "아산이순신체B",
@@ -3656,7 +3870,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288449"
-   ]
+   ],
+   "font_id": "pd-13288449"
   },
   {
    "name_ko": "아산이순신체R",
@@ -3674,7 +3889,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288450"
-   ]
+   ],
+   "font_id": "pd-13288450"
   },
   {
    "name_ko": "안동엄마까투리체",
@@ -3692,7 +3908,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288375"
-   ]
+   ],
+   "font_id": "pd-13288375"
   },
   {
    "name_ko": "안동월영교체",
@@ -3710,7 +3927,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288376"
-   ]
+   ],
+   "font_id": "pd-13288376"
   },
   {
    "name_ko": "양평군체",
@@ -3728,7 +3946,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288377"
-   ]
+   ],
+   "font_id": "pd-13288377"
   },
   {
    "name_ko": "영양군음식디미방체",
@@ -3746,7 +3965,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288454"
-   ]
+   ],
+   "font_id": "pd-13288454"
   },
   {
    "name_ko": "예산추사사랑체",
@@ -3764,7 +3984,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288474"
-   ]
+   ],
+   "font_id": "pd-13288474"
   },
   {
    "name_ko": "예산추사사랑체B",
@@ -3782,7 +4003,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288475"
-   ]
+   ],
+   "font_id": "pd-13288475"
   },
   {
    "name_ko": "완도희망체R",
@@ -3800,7 +4022,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288472"
-   ]
+   ],
+   "font_id": "pd-13288472"
   },
   {
    "name_ko": "온글잎 의청수 다경체",
@@ -3818,7 +4041,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13329086"
-   ]
+   ],
+   "font_id": "pd-13329086"
   },
   {
    "name_ko": "온글잎 의청수 시우체",
@@ -3836,7 +4060,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13329087"
-   ]
+   ],
+   "font_id": "pd-13329087"
   },
   {
    "name_ko": "온글잎 의청수 윤영체",
@@ -3854,7 +4079,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13329088"
-   ]
+   ],
+   "font_id": "pd-13329088"
   },
   {
    "name_ko": "푸른전남체B",
@@ -3872,7 +4098,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288387"
-   ]
+   ],
+   "font_id": "pd-13288387"
   },
   {
    "name_ko": "푸른전남체R",
@@ -3890,7 +4117,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288389"
-   ]
+   ],
+   "font_id": "pd-13288389"
   },
   {
    "name_ko": "광양감동체",
@@ -3908,7 +4136,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13333451"
-   ]
+   ],
+   "font_id": "pd-13333451"
   },
   {
    "name_ko": "광양햇살체B",
@@ -3926,7 +4155,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13333453"
-   ]
+   ],
+   "font_id": "pd-13333453"
   },
   {
    "name_ko": "광양햇살체R",
@@ -3944,7 +4174,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13333452"
-   ]
+   ],
+   "font_id": "pd-13333452"
   },
   {
    "name_ko": "해남체",
@@ -3962,7 +4193,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288455"
-   ]
+   ],
+   "font_id": "pd-13288455"
   },
   {
    "name_ko": "완주누리체",
@@ -3980,7 +4212,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13333583"
-   ]
+   ],
+   "font_id": "pd-13333583"
   },
   {
    "name_ko": "완주대둔산체",
@@ -4000,7 +4233,8 @@
    "external_ids": [
     "13333584",
     "13333585"
-   ]
+   ],
+   "font_id": "pd-13333584"
   },
   {
    "name_ko": "전주완판본체각B",
@@ -4018,7 +4252,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288456"
-   ]
+   ],
+   "font_id": "pd-13288456"
   },
   {
    "name_ko": "전주완판본체각L",
@@ -4036,7 +4271,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288458"
-   ]
+   ],
+   "font_id": "pd-13288458"
   },
   {
    "name_ko": "전주완판본체각R",
@@ -4054,7 +4290,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288457"
-   ]
+   ],
+   "font_id": "pd-13288457"
   },
   {
    "name_ko": "전주완판본체순B",
@@ -4072,7 +4309,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288459"
-   ]
+   ],
+   "font_id": "pd-13288459"
   },
   {
    "name_ko": "전주완판본체순L",
@@ -4090,7 +4328,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288461"
-   ]
+   ],
+   "font_id": "pd-13288461"
   },
   {
    "name_ko": "전주완판본체순R",
@@ -4108,7 +4347,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288460"
-   ]
+   ],
+   "font_id": "pd-13288460"
   },
   {
    "name_ko": "정선아리랑뿌리체",
@@ -4126,7 +4366,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288384"
-   ]
+   ],
+   "font_id": "pd-13288384"
   },
   {
    "name_ko": "정선아리랑체",
@@ -4144,7 +4385,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288386"
-   ]
+   ],
+   "font_id": "pd-13288386"
   },
   {
    "name_ko": "정선아리랑혼체",
@@ -4162,7 +4404,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288385"
-   ]
+   ],
+   "font_id": "pd-13288385"
   },
   {
    "name_ko": "제주고딕체",
@@ -4180,7 +4423,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "419035"
-   ]
+   ],
+   "font_id": "pd-419035"
   },
   {
    "name_ko": "제주명조체",
@@ -4198,7 +4442,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13287188"
-   ]
+   ],
+   "font_id": "pd-13287188"
   },
   {
    "name_ko": "제주한라산체",
@@ -4216,7 +4461,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13287189"
-   ]
+   ],
+   "font_id": "pd-13287189"
   },
   {
    "name_ko": "창원단감아삭체",
@@ -4234,7 +4480,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288462"
-   ]
+   ],
+   "font_id": "pd-13288462"
   },
   {
    "name_ko": "충북대70주년체B",
@@ -4252,7 +4499,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13302265"
-   ]
+   ],
+   "font_id": "pd-13302265"
   },
   {
    "name_ko": "충북대70주년체R",
@@ -4270,7 +4518,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13302266"
-   ]
+   ],
+   "font_id": "pd-13302266"
   },
   {
    "name_ko": "충북대직지체",
@@ -4288,7 +4537,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13302267"
-   ]
+   ],
+   "font_id": "pd-13302267"
   },
   {
    "name_ko": "생거진천체",
@@ -4306,7 +4556,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13304548"
-   ]
+   ],
+   "font_id": "pd-13304548"
   },
   {
    "name_ko": "칠곡할매서체(권안자할머니)",
@@ -4324,7 +4575,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288463"
-   ]
+   ],
+   "font_id": "pd-13288463"
   },
   {
    "name_ko": "칠곡할매서체(김영분할머니)",
@@ -4342,7 +4594,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288464"
-   ]
+   ],
+   "font_id": "pd-13288464"
   },
   {
    "name_ko": "칠곡할매서체(이원순할머니)",
@@ -4360,7 +4613,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288465"
-   ]
+   ],
+   "font_id": "pd-13288465"
   },
   {
    "name_ko": "칠곡할매서체(이종희할머니)",
@@ -4378,7 +4632,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288466"
-   ]
+   ],
+   "font_id": "pd-13288466"
   },
   {
    "name_ko": "칠곡할매서체(추유물할머니)",
@@ -4396,7 +4651,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288467"
-   ]
+   ],
+   "font_id": "pd-13288467"
   },
   {
    "name_ko": "포천막걸리체",
@@ -4414,7 +4670,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288372"
-   ]
+   ],
+   "font_id": "pd-13288372"
   },
   {
    "name_ko": "학교안심 가을소풍",
@@ -4434,7 +4691,8 @@
    "external_ids": [
     "13333603",
     "13333604"
-   ]
+   ],
+   "font_id": "pd-13333603"
   },
   {
    "name_ko": "학교안심 곧은제목",
@@ -4454,7 +4712,8 @@
    "external_ids": [
     "13333599",
     "13333600"
-   ]
+   ],
+   "font_id": "pd-13333599"
   },
   {
    "name_ko": "학교안심 구름",
@@ -4472,7 +4731,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366483"
-   ]
+   ],
+   "font_id": "pd-13366483"
   },
   {
    "name_ko": "학교안심 그림일기",
@@ -4490,7 +4750,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13372620"
-   ]
+   ],
+   "font_id": "pd-13372620"
   },
   {
    "name_ko": "학교안심 꼬꼬마",
@@ -4508,7 +4769,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366484"
-   ]
+   ],
+   "font_id": "pd-13366484"
   },
   {
    "name_ko": "학교안심 꽈배기",
@@ -4526,7 +4788,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366485"
-   ]
+   ],
+   "font_id": "pd-13366485"
   },
   {
    "name_ko": "학교안심 꾸러기",
@@ -4544,7 +4807,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13333613"
-   ]
+   ],
+   "font_id": "pd-13333613"
   },
   {
    "name_ko": "학교안심 나들이",
@@ -4564,7 +4828,8 @@
    "external_ids": [
     "13372621",
     "13372622"
-   ]
+   ],
+   "font_id": "pd-13372621"
   },
   {
    "name_ko": "학교안심 나무",
@@ -4584,7 +4849,8 @@
    "external_ids": [
     "13366486",
     "13366487"
-   ]
+   ],
+   "font_id": "pd-13366486"
   },
   {
    "name_ko": "학교안심 돋보기",
@@ -4602,7 +4868,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366488"
-   ]
+   ],
+   "font_id": "pd-13366488"
   },
   {
    "name_ko": "학교안심 돌담",
@@ -4624,7 +4891,8 @@
     "13333617",
     "13333618",
     "13333619"
-   ]
+   ],
+   "font_id": "pd-13333617"
   },
   {
    "name_ko": "학교안심 둥근미소",
@@ -4644,7 +4912,8 @@
    "external_ids": [
     "13372623",
     "13372624"
-   ]
+   ],
+   "font_id": "pd-13372623"
   },
   {
    "name_ko": "학교안심 뜀틀",
@@ -4662,7 +4931,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366489"
-   ]
+   ],
+   "font_id": "pd-13366489"
   },
   {
    "name_ko": "학교안심 리코더",
@@ -4680,7 +4950,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366490"
-   ]
+   ],
+   "font_id": "pd-13366490"
   },
   {
    "name_ko": "학교안심 마법사",
@@ -4698,7 +4969,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366491"
-   ]
+   ],
+   "font_id": "pd-13366491"
   },
   {
    "name_ko": "학교안심 맑은날",
@@ -4718,7 +4990,8 @@
    "external_ids": [
     "13333601",
     "13333602"
-   ]
+   ],
+   "font_id": "pd-13333601"
   },
   {
    "name_ko": "학교안심 모험가",
@@ -4738,7 +5011,8 @@
    "external_ids": [
     "13366492",
     "13366493"
-   ]
+   ],
+   "font_id": "pd-13366492"
   },
   {
    "name_ko": "학교안심 몽글몽글",
@@ -4756,7 +5030,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366494"
-   ]
+   ],
+   "font_id": "pd-13366494"
   },
   {
    "name_ko": "학교안심 물결",
@@ -4776,7 +5051,8 @@
    "external_ids": [
     "13366495",
     "13366496"
-   ]
+   ],
+   "font_id": "pd-13366495"
   },
   {
    "name_ko": "학교안심 바른돋움",
@@ -4796,7 +5072,8 @@
    "external_ids": [
     "13333607",
     "13333608"
-   ]
+   ],
+   "font_id": "pd-13333607"
   },
   {
    "name_ko": "학교안심 바른바탕",
@@ -4816,7 +5093,8 @@
    "external_ids": [
     "13333605",
     "13333606"
-   ]
+   ],
+   "font_id": "pd-13333605"
   },
   {
    "name_ko": "학교안심 받아쓰기",
@@ -4836,7 +5114,8 @@
    "external_ids": [
     "13372625",
     "13372626"
-   ]
+   ],
+   "font_id": "pd-13372625"
   },
   {
    "name_ko": "학교안심 별빛하늘",
@@ -4856,7 +5135,8 @@
    "external_ids": [
     "13372627",
     "13372628"
-   ]
+   ],
+   "font_id": "pd-13372627"
   },
   {
    "name_ko": "학교안심 별자리",
@@ -4876,7 +5156,8 @@
    "external_ids": [
     "13372629",
     "13372630"
-   ]
+   ],
+   "font_id": "pd-13372629"
   },
   {
    "name_ko": "학교안심 봄방학",
@@ -4894,7 +5175,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13333622"
-   ]
+   ],
+   "font_id": "pd-13333622"
   },
   {
    "name_ko": "학교안심 분필",
@@ -4912,7 +5194,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13333621"
-   ]
+   ],
+   "font_id": "pd-13333621"
   },
   {
    "name_ko": "학교안심 붓펜",
@@ -4934,7 +5217,8 @@
     "13333614",
     "13333615",
     "13333616"
-   ]
+   ],
+   "font_id": "pd-13333614"
   },
   {
    "name_ko": "학교안심 사물함",
@@ -4952,7 +5236,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366497"
-   ]
+   ],
+   "font_id": "pd-13366497"
   },
   {
    "name_ko": "학교안심 산뜻돋움",
@@ -4972,7 +5257,8 @@
    "external_ids": [
     "13333611",
     "13333612"
-   ]
+   ],
+   "font_id": "pd-13333611"
   },
   {
    "name_ko": "학교안심 산뜻바탕",
@@ -4992,7 +5278,8 @@
    "external_ids": [
     "13333609",
     "13333610"
-   ]
+   ],
+   "font_id": "pd-13333609"
   },
   {
    "name_ko": "학교안심 소나기",
@@ -5010,7 +5297,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366498"
-   ]
+   ],
+   "font_id": "pd-13366498"
   },
   {
    "name_ko": "학교안심 알림장",
@@ -5030,7 +5318,8 @@
    "external_ids": [
     "13372631",
     "13372632"
-   ]
+   ],
+   "font_id": "pd-13372631"
   },
   {
    "name_ko": "학교안심 여행",
@@ -5048,7 +5337,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366499"
-   ]
+   ],
+   "font_id": "pd-13366499"
   },
   {
    "name_ko": "학교안심 우산",
@@ -5066,7 +5356,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366500"
-   ]
+   ],
+   "font_id": "pd-13366500"
   },
   {
    "name_ko": "학교안심 우주",
@@ -5084,7 +5375,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13333620"
-   ]
+   ],
+   "font_id": "pd-13333620"
   },
   {
    "name_ko": "학교안심 운동장",
@@ -5102,7 +5394,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366501"
-   ]
+   ],
+   "font_id": "pd-13366501"
   },
   {
    "name_ko": "학교안심 은하수",
@@ -5120,7 +5413,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366502"
-   ]
+   ],
+   "font_id": "pd-13366502"
   },
   {
    "name_ko": "학교안심 점심시간",
@@ -5138,7 +5432,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366503"
-   ]
+   ],
+   "font_id": "pd-13366503"
   },
   {
    "name_ko": "학교안심 지우개",
@@ -5156,7 +5451,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366504"
-   ]
+   ],
+   "font_id": "pd-13366504"
   },
   {
    "name_ko": "학교안심 출석부",
@@ -5176,7 +5472,8 @@
    "external_ids": [
     "13372633",
     "13372634"
-   ]
+   ],
+   "font_id": "pd-13372633"
   },
   {
    "name_ko": "학교안심 칠판지우개",
@@ -5196,7 +5493,8 @@
    "external_ids": [
     "13372635",
     "13372636"
-   ]
+   ],
+   "font_id": "pd-13372635"
   },
   {
    "name_ko": "학교안심 콧수염",
@@ -5214,7 +5512,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366505"
-   ]
+   ],
+   "font_id": "pd-13366505"
   },
   {
    "name_ko": "학교안심 투호",
@@ -5232,7 +5531,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366506"
-   ]
+   ],
+   "font_id": "pd-13366506"
   },
   {
    "name_ko": "학교안심 퍼즐",
@@ -5252,7 +5552,8 @@
    "external_ids": [
     "13372637",
     "13372638"
-   ]
+   ],
+   "font_id": "pd-13372637"
   },
   {
    "name_ko": "한국기계연구원B",
@@ -5270,7 +5571,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13304496"
-   ]
+   ],
+   "font_id": "pd-13304496"
   },
   {
    "name_ko": "한국기계연구원L",
@@ -5288,7 +5590,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13304495"
-   ]
+   ],
+   "font_id": "pd-13304495"
   },
   {
    "name_ko": "한돋음체B",
@@ -5306,7 +5609,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288390"
-   ]
+   ],
+   "font_id": "pd-13288390"
   },
   {
    "name_ko": "한돋음체R",
@@ -5324,7 +5628,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288391"
-   ]
+   ],
+   "font_id": "pd-13288391"
   },
   {
    "name_ko": "한울림체",
@@ -5342,7 +5647,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288392"
-   ]
+   ],
+   "font_id": "pd-13288392"
   },
   {
    "name_ko": "KoddiUD 온고딕",
@@ -5362,7 +5668,8 @@
    "external_ids": [
     "13371554",
     "13371556"
-   ]
+   ],
+   "font_id": "pd-13371554"
   },
   {
    "name_ko": "KoddiUD 온고딕 EB",
@@ -5380,7 +5687,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13371555"
-   ]
+   ],
+   "font_id": "pd-13371555"
   },
   {
    "name_ko": "KCC 안중근체",
@@ -5398,7 +5706,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13214025"
-   ]
+   ],
+   "font_id": "pd-13214025"
   },
   {
    "name_ko": "KCC간판체",
@@ -5416,7 +5725,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13333397"
-   ]
+   ],
+   "font_id": "pd-13333397"
   },
   {
    "name_ko": "KCC김환기체",
@@ -5434,7 +5744,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13300207"
-   ]
+   ],
+   "font_id": "pd-13300207"
   },
   {
    "name_ko": "KCC김훈체",
@@ -5452,7 +5763,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13072021"
-   ]
+   ],
+   "font_id": "pd-13072021"
   },
   {
    "name_ko": "KCC도담도담체",
@@ -5470,7 +5782,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13209184"
-   ]
+   ],
+   "font_id": "pd-13209184"
   },
   {
    "name_ko": "KCC무럭무럭체",
@@ -5488,7 +5801,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13262151"
-   ]
+   ],
+   "font_id": "pd-13262151"
   },
   {
    "name_ko": "KCC방정환체",
@@ -5506,7 +5820,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13372653"
-   ]
+   ],
+   "font_id": "pd-13372653"
   },
   {
    "name_ko": "KCC손기정체",
@@ -5524,7 +5839,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13305046"
-   ]
+   ],
+   "font_id": "pd-13305046"
   },
   {
    "name_ko": "KCC안창호체",
@@ -5542,7 +5858,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13366248"
-   ]
+   ],
+   "font_id": "pd-13366248"
   },
   {
    "name_ko": "KCC은영체",
@@ -5560,7 +5877,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13072022"
-   ]
+   ],
+   "font_id": "pd-13072022"
   },
   {
    "name_ko": "KCC임권택체",
@@ -5578,7 +5896,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13285735"
-   ]
+   ],
+   "font_id": "pd-13285735"
   },
   {
    "name_ko": "KCC정범체",
@@ -5596,7 +5915,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13300206"
-   ]
+   ],
+   "font_id": "pd-13300206"
   },
   {
    "name_ko": "KCC차쌤체",
@@ -5614,7 +5934,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13285736"
-   ]
+   ],
+   "font_id": "pd-13285736"
   },
   {
    "name_ko": "KCC한빛체",
@@ -5632,7 +5953,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13371550"
-   ]
+   ],
+   "font_id": "pd-13371550"
   },
   {
    "name_ko": "KCC혜림체",
@@ -5650,7 +5972,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13372654"
-   ]
+   ],
+   "font_id": "pd-13372654"
   },
   {
    "name_ko": "전기안전체",
@@ -5670,7 +5993,8 @@
    "external_ids": [
     "13371591",
     "13371592"
-   ]
+   ],
+   "font_id": "pd-13371591"
   },
   {
    "name_ko": "순바탕체",
@@ -5688,7 +6012,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288468"
-   ]
+   ],
+   "font_id": "pd-13288468"
   },
   {
    "name_ko": "LH안단테체",
@@ -5706,7 +6031,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288469"
-   ]
+   ],
+   "font_id": "pd-13288469"
   },
   {
    "name_ko": "LH체",
@@ -5724,7 +6050,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288396"
-   ]
+   ],
+   "font_id": "pd-13288396"
   },
   {
    "name_ko": "환경체B",
@@ -5742,7 +6069,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288470"
-   ]
+   ],
+   "font_id": "pd-13288470"
   },
   {
    "name_ko": "환경체R",
@@ -5760,7 +6088,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288471"
-   ]
+   ],
+   "font_id": "pd-13288471"
   },
   {
    "name_ko": "횡성한우체",
@@ -5778,7 +6107,8 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13302264"
-   ]
+   ],
+   "font_id": "pd-13302264"
   }
  ],
  "candidates": [

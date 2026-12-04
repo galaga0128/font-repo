@@ -10,6 +10,7 @@
 
 1. 위 JSON을 가져옵니다.
 2. `fonts`(Google Fonts 한글 38종, `status=published` + `license=OFL-1.1`)와 `public_data_fonts`(공공데이터 검증 244패밀리, `status=published` + verdict가 verified_* 인 항목)에서 용도에 맞는 폰트를 고릅니다. 배열마다 필드가 다르니 조건을 나눠 적용하세요.
+   - 모든 항목에는 안정 식별자 `font_id`(Google: `g-<슬러그>`, 공공데이터: `pd-<일련번호>`)가 있습니다. 과거에 공유된 선택 정보의 폰트는 이름이 아니라 `font_id`로 최신 데이터와 대조하세요. 공유 정보에 담긴 적용 가능 상태는 과거 기록일 수 있으니 그대로 신뢰하지 마세요.
 3. 각 항목의 라이선스 정보를 확인합니다.
    - `verdict`: verified_ofl / verified_kogl1(공공누리 제1유형, 출처표시·상업 가능) / verified_kogl3(제3유형, 출처표시·변경 금지) / verified_custom_commercial(제작사 자체 라이선스)
    - `evidence_url`: 라이선스 근거 공식 페이지. 사용 전 최신 조건을 여기서 다시 확인하세요.
