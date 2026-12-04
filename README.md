@@ -7,10 +7,10 @@
 
 - 전체 데이터셋: https://raw.githubusercontent.com/galaga0128/font-repo/main/fonts.json
 
-## 구성 (fonts.json v0.2.1)
+## 구성 (fonts.json v0.2.2)
 
 - `fonts` — Google Fonts 한글 38종. 라이선스는 google/fonts 저장소의 OFL.txt(SHA256 근거 포함)로 검증됨.
-- `public_data_fonts` — 공공데이터포털 한국저작권위원회 무료폰트 목록(328행)에서 공식 배포처 라이선스를 검증한 263패밀리. (김정철 서체 3종은 공유마당 OFL 표기와 배포처 공지의 수정 금지 조건이 충돌해 보류 제외)
+- `public_data_fonts` — 공공데이터포털 한국저작권위원회 무료폰트 목록(328행)에서 공식 배포처 라이선스를 검증한 244패밀리. (김정철 서체 3종은 공유마당 OFL 표기와 배포처 공지의 수정 금지 조건이 충돌해, 서울시 서체 19행은 공식 페이지 제1유형 표기와 소개 글 제4유형 표기가 상충해 보류 제외)
   - `verdict`: verified_ofl / verified_kogl1(공공누리 제1유형) / verified_kogl3(제3유형, 변경 금지) / verified_custom_commercial(제작사 자체 라이선스)
   - `evidence_tier`: publisher_official(제작자 공식 페이지 직접 확인) / gongu_secondary(공유마당·공공누리 공식 목록 표기 확인) / google_fonts_dataset
   - `evidence_url`: 라이선스 근거 공식 페이지

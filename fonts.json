@@ -1,7 +1,7 @@
 {
- "version": "0.2.1",
+ "version": "0.2.2",
  "generated_at": "2026-12-04",
- "note": "Google Fonts 한글 38 (OFL.txt SHA256 근거) + 공공데이터 검증분 (공식 페이지/공유마당/공공누리 목록 근거). 김정철 서체 3종은 라이선스 근거 충돌로 보류 제외. 폰트 파일 저장 없음, 공식 링크만 제공.",
+ "note": "Google Fonts 한글 38 (OFL.txt SHA256 근거) + 공공데이터 검증분 (공식 페이지/공유마당/공공누리 목록 근거). 김정철 서체 3종·서울시 서체 19행은 라이선스 근거 충돌로 보류 제외. 폰트 파일 저장 없음, 공식 링크만 제공.",
  "fonts": [
   {
    "source_key": "google_fonts",
@@ -206,6 +206,12 @@
    "checked_at": "2026-12-04",
    "content_hash": "63a61d8d4c1e997ad718e4f8cbc6d019181c6419a6b2462aafd464124aefa055",
    "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288249",
+     "name_ko": "배달의 민족 도현체",
+     "license_label": "OFL"
+    },
     {
      "source_key": "public_data",
      "external_id": "13288249",
@@ -695,6 +701,12 @@
      "external_id": "13288252",
      "name_ko": "배달의 민족 주아체",
      "license_label": "OFL"
+    },
+    {
+     "source_key": "public_data",
+     "external_id": "13288252",
+     "name_ko": "배달의 민족 주아체",
+     "license_label": "OFL"
     }
    ]
   },
@@ -726,6 +738,12 @@
    "checked_at": "2026-12-04",
    "content_hash": "8e9865c3d30bbc6e45d66be6c79177f53f4d4c863eb4997ed34800baa60dc7d5",
    "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288262",
+     "name_ko": "배달의 민족 기랑해랑체",
+     "license_label": "OFL"
+    },
     {
      "source_key": "public_data",
      "external_id": "13288262",
@@ -808,6 +826,12 @@
      "external_id": "13288244",
      "name_ko": "나눔손글씨 붓체",
      "license_label": "OFL"
+    },
+    {
+     "source_key": "public_data",
+     "external_id": "13288244",
+     "name_ko": "나눔손글씨 붓체",
+     "license_label": "OFL"
     }
    ]
   },
@@ -841,6 +865,12 @@
    "checked_at": "2026-12-04",
    "content_hash": "e260b3c67bdbd34900a3d8ab33aba8a7defb2ab751011aa687864a4abec834fd",
    "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288238",
+     "name_ko": "나눔고딕",
+     "license_label": "OFL"
+    },
     {
      "source_key": "public_data",
      "external_id": "13288238",
@@ -925,6 +955,12 @@
      "external_id": "13288240",
      "name_ko": "나눔명조",
      "license_label": "OFL"
+    },
+    {
+     "source_key": "public_data",
+     "external_id": "13288240",
+     "name_ko": "나눔명조",
+     "license_label": "OFL"
     }
    ]
   },
@@ -956,6 +992,12 @@
    "checked_at": "2026-12-04",
    "content_hash": "f50eb400dc5d2586ec8009a982c7c17cef8f1e48ebe0c47e1eb0286b44d2a314",
    "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288245",
+     "name_ko": "나눔손글씨 펜체",
+     "license_label": "OFL"
+    },
     {
      "source_key": "public_data",
      "external_id": "13288245",
@@ -1246,6 +1288,12 @@
    "checked_at": "2026-12-04",
    "content_hash": "dac85518b82f798ae3c564d51477383229a21f709e974cf021f710ee94d265a7",
    "sources": [
+    {
+     "source_key": "public_data",
+     "external_id": "13288250",
+     "name_ko": "배달의 민족 연성체",
+     "license_label": "OFL"
+    },
     {
      "source_key": "public_data",
      "external_id": "13288250",
@@ -3302,348 +3350,6 @@
    "checked_at": "2026-12-04",
    "external_ids": [
     "13288429"
-   ]
-  },
-  {
-   "name_ko": "서울남산세로쓰기체",
-   "author": "서울시",
-   "rows": [
-    "서울남산세로쓰기체"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288448"
-   ]
-  },
-  {
-   "name_ko": "서울남산장체B",
-   "author": "서울시",
-   "rows": [
-    "서울남산장체B"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288445"
-   ]
-  },
-  {
-   "name_ko": "서울남산장체Black",
-   "author": "서울시",
-   "rows": [
-    "서울남산장체Black"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288447"
-   ]
-  },
-  {
-   "name_ko": "서울남산장체EB",
-   "author": "서울시",
-   "rows": [
-    "서울남산장체EB"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288446"
-   ]
-  },
-  {
-   "name_ko": "서울남산장체L",
-   "author": "서울시",
-   "rows": [
-    "서울남산장체L"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288443"
-   ]
-  },
-  {
-   "name_ko": "서울남산장체M",
-   "author": "서울시",
-   "rows": [
-    "서울남산장체M"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288444"
-   ]
-  },
-  {
-   "name_ko": "서울남산체B",
-   "author": "서울시",
-   "rows": [
-    "서울남산체B"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288441"
-   ]
-  },
-  {
-   "name_ko": "서울남산체EB",
-   "author": "서울시",
-   "rows": [
-    "서울남산체EB"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288442"
-   ]
-  },
-  {
-   "name_ko": "서울남산체L",
-   "author": "서울시",
-   "rows": [
-    "서울남산체L"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288439"
-   ]
-  },
-  {
-   "name_ko": "서울남산체M",
-   "author": "서울시",
-   "rows": [
-    "서울남산체M"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288440"
-   ]
-  },
-  {
-   "name_ko": "서울한강장체B",
-   "author": "서울시",
-   "rows": [
-    "서울한강장체B"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288436"
-   ]
-  },
-  {
-   "name_ko": "서울한강장체Black",
-   "author": "서울시",
-   "rows": [
-    "서울한강장체Black"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288438"
-   ]
-  },
-  {
-   "name_ko": "서울한강장체EB",
-   "author": "서울시",
-   "rows": [
-    "서울한강장체EB"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288437"
-   ]
-  },
-  {
-   "name_ko": "서울한강장체L",
-   "author": "서울시",
-   "rows": [
-    "서울한강장체L"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288434"
-   ]
-  },
-  {
-   "name_ko": "서울한강장체M",
-   "author": "서울시",
-   "rows": [
-    "서울한강장체M"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288435"
-   ]
-  },
-  {
-   "name_ko": "서울한강체B",
-   "author": "서울시",
-   "rows": [
-    "서울한강체B"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288432"
-   ]
-  },
-  {
-   "name_ko": "서울한강체EB",
-   "author": "서울시",
-   "rows": [
-    "서울한강체EB"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288433"
-   ]
-  },
-  {
-   "name_ko": "서울한강체L",
-   "author": "서울시",
-   "rows": [
-    "서울한강체L"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288430"
-   ]
-  },
-  {
-   "name_ko": "서울한강체M",
-   "author": "서울시",
-   "rows": [
-    "서울한강체M"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 제1유형 (출처표시)",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "publisher_official",
-   "evidence_url": "https://seoul.go.kr/seoul/font.do?tr_code=short",
-   "terms_summary": "서울시 공식 서울서체 페이지(수정일 2026-02-23): 공공저작물 자유이용허락표시 제1유형, 누구나 무료 다운로드·자유롭게 사용 가능, 판매·유상양도·무단배포 금지. 단, 서울시 문화누리집 소개 글에는 제4유형 표기가 있어 표기 상충이 있음 — 공식 다운로드 페이지 기준 제1유형으로 판정",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288431"
    ]
   },
   {
