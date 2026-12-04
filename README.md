@@ -39,3 +39,7 @@ https://raw.githubusercontent.com/galaga0128/font-repo/main/fonts.json 에서
 - 공공누리 제1·3유형은 출처표시가 필요합니다. 제3유형은 변경이 금지됩니다.
 - `verified_custom_commercial`은 OFL이 아닌 제작사 자체 라이선스입니다. `terms_summary`의 추가 조건(유료 판매 금지 등)을 확인하세요.
 - 폰트 파일의 재배포·미러링은 하지 않습니다.
+
+## 변경 이력
+
+- 2026-12-04: 기존 `font-db-client`와 `font-selection-to-implementation` 스킬을 종료했습니다. 이제 폰트 미리보기 사이트에서 용도별 가이드를 복사해 AI에 그대로 전달하면 별도 스킬 설치 없이 사용할 수 있습니다. 이전에 설치한 로컬 복사본은 자동 삭제되지 않으니 필요하면 직접 제거하세요.
