@@ -42,4 +42,4 @@ https://raw.githubusercontent.com/galaga0128/font-repo/main/fonts.json 에서
 
 ## 변경 이력
 
-- 2026-12-04: 기존 `font-db-client`와 `font-selection-to-implementation` 스킬을 종료했습니다. 이제 폰트 미리보기 사이트에서 용도별 가이드를 복사해 AI에 그대로 전달하면 별도 스킬 설치 없이 사용할 수 있습니다. 이전에 설치한 로컬 복사본은 자동 삭제되지 않으니 필요하면 직접 제거하세요.
+- 2026-12-04: 기존 `font-db-client`와 `font-selection-to-implementation` 스킬을 종료했습니다. 이제 폰트 미리보기 사이트에서 폰트 선택 정보를 복사해 AI에 그대로 전달하면 별도 스킬 설치 없이 사용할 수 있습니다. 이전에 설치한 로컬 복사본은 자동 삭제되지 않으니 필요하면 직접 제거하세요.
