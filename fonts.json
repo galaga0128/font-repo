@@ -1,6 +1,6 @@
 {
- "version": "0.2.5",
- "generated_at": "2026-12-07",
+ "version": "0.2.6",
+ "generated_at": "2026-12-09",
  "note": "Google Fonts 한글 38 (OFL.txt SHA256 근거) + 공공데이터 검증분 (공식 페이지/공유마당/공공누리 목록 근거). 김정철 서체 3종·서울시 서체 19행은 라이선스 근거 충돌로 보류 제외 (held_fonts에 사유 기록). 폰트 파일 저장 없음, 공식 링크만 제공.",
  "fonts": [
   {
@@ -34,7 +34,7 @@
    "official_page": "https://fonts.google.com/specimen/Asta+Sans",
    "fontsource_id": "asta-sans",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "6fe56d5fded17284e3d11625eb51dd6e8d0cd0202bbc1cc273ca3a11027a1cbc"
   },
   {
@@ -64,7 +64,7 @@
    "official_page": "https://fonts.google.com/specimen/Bagel+Fat+One",
    "fontsource_id": "bagel-fat-one",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "d51a0cd8c4616bf066eb35a667e43671aa3fb1defeab30d1f0ce32c75c7e4309"
   },
   {
@@ -93,7 +93,7 @@
    "official_page": "https://fonts.google.com/specimen/Black+And+White+Picture",
    "fontsource_id": "black-and-white-picture",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "95ab3db1c10264b1c4505d3b1ec20f15419a4330bd2c0b28268ea966752d002e"
   },
   {
@@ -122,7 +122,7 @@
    "official_page": "https://fonts.google.com/specimen/Black+Han+Sans",
    "fontsource_id": "black-han-sans",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "6210f06475290de2f9755eb2833775c73ebe866952f812d50a3bac55716b315c"
   },
   {
@@ -151,7 +151,7 @@
    "official_page": "https://fonts.google.com/specimen/Cute+Font",
    "fontsource_id": "cute-font",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "c3d6cda9d77df92865d56966e1d82e74757fcf7111fc657be1b103a71fe44f7c"
   },
   {
@@ -181,7 +181,7 @@
    "official_page": "https://fonts.google.com/specimen/Diphylleia",
    "fontsource_id": "diphylleia",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "785a4fd7847ab98ce11dabc98885cce0eaa3e16e917f639b3e54e34bb4bc0c75"
   },
   {
@@ -210,7 +210,7 @@
    "official_page": "https://fonts.google.com/specimen/Do+Hyeon",
    "fontsource_id": "do-hyeon",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "63a61d8d4c1e997ad718e4f8cbc6d019181c6419a6b2462aafd464124aefa055",
    "sources": [
     {
@@ -247,7 +247,7 @@
    "official_page": "https://fonts.google.com/specimen/Dokdo",
    "fontsource_id": "dokdo",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "55f2dd5148617fe1c4cbaeeca47d5ce87b49b8f744743c3ee4decd6f2284e128"
   },
   {
@@ -280,7 +280,7 @@
    "official_page": "https://fonts.google.com/specimen/Dongle",
    "fontsource_id": "dongle",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "91c53628628fed3cf6fb25c186b7435b66162e9840f4c16f0af6b9295a537448"
   },
   {
@@ -309,7 +309,7 @@
    "official_page": "https://fonts.google.com/specimen/East+Sea+Dokdo",
    "fontsource_id": "east-sea-dokdo",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "946644bff7b84b1c9063243be3f834e9dd135d1887244e29db4fc5c52e5c520c"
   },
   {
@@ -340,7 +340,7 @@
    "official_page": "https://fonts.google.com/specimen/Gaegu",
    "fontsource_id": "gaegu",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "19fbb44d05da372137d27eaab9cf40c6d83ce3557405240f2f903d17507769d3"
   },
   {
@@ -369,7 +369,7 @@
    "official_page": "https://fonts.google.com/specimen/Gamja+Flower",
    "fontsource_id": "gamja-flower",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "b647fc578b74df93fb2a69bb75b9ecaf96609294f81518e0fd53a7e0518c3a79"
   },
   {
@@ -399,7 +399,7 @@
    "official_page": "https://fonts.google.com/specimen/Gasoek+One",
    "fontsource_id": "gasoek-one",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "a1302be010be1fcf4f5e7b14b14f2bdcf2d36a4393c4e753e488fa51c972d950"
   },
   {
@@ -442,7 +442,7 @@
    "official_page": "https://fonts.google.com/specimen/Gothic+A1",
    "fontsource_id": "gothic-a1",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "5f142e4d9343e8a022936a8e929301c7333df0d6dfc9646eefac9914f6d20aca"
   },
   {
@@ -474,7 +474,7 @@
    "official_page": "https://fonts.google.com/specimen/Gowun+Batang",
    "fontsource_id": "gowun-batang",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "75f62c5ce3fe35387e84cfc173ddf868f148f8677553dfd72cf4eefefb0687ad"
   },
   {
@@ -505,7 +505,7 @@
    "official_page": "https://fonts.google.com/specimen/Gowun+Dodum",
    "fontsource_id": "gowun-dodum",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "c3ebc208dfd36326ad0397d9b50bf12b76d3dd20b813c542b76245bb9b66a598"
   },
   {
@@ -535,7 +535,7 @@
    "official_page": "https://fonts.google.com/specimen/Grandiflora+One",
    "fontsource_id": "grandiflora-one",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "2f5e02c568e3f3f0361954093b2dde0d4631a327a9cf730304c8d5a024d7ba1b"
   },
   {
@@ -564,7 +564,7 @@
    "official_page": "https://fonts.google.com/specimen/Gugi",
    "fontsource_id": "gugi",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "2e3ac60c207537a43c22b1df35b9cf0fac9f9bba63f5d208409f9959bdcbf4a8"
   },
   {
@@ -603,7 +603,7 @@
    "official_page": "https://fonts.google.com/specimen/Hahmlet",
    "fontsource_id": "hahmlet",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "4ea5f866ecb7882f64458b604062f9f6df05b0b87d85824170b6d6995d7dc04a"
   },
   {
@@ -632,7 +632,7 @@
    "official_page": "https://fonts.google.com/specimen/Hi+Melody",
    "fontsource_id": "hi-melody",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "d66f544047a36fa77e71eb3f689b53427202c2eb0bacfaf3dfaded743d7e4bea"
   },
   {
@@ -668,7 +668,7 @@
    "official_page": "https://fonts.google.com/specimen/IBM+Plex+Sans+KR",
    "fontsource_id": "ibm-plex-sans-kr",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "9ce0e544bcb56a91bbbee5ec3c21249604bf77bdb152c60b9bc7902fd3a9e24d"
   },
   {
@@ -697,7 +697,7 @@
    "official_page": "https://fonts.google.com/specimen/Jua",
    "fontsource_id": "jua",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "fd38d25341e700c6fc08754ac446ed4f83dc20771d84055c3c4af34ed0d16275",
    "sources": [
     {
@@ -734,7 +734,7 @@
    "official_page": "https://fonts.google.com/specimen/Kirang+Haerang",
    "fontsource_id": "kirang-haerang",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "8e9865c3d30bbc6e45d66be6c79177f53f4d4c863eb4997ed34800baa60dc7d5",
    "sources": [
     {
@@ -772,7 +772,7 @@
    "official_page": "https://fonts.google.com/specimen/Moirai+One",
    "fontsource_id": "moirai-one",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "5faada137418122465b25f06d8b16f808c78f112d82cb0645e32afd5fbc13b4d"
   },
   {
@@ -801,7 +801,7 @@
    "official_page": "https://fonts.google.com/specimen/Nanum+Brush+Script",
    "fontsource_id": "nanum-brush-script",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "72be720683d55bbba4a57eb82b5184d764280d768b8f4abd32ab9781c6e27af4",
    "sources": [
     {
@@ -840,7 +840,7 @@
    "official_page": "https://fonts.google.com/specimen/Nanum+Gothic",
    "fontsource_id": "nanum-gothic",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "e260b3c67bdbd34900a3d8ab33aba8a7defb2ab751011aa687864a4abec834fd",
    "sources": [
     {
@@ -878,7 +878,7 @@
    "official_page": "https://fonts.google.com/specimen/Nanum+Gothic+Coding",
    "fontsource_id": "nanum-gothic-coding",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "041456a0a2450addf530dd724a174f827c81cbcb74b24ca9a79cf645d547ae5c"
   },
   {
@@ -909,7 +909,7 @@
    "official_page": "https://fonts.google.com/specimen/Nanum+Myeongjo",
    "fontsource_id": "nanum-myeongjo",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "1271cbc03cd1ae4a5fcd59d094c6aec3dbff29f75ad05027734ca2c7864d969c",
    "sources": [
     {
@@ -946,7 +946,7 @@
    "official_page": "https://fonts.google.com/specimen/Nanum+Pen+Script",
    "fontsource_id": "nanum-pen-script",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "f50eb400dc5d2586ec8009a982c7c17cef8f1e48ebe0c47e1eb0286b44d2a314",
    "sources": [
     {
@@ -994,7 +994,7 @@
    "official_page": "https://fonts.google.com/specimen/Noto+Sans+KR",
    "fontsource_id": "noto-sans-kr",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "9b58834ffea6f3e4b79a215444460ed910b119c7d5ccbfa8596079cf9eefe337"
   },
   {
@@ -1033,7 +1033,7 @@
    "official_page": "https://fonts.google.com/specimen/Noto+Serif+KR",
    "fontsource_id": "noto-serif-kr",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "b7949b5be43f9aad8306dc9ff32194ad1c0458cb972ea8c13d6af4799c4703b9"
   },
   {
@@ -1063,7 +1063,7 @@
    "official_page": "https://fonts.google.com/specimen/Orbit",
    "fontsource_id": "orbit",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "549ed646ace4ba9c5c77d7941a8d110a02b0c88fb23d6c43879513ca0eea7a4f"
   },
   {
@@ -1092,7 +1092,7 @@
    "official_page": "https://fonts.google.com/specimen/Poor+Story",
    "fontsource_id": "poor-story",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "f2aa860fc588bdaa365240cd74c7b1ed84254ddf8e48655334823f831bf23b02"
   },
   {
@@ -1121,7 +1121,7 @@
    "official_page": "https://fonts.google.com/specimen/Single+Day",
    "fontsource_id": "single-day",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "93030e54750acbcb5e13bdc296277272c3a841c908f15347aadca9d372a1486c"
   },
   {
@@ -1150,7 +1150,7 @@
    "official_page": "https://fonts.google.com/specimen/Song+Myung",
    "fontsource_id": "song-myung",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "6d4fc1fed143e5dc374be5731fcdde1adbdf5f2e287c0ddbb118170b09d24971"
   },
   {
@@ -1179,7 +1179,7 @@
    "official_page": "https://fonts.google.com/specimen/Stylish",
    "fontsource_id": "stylish",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "c051f019548f7e8a1ab076d4905c3976e3bf666fae979a8bd2685f93ac9358f3"
   },
   {
@@ -1210,7 +1210,7 @@
    "official_page": "https://fonts.google.com/specimen/Sunflower",
    "fontsource_id": "sunflower",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "779a2cdc178bea04a0cc7035c5e185427edc5f535bae2f50e5c2266bb4dfbe2c"
   },
   {
@@ -1239,7 +1239,7 @@
    "official_page": "https://fonts.google.com/specimen/Yeon+Sung",
    "fontsource_id": "yeon-sung",
    "status": "published",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-09",
    "content_hash": "dac85518b82f798ae3c564d51477383229a21f709e974cf021f710ee94d265a7",
    "sources": [
     {
@@ -4682,25 +4682,6 @@
    "font_id": "pd-13288467"
   },
   {
-   "name_ko": "포천막걸리체",
-   "author": "포천시",
-   "rows": [
-    "포천막걸리체"
-   ],
-   "status": "published",
-   "source_key": "public_data",
-   "license_name": "공공누리 공공저작물 자유이용허락 1유형 출처표시",
-   "verdict": "verified_kogl1",
-   "evidence_tier": "gongu_secondary",
-   "evidence_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288372&menuNo=200023",
-   "terms_summary": "요약정보에 추가 조건 없음",
-   "checked_at": "2026-12-04",
-   "external_ids": [
-    "13288372"
-   ],
-   "font_id": "pd-13288372"
-  },
-  {
    "name_ko": "학교안심 가을소풍",
    "author": "한국교육학술정보원",
    "rows": [
@@ -6459,7 +6440,7 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/42dotsans/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-07"
+   "checked_at": "2026-12-09"
   },
   {
    "font_id": "g-batang",
@@ -6471,7 +6452,7 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/batang/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-07"
+   "checked_at": "2026-12-09"
   },
   {
    "font_id": "g-batangche",
@@ -6483,7 +6464,7 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/batangche/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-07"
+   "checked_at": "2026-12-09"
   },
   {
    "font_id": "g-dotum",
@@ -6495,7 +6476,7 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/dotum/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-07"
+   "checked_at": "2026-12-09"
   },
   {
    "font_id": "g-dotumche",
@@ -6507,7 +6488,7 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/dotumche/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-07"
+   "checked_at": "2026-12-09"
   },
   {
    "font_id": "g-gulim",
@@ -6519,7 +6500,7 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/gulim/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-07"
+   "checked_at": "2026-12-09"
   },
   {
    "font_id": "g-gulimche",
@@ -6531,7 +6512,7 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/gulimche/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-07"
+   "checked_at": "2026-12-09"
   },
   {
    "font_id": "g-gungsuh",
@@ -6543,7 +6524,7 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/gungsuh/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-07"
+   "checked_at": "2026-12-09"
   },
   {
    "font_id": "g-gungsuhche",
@@ -6555,7 +6536,7 @@
    "repo_license_field": "OFL",
    "license_file": "ofl/gungsuhche/OFL.txt",
    "status": "candidate",
-   "checked_at": "2026-12-07"
+   "checked_at": "2026-12-09"
   }
  ]
 }
