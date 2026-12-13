@@ -1,5 +1,5 @@
 {
- "version": "0.3.2",
+ "version": "0.3.3",
  "generated_at": "2026-12-14",
  "note": "Google Fonts 한글 38 (OFL.txt SHA256 근거) + 공공데이터 검증분 (공식 페이지/공유마당/공공누리 목록 근거) + 눈누 후보 검증분 (제작사·배포처 공식 페이지 근거, 산돌구름 재게시 원문은 근거 미인정). 김정철 서체 3종·서울시 서체 19행은 라이선스 근거 충돌로 보류 제외 (held_fonts에 사유 기록). 폰트 파일 저장 없음, 공식 링크만 제공.",
  "fonts": [
@@ -8579,7 +8579,8 @@
    "external_ids": [
     "noonnu-0455"
    ],
-   "font_id": "nn-noonnu-0455"
+   "font_id": "nn-noonnu-0455",
+   "fontsource_family": "Galmuri11"
   },
   {
    "name_ko": "갈무리14",
@@ -8598,7 +8599,8 @@
    "external_ids": [
     "noonnu-0456"
    ],
-   "font_id": "nn-noonnu-0456"
+   "font_id": "nn-noonnu-0456",
+   "fontsource_family": "Galmuri14"
   },
   {
    "name_ko": "갈무리7",
@@ -8617,7 +8619,8 @@
    "external_ids": [
     "noonnu-0457"
    ],
-   "font_id": "nn-noonnu-0457"
+   "font_id": "nn-noonnu-0457",
+   "fontsource_family": "Galmuri7"
   },
   {
    "name_ko": "갈무리9",
@@ -8636,7 +8639,8 @@
    "external_ids": [
     "noonnu-0458"
    ],
-   "font_id": "nn-noonnu-0458"
+   "font_id": "nn-noonnu-0458",
+   "fontsource_family": "Galmuri9"
   },
   {
    "name_ko": "전기칩 한글",
@@ -8959,7 +8963,8 @@
    "external_ids": [
     "noonnu-0697"
    ],
-   "font_id": "nn-noonnu-0697"
+   "font_id": "nn-noonnu-0697",
+   "fontsource_family": "SUIT"
   },
   {
    "name_ko": "스위트",
@@ -11220,7 +11225,8 @@
    "external_ids": [
     "noonnu-0001"
    ],
-   "font_id": "nn-noonnu-0001"
+   "font_id": "nn-noonnu-0001",
+   "fontsource_family": "D2Coding"
   },
   {
    "name_ko": "가람연꽃",
@@ -13861,7 +13867,8 @@
    "external_ids": [
     "noonnu-0914"
    ],
-   "font_id": "nn-noonnu-0914"
+   "font_id": "nn-noonnu-0914",
+   "fontsource_family": "LINE Seed Sans KR"
   },
   {
    "name_ko": "레페리포인트",
@@ -18478,7 +18485,8 @@
    "external_ids": [
     "noonnu-0789"
    ],
-   "font_id": "nn-noonnu-0789"
+   "font_id": "nn-noonnu-0789",
+   "fontsource_family": "Kakao Small Sans"
   },
   {
    "name_ko": "카카오 큰글씨",
@@ -18497,7 +18505,8 @@
    "external_ids": [
     "noonnu-0790"
    ],
-   "font_id": "nn-noonnu-0790"
+   "font_id": "nn-noonnu-0790",
+   "fontsource_family": "Kakao Big Sans"
   },
   {
    "name_ko": "퍼즐체",
@@ -19589,18 +19598,6 @@
    "checked_at": "2026-12-14"
   },
   {
-   "font_id": "g-d2coding",
-   "family": "D2Coding",
-   "reason": "not_in_google_fonts_api",
-   "in_fontsource": true,
-   "fontsource_license": "OFL-1.1",
-   "repo_dir": null,
-   "repo_license_field": null,
-   "license_file": null,
-   "status": "candidate",
-   "checked_at": "2026-12-14"
-  },
-  {
    "font_id": "g-d2coding-ligature",
    "family": "D2Coding ligature",
    "reason": "not_in_google_fonts_api",
@@ -19610,7 +19607,10 @@
    "repo_license_field": null,
    "license_file": null,
    "status": "candidate",
-   "checked_at": "2026-12-14"
+   "checked_at": "2026-12-14",
+   "verdict": "verified_ofl",
+   "evidence_url": "https://github.com/naver/d2codingfont",
+   "terms_summary": "네이버 공식 저장소 README Ligature build 절과 OFL-1.1 라이선스 표기 확인 (2026-12-14). 표준 빌드와 아웃라인·메트릭 동일, 리거처 빌드도 OFL 적용."
   },
   {
    "font_id": "g-dotum",
@@ -19637,54 +19637,6 @@
    "checked_at": "2026-12-14"
   },
   {
-   "font_id": "g-galmuri11",
-   "family": "Galmuri11",
-   "reason": "not_in_google_fonts_api",
-   "in_fontsource": true,
-   "fontsource_license": "OFL-1.1",
-   "repo_dir": null,
-   "repo_license_field": null,
-   "license_file": null,
-   "status": "candidate",
-   "checked_at": "2026-12-14"
-  },
-  {
-   "font_id": "g-galmuri14",
-   "family": "Galmuri14",
-   "reason": "not_in_google_fonts_api",
-   "in_fontsource": true,
-   "fontsource_license": "OFL-1.1",
-   "repo_dir": null,
-   "repo_license_field": null,
-   "license_file": null,
-   "status": "candidate",
-   "checked_at": "2026-12-14"
-  },
-  {
-   "font_id": "g-galmuri7",
-   "family": "Galmuri7",
-   "reason": "not_in_google_fonts_api",
-   "in_fontsource": true,
-   "fontsource_license": "OFL-1.1",
-   "repo_dir": null,
-   "repo_license_field": null,
-   "license_file": null,
-   "status": "candidate",
-   "checked_at": "2026-12-14"
-  },
-  {
-   "font_id": "g-galmuri9",
-   "family": "Galmuri9",
-   "reason": "not_in_google_fonts_api",
-   "in_fontsource": true,
-   "fontsource_license": "OFL-1.1",
-   "repo_dir": null,
-   "repo_license_field": null,
-   "license_file": null,
-   "status": "candidate",
-   "checked_at": "2026-12-14"
-  },
-  {
    "font_id": "g-galmurimono11",
    "family": "GalmuriMono11",
    "reason": "not_in_google_fonts_api",
@@ -19694,7 +19646,10 @@
    "repo_license_field": null,
    "license_file": null,
    "status": "candidate",
-   "checked_at": "2026-12-14"
+   "checked_at": "2026-12-14",
+   "verdict": "verified_ofl",
+   "evidence_url": "https://github.com/quiple/galmuri",
+   "terms_summary": "제작자 이민서(quiple) 공식 저장소 OFL-1.1 라이선스, 배포 패키지에 GalmuriMono11 파일 포함 확인 (2026-12-14)."
   },
   {
    "font_id": "g-galmurimono7",
@@ -19706,7 +19661,10 @@
    "repo_license_field": null,
    "license_file": null,
    "status": "candidate",
-   "checked_at": "2026-12-14"
+   "checked_at": "2026-12-14",
+   "verdict": "verified_ofl",
+   "evidence_url": "https://github.com/quiple/galmuri",
+   "terms_summary": "제작자 이민서(quiple) 공식 저장소 OFL-1.1 라이선스, 배포 패키지에 GalmuriMono7 파일 포함 확인 (2026-12-14)."
   },
   {
    "font_id": "g-galmurimono9",
@@ -19718,7 +19676,10 @@
    "repo_license_field": null,
    "license_file": null,
    "status": "candidate",
-   "checked_at": "2026-12-14"
+   "checked_at": "2026-12-14",
+   "verdict": "verified_ofl",
+   "evidence_url": "https://github.com/quiple/galmuri",
+   "terms_summary": "제작자 이민서(quiple) 공식 저장소 OFL-1.1 라이선스, 배포 패키지에 GalmuriMono9 파일 포함 확인 (2026-12-14)."
   },
   {
    "font_id": "g-gulim",
@@ -19765,54 +19726,6 @@
    "repo_dir": "ofl/gungsuhche",
    "repo_license_field": "OFL",
    "license_file": "ofl/gungsuhche/OFL.txt",
-   "status": "candidate",
-   "checked_at": "2026-12-14"
-  },
-  {
-   "font_id": "g-kakao-big-sans",
-   "family": "Kakao Big Sans",
-   "reason": "not_in_google_fonts_api",
-   "in_fontsource": true,
-   "fontsource_license": "OFL-1.1",
-   "repo_dir": null,
-   "repo_license_field": null,
-   "license_file": null,
-   "status": "candidate",
-   "checked_at": "2026-12-14"
-  },
-  {
-   "font_id": "g-kakao-small-sans",
-   "family": "Kakao Small Sans",
-   "reason": "not_in_google_fonts_api",
-   "in_fontsource": true,
-   "fontsource_license": "OFL-1.1",
-   "repo_dir": null,
-   "repo_license_field": null,
-   "license_file": null,
-   "status": "candidate",
-   "checked_at": "2026-12-14"
-  },
-  {
-   "font_id": "g-line-seed-sans-kr",
-   "family": "LINE Seed Sans KR",
-   "reason": "not_in_google_fonts_api",
-   "in_fontsource": true,
-   "fontsource_license": "OFL-1.1",
-   "repo_dir": null,
-   "repo_license_field": null,
-   "license_file": null,
-   "status": "candidate",
-   "checked_at": "2026-12-14"
-  },
-  {
-   "font_id": "g-suit",
-   "family": "SUIT",
-   "reason": "not_in_google_fonts_api",
-   "in_fontsource": true,
-   "fontsource_license": "OFL-1.1",
-   "repo_dir": null,
-   "repo_license_field": null,
-   "license_file": null,
    "status": "candidate",
    "checked_at": "2026-12-14"
   }
