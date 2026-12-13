@@ -7,7 +7,7 @@
 
 - 전체 데이터셋: https://raw.githubusercontent.com/galaga0128/font-repo/main/fonts.json
 
-## 구성 (fonts.json v0.3.1)
+## 구성 (fonts.json v0.3.2)
 
 - `fonts` — Google Fonts 한글 38종. 라이선스는 google/fonts 저장소의 OFL.txt(SHA256 근거 포함)로 검증됨.
 - `public_data_fonts` — 공공데이터포털 한국저작권위원회 무료폰트 목록(328행)에서 공식 배포처 라이선스를 검증한 252패밀리. (김정철 서체 3종은 공유마당 OFL 표기와 배포처 공지의 수정 금지 조건이 충돌해, 서울시 서체 19행은 공식 페이지 제1유형 표기와 소개 글 제4유형 표기가 상충해 보류 제외)
@@ -20,7 +20,7 @@
   - `evidence_tier`: publisher_official(제작자 공식 페이지 직접 확인) / gongu_secondary(공유마당·공공누리 공식 목록 표기 확인) / google_fonts_dataset
   - `evidence_url`: 라이선스 근거 공식 페이지
   - `terms_summary`: 공식 페이지에 명시된 이용 조건 요약
-- `candidates` — Google API에 아직 없는 후보 9종 (42dot Sans, 바탕·돋움·굴림·궁서 계열). 공개 목록에 포함되지 않음.
+- `candidates` — Google API에 아직 없는 후보 22종 (42dot Sans, 바탕·돋움·굴림·궁서 계열, Fontsource 한글 목록에 새로 들어온 D2Coding·Galmuri·Kakao·LINE Seed Sans KR·SUIT 계열). 공개 목록에 포함되지 않음.
 
 ## AI에서 사용하는 방법
 
